@@ -1,0 +1,3410 @@
+year,skills_list,city_grouped,count,cluster
+2022,airflow,Bangalore,9,Data Engineering / Big Data
+2022,airflow,Chennai,3,Data Engineering / Big Data
+2022,airflow,Delhi,1,Data Engineering / Big Data
+2022,airflow,Gurgaon,10,Data Engineering / Big Data
+2022,airflow,Hyderabad,10,Data Engineering / Big Data
+2022,airflow,Mumbai,2,Data Engineering / Big Data
+2022,airflow,Noida,4,Data Engineering / Big Data
+2022,airflow,Pune,2,Data Engineering / Big Data
+2022,algorithms,Bangalore,48,Programming / Backend
+2022,algorithms,Chennai,6,Programming / Backend
+2022,algorithms,Gurgaon,15,Programming / Backend
+2022,algorithms,Hyderabad,17,Programming / Backend
+2022,algorithms,Mumbai,16,Programming / Backend
+2022,algorithms,Noida,7,Programming / Backend
+2022,algorithms,Pune,18,Programming / Backend
+2022,android,Bangalore,19,Mobile Development
+2022,android,Chennai,11,Mobile Development
+2022,android,Delhi,1,Mobile Development
+2022,android,Gurgaon,4,Mobile Development
+2022,android,Hyderabad,19,Mobile Development
+2022,android,Mumbai,7,Mobile Development
+2022,android,Noida,5,Mobile Development
+2022,android,Pune,12,Mobile Development
+2022,angular,Bangalore,35,Web Development
+2022,angular,Chennai,18,Web Development
+2022,angular,Delhi,2,Web Development
+2022,angular,Gurgaon,20,Web Development
+2022,angular,Hyderabad,29,Web Development
+2022,angular,Mumbai,33,Web Development
+2022,angular,Noida,11,Web Development
+2022,angular,Pune,25,Web Development
+2022,ansible,Bangalore,13,Cloud / DevOps
+2022,ansible,Chennai,2,Cloud / DevOps
+2022,ansible,Gurgaon,3,Cloud / DevOps
+2022,ansible,Hyderabad,9,Cloud / DevOps
+2022,ansible,Mumbai,4,Cloud / DevOps
+2022,ansible,Noida,1,Cloud / DevOps
+2022,ansible,Pune,7,Cloud / DevOps
+2022,asp.net,Bangalore,14,Programming / Backend
+2022,asp.net,Chennai,11,Programming / Backend
+2022,asp.net,Gurgaon,7,Programming / Backend
+2022,asp.net,Hyderabad,12,Programming / Backend
+2022,asp.net,Mumbai,16,Programming / Backend
+2022,asp.net,Noida,7,Programming / Backend
+2022,asp.net,Pune,10,Programming / Backend
+2022,automation testing,Bangalore,62,Testing / QA
+2022,automation testing,Chennai,17,Testing / QA
+2022,automation testing,Delhi,1,Testing / QA
+2022,automation testing,Gurgaon,23,Testing / QA
+2022,automation testing,Hyderabad,37,Testing / QA
+2022,automation testing,Mumbai,21,Testing / QA
+2022,automation testing,Noida,22,Testing / QA
+2022,automation testing,Pune,26,Testing / QA
+2022,aws,Bangalore,117,Cloud / DevOps
+2022,aws,Chennai,44,Cloud / DevOps
+2022,aws,Delhi,4,Cloud / DevOps
+2022,aws,Gurgaon,41,Cloud / DevOps
+2022,aws,Hyderabad,53,Cloud / DevOps
+2022,aws,Mumbai,66,Cloud / DevOps
+2022,aws,Noida,31,Cloud / DevOps
+2022,aws,Pune,64,Cloud / DevOps
+2022,azure,Bangalore,107,Cloud / DevOps
+2022,azure,Chennai,39,Cloud / DevOps
+2022,azure,Delhi,2,Cloud / DevOps
+2022,azure,Gurgaon,24,Cloud / DevOps
+2022,azure,Hyderabad,84,Cloud / DevOps
+2022,azure,Mumbai,48,Cloud / DevOps
+2022,azure,Noida,23,Cloud / DevOps
+2022,azure,Pune,47,Cloud / DevOps
+2022,bigquery,Bangalore,7,Data Engineering / Big Data
+2022,bigquery,Chennai,5,Data Engineering / Big Data
+2022,bigquery,Gurgaon,3,Data Engineering / Big Data
+2022,bigquery,Hyderabad,7,Data Engineering / Big Data
+2022,bigquery,Mumbai,2,Data Engineering / Big Data
+2022,bigquery,Noida,1,Data Engineering / Big Data
+2022,bigquery,Pune,1,Data Engineering / Big Data
+2022,bitbucket,Bangalore,3,Tools / Collaboration
+2022,bitbucket,Gurgaon,2,Tools / Collaboration
+2022,bitbucket,Hyderabad,1,Tools / Collaboration
+2022,bitbucket,Mumbai,2,Tools / Collaboration
+2022,bitbucket,Pune,2,Tools / Collaboration
+2022,blockchain,Bangalore,3,Emerging Tech
+2022,bootstrap,Bangalore,21,Web Development
+2022,bootstrap,Chennai,4,Web Development
+2022,bootstrap,Delhi,1,Web Development
+2022,bootstrap,Gurgaon,4,Web Development
+2022,bootstrap,Hyderabad,18,Web Development
+2022,bootstrap,Mumbai,10,Web Development
+2022,bootstrap,Noida,3,Web Development
+2022,bootstrap,Pune,18,Web Development
+2022,c++,Bangalore,105,Programming / Backend
+2022,c++,Chennai,25,Programming / Backend
+2022,c++,Delhi,2,Programming / Backend
+2022,c++,Gurgaon,23,Programming / Backend
+2022,c++,Hyderabad,82,Programming / Backend
+2022,c++,Mumbai,49,Programming / Backend
+2022,c++,Noida,20,Programming / Backend
+2022,c++,Pune,58,Programming / Backend
+2022,cassandra,Bangalore,2,Database
+2022,cassandra,Gurgaon,2,Database
+2022,cassandra,Noida,1,Database
+2022,cloud architecture,Bangalore,5,Cloud / DevOps
+2022,cloud architecture,Chennai,2,Cloud / DevOps
+2022,cloud architecture,Gurgaon,2,Cloud / DevOps
+2022,cloud architecture,Hyderabad,5,Cloud / DevOps
+2022,cloud architecture,Mumbai,3,Cloud / DevOps
+2022,cloud architecture,Noida,1,Cloud / DevOps
+2022,cloud architecture,Pune,3,Cloud / DevOps
+2022,cloud computing,Bangalore,19,Cloud / DevOps
+2022,cloud computing,Chennai,3,Cloud / DevOps
+2022,cloud computing,Gurgaon,2,Cloud / DevOps
+2022,cloud computing,Hyderabad,8,Cloud / DevOps
+2022,cloud computing,Mumbai,5,Cloud / DevOps
+2022,cloud computing,Pune,8,Cloud / DevOps
+2022,computer vision,Bangalore,3,Data Science / Analytics
+2022,computer vision,Chennai,3,Data Science / Analytics
+2022,computer vision,Gurgaon,1,Data Science / Analytics
+2022,computer vision,Hyderabad,1,Data Science / Analytics
+2022,computer vision,Mumbai,1,Data Science / Analytics
+2022,computer vision,Pune,1,Data Science / Analytics
+2022,confluence,Bangalore,13,Tools / Collaboration
+2022,confluence,Chennai,4,Tools / Collaboration
+2022,confluence,Gurgaon,3,Tools / Collaboration
+2022,confluence,Hyderabad,3,Tools / Collaboration
+2022,confluence,Mumbai,7,Tools / Collaboration
+2022,confluence,Noida,5,Tools / Collaboration
+2022,confluence,Pune,2,Tools / Collaboration
+2022,css,Bangalore,295,Web Development
+2022,css,Chennai,52,Web Development
+2022,css,Delhi,2,Web Development
+2022,css,Gurgaon,51,Web Development
+2022,css,Hyderabad,183,Web Development
+2022,css,Mumbai,65,Web Development
+2022,css,Noida,43,Web Development
+2022,css,Pune,74,Web Development
+2022,cyber security,Bangalore,28,Networking / Security
+2022,cyber security,Chennai,8,Networking / Security
+2022,cyber security,Gurgaon,7,Networking / Security
+2022,cyber security,Hyderabad,9,Networking / Security
+2022,cyber security,Mumbai,5,Networking / Security
+2022,cyber security,Noida,5,Networking / Security
+2022,cyber security,Pune,7,Networking / Security
+2022,cypress,Bangalore,2,Testing / QA
+2022,cypress,Chennai,2,Testing / QA
+2022,cypress,Gurgaon,2,Testing / QA
+2022,cypress,Hyderabad,1,Testing / QA
+2022,cypress,Mumbai,1,Testing / QA
+2022,cypress,Noida,2,Testing / QA
+2022,cypress,Pune,3,Testing / QA
+2022,data analysis,Bangalore,85,Data Science / Analytics
+2022,data analysis,Chennai,32,Data Science / Analytics
+2022,data analysis,Delhi,5,Data Science / Analytics
+2022,data analysis,Gurgaon,26,Data Science / Analytics
+2022,data analysis,Hyderabad,59,Data Science / Analytics
+2022,data analysis,Mumbai,56,Data Science / Analytics
+2022,data analysis,Noida,14,Data Science / Analytics
+2022,data analysis,Pune,75,Data Science / Analytics
+2022,data science,Bangalore,15,Data Science / Analytics
+2022,data science,Chennai,3,Data Science / Analytics
+2022,data science,Gurgaon,4,Data Science / Analytics
+2022,data science,Hyderabad,15,Data Science / Analytics
+2022,data science,Mumbai,12,Data Science / Analytics
+2022,data science,Noida,5,Data Science / Analytics
+2022,data science,Pune,12,Data Science / Analytics
+2022,data structures,Bangalore,14,Programming / Backend
+2022,data structures,Chennai,8,Programming / Backend
+2022,data structures,Gurgaon,3,Programming / Backend
+2022,data structures,Hyderabad,13,Programming / Backend
+2022,data structures,Mumbai,9,Programming / Backend
+2022,data structures,Noida,3,Programming / Backend
+2022,data structures,Pune,12,Programming / Backend
+2022,data warehousing,Bangalore,40,Data Engineering / Big Data
+2022,data warehousing,Chennai,14,Data Engineering / Big Data
+2022,data warehousing,Delhi,2,Data Engineering / Big Data
+2022,data warehousing,Gurgaon,6,Data Engineering / Big Data
+2022,data warehousing,Hyderabad,30,Data Engineering / Big Data
+2022,data warehousing,Mumbai,14,Data Engineering / Big Data
+2022,data warehousing,Noida,4,Data Engineering / Big Data
+2022,data warehousing,Pune,17,Data Engineering / Big Data
+2022,databricks,Bangalore,9,Data Engineering / Big Data
+2022,databricks,Chennai,4,Data Engineering / Big Data
+2022,databricks,Gurgaon,2,Data Engineering / Big Data
+2022,databricks,Hyderabad,9,Data Engineering / Big Data
+2022,databricks,Mumbai,4,Data Engineering / Big Data
+2022,databricks,Noida,4,Data Engineering / Big Data
+2022,databricks,Pune,6,Data Engineering / Big Data
+2022,deep learning,Bangalore,12,Data Science / Analytics
+2022,deep learning,Chennai,5,Data Science / Analytics
+2022,deep learning,Delhi,1,Data Science / Analytics
+2022,deep learning,Gurgaon,3,Data Science / Analytics
+2022,deep learning,Hyderabad,7,Data Science / Analytics
+2022,deep learning,Mumbai,5,Data Science / Analytics
+2022,deep learning,Noida,6,Data Science / Analytics
+2022,deep learning,Pune,3,Data Science / Analytics
+2022,django,Bangalore,14,Programming / Backend
+2022,django,Chennai,6,Programming / Backend
+2022,django,Delhi,1,Programming / Backend
+2022,django,Gurgaon,5,Programming / Backend
+2022,django,Hyderabad,6,Programming / Backend
+2022,django,Mumbai,6,Programming / Backend
+2022,django,Noida,5,Programming / Backend
+2022,django,Pune,3,Programming / Backend
+2022,docker,Bangalore,31,Cloud / DevOps
+2022,docker,Chennai,5,Cloud / DevOps
+2022,docker,Gurgaon,6,Cloud / DevOps
+2022,docker,Hyderabad,21,Cloud / DevOps
+2022,docker,Mumbai,25,Cloud / DevOps
+2022,docker,Noida,7,Cloud / DevOps
+2022,docker,Pune,17,Cloud / DevOps
+2022,dynamodb,Mumbai,1,Database
+2022,etl,Bangalore,55,Data Engineering / Big Data
+2022,etl,Chennai,14,Data Engineering / Big Data
+2022,etl,Delhi,1,Data Engineering / Big Data
+2022,etl,Gurgaon,12,Data Engineering / Big Data
+2022,etl,Hyderabad,30,Data Engineering / Big Data
+2022,etl,Mumbai,27,Data Engineering / Big Data
+2022,etl,Noida,16,Data Engineering / Big Data
+2022,etl,Pune,17,Data Engineering / Big Data
+2022,excel,Bangalore,109,Data Science / Analytics
+2022,excel,Chennai,58,Data Science / Analytics
+2022,excel,Delhi,4,Data Science / Analytics
+2022,excel,Gurgaon,38,Data Science / Analytics
+2022,excel,Hyderabad,80,Data Science / Analytics
+2022,excel,Mumbai,76,Data Science / Analytics
+2022,excel,Noida,44,Data Science / Analytics
+2022,excel,Pune,76,Data Science / Analytics
+2022,express js,Bangalore,1,Web Development
+2022,fastapi,Bangalore,1,Programming / Backend
+2022,fastapi,Chennai,2,Programming / Backend
+2022,fastapi,Pune,1,Programming / Backend
+2022,firebase,Gurgaon,1,Database
+2022,firebase,Hyderabad,2,Database
+2022,firebase,Mumbai,1,Database
+2022,firebase,Noida,2,Database
+2022,firewall,Bangalore,5,Networking / Security
+2022,firewall,Chennai,6,Networking / Security
+2022,firewall,Delhi,1,Networking / Security
+2022,firewall,Gurgaon,2,Networking / Security
+2022,firewall,Hyderabad,6,Networking / Security
+2022,firewall,Mumbai,7,Networking / Security
+2022,firewall,Noida,1,Networking / Security
+2022,firewall,Pune,6,Networking / Security
+2022,flask,Bangalore,8,Programming / Backend
+2022,flask,Chennai,2,Programming / Backend
+2022,flask,Gurgaon,3,Programming / Backend
+2022,flask,Hyderabad,9,Programming / Backend
+2022,flask,Mumbai,3,Programming / Backend
+2022,flask,Noida,2,Programming / Backend
+2022,flask,Pune,6,Programming / Backend
+2022,flutter,Gurgaon,5,Mobile Development
+2022,flutter,Hyderabad,3,Mobile Development
+2022,flutter,Mumbai,2,Mobile Development
+2022,flutter,Noida,2,Mobile Development
+2022,flutter,Pune,1,Mobile Development
+2022,gcp,Bangalore,28,Cloud / DevOps
+2022,gcp,Chennai,12,Cloud / DevOps
+2022,gcp,Gurgaon,7,Cloud / DevOps
+2022,gcp,Hyderabad,30,Cloud / DevOps
+2022,gcp,Mumbai,18,Cloud / DevOps
+2022,gcp,Noida,22,Cloud / DevOps
+2022,gcp,Pune,22,Cloud / DevOps
+2022,git,Bangalore,154,Tools / Collaboration
+2022,git,Chennai,49,Tools / Collaboration
+2022,git,Delhi,2,Tools / Collaboration
+2022,git,Gurgaon,58,Tools / Collaboration
+2022,git,Hyderabad,111,Tools / Collaboration
+2022,git,Mumbai,90,Tools / Collaboration
+2022,git,Noida,39,Tools / Collaboration
+2022,git,Pune,120,Tools / Collaboration
+2022,github,Bangalore,32,Tools / Collaboration
+2022,github,Chennai,7,Tools / Collaboration
+2022,github,Gurgaon,6,Tools / Collaboration
+2022,github,Hyderabad,18,Tools / Collaboration
+2022,github,Mumbai,17,Tools / Collaboration
+2022,github,Noida,6,Tools / Collaboration
+2022,github,Pune,9,Tools / Collaboration
+2022,gitlab ci,Mumbai,1,Cloud / DevOps
+2022,gitlab ci,Noida,1,Cloud / DevOps
+2022,golang,Bangalore,11,Programming / Backend
+2022,golang,Chennai,1,Programming / Backend
+2022,golang,Delhi,1,Programming / Backend
+2022,golang,Gurgaon,4,Programming / Backend
+2022,golang,Hyderabad,9,Programming / Backend
+2022,golang,Mumbai,7,Programming / Backend
+2022,golang,Noida,5,Programming / Backend
+2022,golang,Pune,8,Programming / Backend
+2022,google cloud,Bangalore,1,Cloud / DevOps
+2022,google cloud,Chennai,1,Cloud / DevOps
+2022,google cloud,Gurgaon,3,Cloud / DevOps
+2022,google cloud,Hyderabad,4,Cloud / DevOps
+2022,google cloud,Mumbai,3,Cloud / DevOps
+2022,google cloud,Noida,1,Cloud / DevOps
+2022,google cloud,Pune,2,Cloud / DevOps
+2022,graphql,Bangalore,3,Programming / Backend
+2022,graphql,Chennai,5,Programming / Backend
+2022,graphql,Gurgaon,1,Programming / Backend
+2022,graphql,Hyderabad,2,Programming / Backend
+2022,graphql,Mumbai,4,Programming / Backend
+2022,graphql,Noida,1,Programming / Backend
+2022,graphql,Pune,2,Programming / Backend
+2022,hadoop,Bangalore,17,Data Engineering / Big Data
+2022,hadoop,Chennai,7,Data Engineering / Big Data
+2022,hadoop,Delhi,1,Data Engineering / Big Data
+2022,hadoop,Gurgaon,4,Data Engineering / Big Data
+2022,hadoop,Hyderabad,10,Data Engineering / Big Data
+2022,hadoop,Mumbai,4,Data Engineering / Big Data
+2022,hadoop,Noida,5,Data Engineering / Big Data
+2022,hadoop,Pune,3,Data Engineering / Big Data
+2022,hibernate,Bangalore,53,Programming / Backend
+2022,hibernate,Chennai,8,Programming / Backend
+2022,hibernate,Gurgaon,10,Programming / Backend
+2022,hibernate,Hyderabad,38,Programming / Backend
+2022,hibernate,Mumbai,44,Programming / Backend
+2022,hibernate,Noida,12,Programming / Backend
+2022,hibernate,Pune,31,Programming / Backend
+2022,html,Bangalore,82,Web Development
+2022,html,Chennai,35,Web Development
+2022,html,Delhi,1,Web Development
+2022,html,Gurgaon,20,Web Development
+2022,html,Hyderabad,59,Web Development
+2022,html,Mumbai,29,Web Development
+2022,html,Noida,27,Web Development
+2022,html,Pune,33,Web Development
+2022,ids,Bangalore,1,Networking / Security
+2022,ids,Mumbai,3,Networking / Security
+2022,ios,Bangalore,17,Mobile Development
+2022,ios,Chennai,8,Mobile Development
+2022,ios,Delhi,1,Mobile Development
+2022,ios,Gurgaon,7,Mobile Development
+2022,ios,Hyderabad,10,Mobile Development
+2022,ios,Mumbai,6,Mobile Development
+2022,ios,Noida,7,Mobile Development
+2022,ios,Pune,15,Mobile Development
+2022,iot,Bangalore,20,Emerging Tech
+2022,iot,Chennai,6,Emerging Tech
+2022,iot,Gurgaon,6,Emerging Tech
+2022,iot,Hyderabad,16,Emerging Tech
+2022,iot,Mumbai,3,Emerging Tech
+2022,iot,Noida,2,Emerging Tech
+2022,iot,Pune,9,Emerging Tech
+2022,ips,Bangalore,6,Networking / Security
+2022,ips,Chennai,4,Networking / Security
+2022,ips,Gurgaon,2,Networking / Security
+2022,ips,Hyderabad,7,Networking / Security
+2022,ips,Mumbai,8,Networking / Security
+2022,ips,Noida,4,Networking / Security
+2022,ips,Pune,11,Networking / Security
+2022,java,Bangalore,345,Programming / Backend
+2022,java,Chennai,98,Programming / Backend
+2022,java,Delhi,11,Programming / Backend
+2022,java,Gurgaon,93,Programming / Backend
+2022,java,Hyderabad,183,Programming / Backend
+2022,java,Mumbai,158,Programming / Backend
+2022,java,Noida,98,Programming / Backend
+2022,java,Pune,156,Programming / Backend
+2022,javascript,Bangalore,147,Web Development
+2022,javascript,Chennai,50,Web Development
+2022,javascript,Delhi,6,Web Development
+2022,javascript,Gurgaon,48,Web Development
+2022,javascript,Hyderabad,92,Web Development
+2022,javascript,Mumbai,64,Web Development
+2022,javascript,Noida,41,Web Development
+2022,javascript,Pune,76,Web Development
+2022,jenkins,Bangalore,13,Cloud / DevOps
+2022,jenkins,Chennai,13,Cloud / DevOps
+2022,jenkins,Gurgaon,7,Cloud / DevOps
+2022,jenkins,Hyderabad,7,Cloud / DevOps
+2022,jenkins,Mumbai,4,Cloud / DevOps
+2022,jenkins,Noida,5,Cloud / DevOps
+2022,jenkins,Pune,10,Cloud / DevOps
+2022,jira,Bangalore,26,Tools / Collaboration
+2022,jira,Chennai,16,Tools / Collaboration
+2022,jira,Delhi,1,Tools / Collaboration
+2022,jira,Gurgaon,7,Tools / Collaboration
+2022,jira,Hyderabad,22,Tools / Collaboration
+2022,jira,Mumbai,9,Tools / Collaboration
+2022,jira,Noida,12,Tools / Collaboration
+2022,jira,Pune,14,Tools / Collaboration
+2022,jquery,Bangalore,28,Web Development
+2022,jquery,Chennai,6,Web Development
+2022,jquery,Delhi,2,Web Development
+2022,jquery,Gurgaon,6,Web Development
+2022,jquery,Hyderabad,25,Web Development
+2022,jquery,Mumbai,11,Web Development
+2022,jquery,Noida,2,Web Development
+2022,jquery,Pune,10,Web Development
+2022,junit,Bangalore,6,Testing / QA
+2022,junit,Chennai,1,Testing / QA
+2022,junit,Gurgaon,6,Testing / QA
+2022,junit,Hyderabad,3,Testing / QA
+2022,junit,Mumbai,2,Testing / QA
+2022,kafka,Bangalore,15,Data Engineering / Big Data
+2022,kafka,Chennai,10,Data Engineering / Big Data
+2022,kafka,Gurgaon,6,Data Engineering / Big Data
+2022,kafka,Hyderabad,14,Data Engineering / Big Data
+2022,kafka,Mumbai,11,Data Engineering / Big Data
+2022,kafka,Noida,4,Data Engineering / Big Data
+2022,kafka,Pune,3,Data Engineering / Big Data
+2022,kotlin,Bangalore,5,Programming / Backend
+2022,kotlin,Chennai,4,Programming / Backend
+2022,kotlin,Delhi,1,Programming / Backend
+2022,kotlin,Gurgaon,3,Programming / Backend
+2022,kotlin,Hyderabad,2,Programming / Backend
+2022,kotlin,Mumbai,3,Programming / Backend
+2022,kotlin,Noida,5,Programming / Backend
+2022,kotlin,Pune,5,Programming / Backend
+2022,kubernetes,Bangalore,87,Cloud / DevOps
+2022,kubernetes,Chennai,28,Cloud / DevOps
+2022,kubernetes,Delhi,2,Cloud / DevOps
+2022,kubernetes,Gurgaon,18,Cloud / DevOps
+2022,kubernetes,Hyderabad,47,Cloud / DevOps
+2022,kubernetes,Mumbai,43,Cloud / DevOps
+2022,kubernetes,Noida,20,Cloud / DevOps
+2022,kubernetes,Pune,32,Cloud / DevOps
+2022,laravel,Bangalore,4,Programming / Backend
+2022,laravel,Chennai,1,Programming / Backend
+2022,laravel,Hyderabad,1,Programming / Backend
+2022,laravel,Mumbai,2,Programming / Backend
+2022,laravel,Noida,2,Programming / Backend
+2022,laravel,Pune,1,Programming / Backend
+2022,linux,Bangalore,59,Cloud / DevOps
+2022,linux,Chennai,29,Cloud / DevOps
+2022,linux,Gurgaon,24,Cloud / DevOps
+2022,linux,Hyderabad,44,Cloud / DevOps
+2022,linux,Mumbai,28,Cloud / DevOps
+2022,linux,Noida,20,Cloud / DevOps
+2022,linux,Pune,31,Cloud / DevOps
+2022,load testing,Bangalore,4,Testing / QA
+2022,load testing,Chennai,2,Testing / QA
+2022,load testing,Hyderabad,1,Testing / QA
+2022,load testing,Mumbai,1,Testing / QA
+2022,load testing,Pune,2,Testing / QA
+2022,looker,Gurgaon,1,Data Science / Analytics
+2022,looker,Pune,1,Data Science / Analytics
+2022,machine learning,Bangalore,61,Data Science / Analytics
+2022,machine learning,Chennai,10,Data Science / Analytics
+2022,machine learning,Delhi,5,Data Science / Analytics
+2022,machine learning,Gurgaon,17,Data Science / Analytics
+2022,machine learning,Hyderabad,40,Data Science / Analytics
+2022,machine learning,Mumbai,23,Data Science / Analytics
+2022,machine learning,Noida,15,Data Science / Analytics
+2022,machine learning,Pune,28,Data Science / Analytics
+2022,manual testing,Bangalore,32,Testing / QA
+2022,manual testing,Chennai,14,Testing / QA
+2022,manual testing,Delhi,1,Testing / QA
+2022,manual testing,Gurgaon,7,Testing / QA
+2022,manual testing,Hyderabad,16,Testing / QA
+2022,manual testing,Mumbai,13,Testing / QA
+2022,manual testing,Noida,2,Testing / QA
+2022,manual testing,Pune,14,Testing / QA
+2022,mariadb,Bangalore,1,Database
+2022,matlab,Bangalore,12,Other
+2022,matlab,Chennai,4,Other
+2022,matlab,Gurgaon,4,Other
+2022,matlab,Hyderabad,6,Other
+2022,matlab,Mumbai,4,Other
+2022,matlab,Noida,3,Other
+2022,matlab,Pune,2,Other
+2022,matplotlib,Bangalore,3,Data Science / Analytics
+2022,matplotlib,Pune,1,Data Science / Analytics
+2022,microservices,Bangalore,67,Programming / Backend
+2022,microservices,Chennai,27,Programming / Backend
+2022,microservices,Gurgaon,20,Programming / Backend
+2022,microservices,Hyderabad,41,Programming / Backend
+2022,microservices,Mumbai,53,Programming / Backend
+2022,microservices,Noida,15,Programming / Backend
+2022,microservices,Pune,38,Programming / Backend
+2022,mongodb,Bangalore,13,Database
+2022,mongodb,Chennai,4,Database
+2022,mongodb,Gurgaon,6,Database
+2022,mongodb,Hyderabad,9,Database
+2022,mongodb,Mumbai,4,Database
+2022,mongodb,Noida,6,Database
+2022,mongodb,Pune,8,Database
+2022,mysql,Bangalore,24,Database
+2022,mysql,Chennai,18,Database
+2022,mysql,Delhi,2,Database
+2022,mysql,Gurgaon,8,Database
+2022,mysql,Hyderabad,24,Database
+2022,mysql,Mumbai,11,Database
+2022,mysql,Noida,13,Database
+2022,mysql,Pune,15,Database
+2022,nagios,Bangalore,3,Cloud / DevOps
+2022,nagios,Chennai,1,Cloud / DevOps
+2022,nagios,Gurgaon,2,Cloud / DevOps
+2022,nagios,Hyderabad,3,Cloud / DevOps
+2022,nagios,Noida,2,Cloud / DevOps
+2022,nagios,Pune,3,Cloud / DevOps
+2022,neo4j,Hyderabad,1,Database
+2022,networking,Bangalore,108,Networking / Security
+2022,networking,Chennai,37,Networking / Security
+2022,networking,Delhi,1,Networking / Security
+2022,networking,Gurgaon,27,Networking / Security
+2022,networking,Hyderabad,60,Networking / Security
+2022,networking,Mumbai,66,Networking / Security
+2022,networking,Noida,36,Networking / Security
+2022,networking,Pune,65,Networking / Security
+2022,next js,Bangalore,1,Web Development
+2022,nlp,Bangalore,2,Data Science / Analytics
+2022,nlp,Chennai,1,Data Science / Analytics
+2022,nlp,Gurgaon,1,Data Science / Analytics
+2022,nlp,Hyderabad,2,Data Science / Analytics
+2022,nlp,Noida,1,Data Science / Analytics
+2022,nlp,Pune,1,Data Science / Analytics
+2022,node js,Bangalore,2,Web Development
+2022,node js,Gurgaon,1,Web Development
+2022,node js,Hyderabad,1,Web Development
+2022,node js,Mumbai,2,Web Development
+2022,node js,Noida,2,Web Development
+2022,node js,Pune,1,Web Development
+2022,numpy,Bangalore,5,Data Science / Analytics
+2022,numpy,Chennai,2,Data Science / Analytics
+2022,numpy,Delhi,1,Data Science / Analytics
+2022,numpy,Gurgaon,1,Data Science / Analytics
+2022,numpy,Hyderabad,2,Data Science / Analytics
+2022,numpy,Mumbai,3,Data Science / Analytics
+2022,numpy,Pune,2,Data Science / Analytics
+2022,oop,Bangalore,23,Programming / Backend
+2022,oop,Chennai,15,Programming / Backend
+2022,oop,Delhi,1,Programming / Backend
+2022,oop,Gurgaon,8,Programming / Backend
+2022,oop,Hyderabad,13,Programming / Backend
+2022,oop,Mumbai,11,Programming / Backend
+2022,oop,Noida,6,Programming / Backend
+2022,oop,Pune,12,Programming / Backend
+2022,oracle,Bangalore,173,Database
+2022,oracle,Chennai,33,Database
+2022,oracle,Delhi,2,Database
+2022,oracle,Gurgaon,34,Database
+2022,oracle,Hyderabad,110,Database
+2022,oracle,Mumbai,63,Database
+2022,oracle,Noida,35,Database
+2022,oracle,Pune,82,Database
+2022,oracle erp,Bangalore,3,Enterprise / CRM
+2022,oracle erp,Hyderabad,3,Enterprise / CRM
+2022,oracle erp,Mumbai,1,Enterprise / CRM
+2022,pandas,Bangalore,4,Data Science / Analytics
+2022,pandas,Chennai,3,Data Science / Analytics
+2022,pandas,Gurgaon,1,Data Science / Analytics
+2022,pandas,Hyderabad,1,Data Science / Analytics
+2022,pandas,Mumbai,3,Data Science / Analytics
+2022,pandas,Pune,7,Data Science / Analytics
+2022,penetration testing,Bangalore,6,Networking / Security
+2022,penetration testing,Chennai,4,Networking / Security
+2022,penetration testing,Gurgaon,2,Networking / Security
+2022,penetration testing,Hyderabad,1,Networking / Security
+2022,penetration testing,Mumbai,3,Networking / Security
+2022,performance testing,Bangalore,30,Testing / QA
+2022,performance testing,Chennai,4,Testing / QA
+2022,performance testing,Gurgaon,9,Testing / QA
+2022,performance testing,Hyderabad,18,Testing / QA
+2022,performance testing,Mumbai,10,Testing / QA
+2022,performance testing,Noida,1,Testing / QA
+2022,performance testing,Pune,5,Testing / QA
+2022,perl,Bangalore,11,Other
+2022,perl,Gurgaon,2,Other
+2022,perl,Hyderabad,5,Other
+2022,perl,Noida,1,Other
+2022,perl,Pune,2,Other
+2022,php,Bangalore,15,Programming / Backend
+2022,php,Chennai,2,Programming / Backend
+2022,php,Gurgaon,4,Programming / Backend
+2022,php,Hyderabad,5,Programming / Backend
+2022,php,Mumbai,6,Programming / Backend
+2022,php,Noida,6,Programming / Backend
+2022,php,Pune,2,Programming / Backend
+2022,postgresql,Bangalore,24,Database
+2022,postgresql,Chennai,14,Database
+2022,postgresql,Gurgaon,8,Database
+2022,postgresql,Hyderabad,18,Database
+2022,postgresql,Mumbai,17,Database
+2022,postgresql,Noida,10,Database
+2022,postgresql,Pune,12,Database
+2022,power bi,Bangalore,35,Data Science / Analytics
+2022,power bi,Chennai,6,Data Science / Analytics
+2022,power bi,Gurgaon,12,Data Science / Analytics
+2022,power bi,Hyderabad,19,Data Science / Analytics
+2022,power bi,Mumbai,35,Data Science / Analytics
+2022,power bi,Noida,9,Data Science / Analytics
+2022,power bi,Pune,18,Data Science / Analytics
+2022,prometheus,Bangalore,2,Cloud / DevOps
+2022,prometheus,Chennai,1,Cloud / DevOps
+2022,prometheus,Hyderabad,2,Cloud / DevOps
+2022,prometheus,Mumbai,2,Cloud / DevOps
+2022,prometheus,Noida,1,Cloud / DevOps
+2022,prometheus,Pune,1,Cloud / DevOps
+2022,pyspark,Bangalore,25,Data Engineering / Big Data
+2022,pyspark,Chennai,9,Data Engineering / Big Data
+2022,pyspark,Delhi,1,Data Engineering / Big Data
+2022,pyspark,Gurgaon,11,Data Engineering / Big Data
+2022,pyspark,Hyderabad,20,Data Engineering / Big Data
+2022,pyspark,Mumbai,14,Data Engineering / Big Data
+2022,pyspark,Noida,4,Data Engineering / Big Data
+2022,pyspark,Pune,10,Data Engineering / Big Data
+2022,python,Bangalore,302,Data Science / Analytics
+2022,python,Chennai,83,Data Science / Analytics
+2022,python,Delhi,18,Data Science / Analytics
+2022,python,Gurgaon,76,Data Science / Analytics
+2022,python,Hyderabad,223,Data Science / Analytics
+2022,python,Mumbai,150,Data Science / Analytics
+2022,python,Noida,71,Data Science / Analytics
+2022,python,Pune,138,Data Science / Analytics
+2022,pytorch,Bangalore,11,Data Science / Analytics
+2022,pytorch,Chennai,2,Data Science / Analytics
+2022,pytorch,Gurgaon,4,Data Science / Analytics
+2022,pytorch,Hyderabad,5,Data Science / Analytics
+2022,pytorch,Mumbai,7,Data Science / Analytics
+2022,pytorch,Noida,1,Data Science / Analytics
+2022,pytorch,Pune,2,Data Science / Analytics
+2022,qlikview,Chennai,1,Data Science / Analytics
+2022,qlikview,Gurgaon,1,Data Science / Analytics
+2022,qlikview,Hyderabad,1,Data Science / Analytics
+2022,qlikview,Mumbai,1,Data Science / Analytics
+2022,qlikview,Noida,1,Data Science / Analytics
+2022,qlikview,Pune,1,Data Science / Analytics
+2022,react,Bangalore,79,Web Development
+2022,react,Chennai,21,Web Development
+2022,react,Delhi,5,Web Development
+2022,react,Gurgaon,24,Web Development
+2022,react,Hyderabad,37,Web Development
+2022,react,Mumbai,45,Web Development
+2022,react,Noida,20,Web Development
+2022,react,Pune,33,Web Development
+2022,react native,Bangalore,5,Mobile Development
+2022,react native,Chennai,3,Mobile Development
+2022,react native,Gurgaon,3,Mobile Development
+2022,react native,Hyderabad,2,Mobile Development
+2022,react native,Mumbai,4,Mobile Development
+2022,react native,Noida,2,Mobile Development
+2022,react native,Pune,5,Mobile Development
+2022,redis,Bangalore,6,Database
+2022,redis,Chennai,1,Database
+2022,redis,Hyderabad,1,Database
+2022,redis,Mumbai,1,Database
+2022,redis,Pune,1,Database
+2022,redshift,Bangalore,7,Data Engineering / Big Data
+2022,redshift,Chennai,4,Data Engineering / Big Data
+2022,redshift,Gurgaon,2,Data Engineering / Big Data
+2022,redshift,Hyderabad,3,Data Engineering / Big Data
+2022,redshift,Mumbai,3,Data Engineering / Big Data
+2022,redshift,Noida,3,Data Engineering / Big Data
+2022,redshift,Pune,3,Data Engineering / Big Data
+2022,redux,Bangalore,18,Web Development
+2022,redux,Chennai,3,Web Development
+2022,redux,Gurgaon,3,Web Development
+2022,redux,Hyderabad,8,Web Development
+2022,redux,Mumbai,7,Web Development
+2022,redux,Noida,6,Web Development
+2022,redux,Pune,6,Web Development
+2022,rest api,Bangalore,18,Programming / Backend
+2022,rest api,Chennai,5,Programming / Backend
+2022,rest api,Gurgaon,1,Programming / Backend
+2022,rest api,Hyderabad,7,Programming / Backend
+2022,rest api,Mumbai,4,Programming / Backend
+2022,rest api,Noida,3,Programming / Backend
+2022,rest api,Pune,8,Programming / Backend
+2022,robotics,Bangalore,2,Emerging Tech
+2022,robotics,Chennai,1,Emerging Tech
+2022,robotics,Gurgaon,1,Emerging Tech
+2022,robotics,Hyderabad,4,Emerging Tech
+2022,robotics,Mumbai,3,Emerging Tech
+2022,robotics,Noida,3,Emerging Tech
+2022,robotics,Pune,3,Emerging Tech
+2022,ruby,Bangalore,7,Programming / Backend
+2022,ruby,Gurgaon,4,Programming / Backend
+2022,ruby,Hyderabad,3,Programming / Backend
+2022,ruby,Mumbai,1,Programming / Backend
+2022,ruby,Noida,5,Programming / Backend
+2022,ruby,Pune,4,Programming / Backend
+2022,rust,Bangalore,3,Programming / Backend
+2022,rust,Chennai,2,Programming / Backend
+2022,rust,Hyderabad,2,Programming / Backend
+2022,rust,Mumbai,2,Programming / Backend
+2022,rust,Noida,3,Programming / Backend
+2022,rust,Pune,1,Programming / Backend
+2022,salesforce,Bangalore,48,Enterprise / CRM
+2022,salesforce,Chennai,15,Enterprise / CRM
+2022,salesforce,Gurgaon,11,Enterprise / CRM
+2022,salesforce,Hyderabad,34,Enterprise / CRM
+2022,salesforce,Mumbai,15,Enterprise / CRM
+2022,salesforce,Noida,13,Enterprise / CRM
+2022,salesforce,Pune,16,Enterprise / CRM
+2022,sap,Bangalore,372,Enterprise / CRM
+2022,sap,Chennai,121,Enterprise / CRM
+2022,sap,Delhi,5,Enterprise / CRM
+2022,sap,Gurgaon,100,Enterprise / CRM
+2022,sap,Hyderabad,203,Enterprise / CRM
+2022,sap,Mumbai,140,Enterprise / CRM
+2022,sap,Noida,96,Enterprise / CRM
+2022,sap,Pune,165,Enterprise / CRM
+2022,sap bi,Bangalore,13,Other
+2022,sap bi,Chennai,3,Other
+2022,sap bi,Delhi,1,Other
+2022,sap bi,Gurgaon,3,Other
+2022,sap bi,Hyderabad,4,Other
+2022,sap bi,Mumbai,1,Other
+2022,sap bi,Noida,3,Other
+2022,sap bi,Pune,2,Other
+2022,sass,Gurgaon,1,Web Development
+2022,sass,Noida,2,Web Development
+2022,scala,Bangalore,37,Programming / Backend
+2022,scala,Chennai,11,Programming / Backend
+2022,scala,Gurgaon,17,Programming / Backend
+2022,scala,Hyderabad,26,Programming / Backend
+2022,scala,Mumbai,17,Programming / Backend
+2022,scala,Noida,14,Programming / Backend
+2022,scala,Pune,13,Programming / Backend
+2022,selenium,Bangalore,33,Testing / QA
+2022,selenium,Chennai,12,Testing / QA
+2022,selenium,Delhi,2,Testing / QA
+2022,selenium,Gurgaon,8,Testing / QA
+2022,selenium,Hyderabad,27,Testing / QA
+2022,selenium,Mumbai,18,Testing / QA
+2022,selenium,Noida,8,Testing / QA
+2022,selenium,Pune,17,Testing / QA
+2022,servicenow,Bangalore,35,Enterprise / CRM
+2022,servicenow,Chennai,10,Enterprise / CRM
+2022,servicenow,Gurgaon,10,Enterprise / CRM
+2022,servicenow,Hyderabad,19,Enterprise / CRM
+2022,servicenow,Mumbai,10,Enterprise / CRM
+2022,servicenow,Noida,8,Enterprise / CRM
+2022,servicenow,Pune,7,Enterprise / CRM
+2022,shell scripting,Bangalore,14,Cloud / DevOps
+2022,shell scripting,Chennai,11,Cloud / DevOps
+2022,shell scripting,Gurgaon,2,Cloud / DevOps
+2022,shell scripting,Hyderabad,17,Cloud / DevOps
+2022,shell scripting,Mumbai,8,Cloud / DevOps
+2022,shell scripting,Noida,8,Cloud / DevOps
+2022,shell scripting,Pune,8,Cloud / DevOps
+2022,siem,Bangalore,12,Networking / Security
+2022,siem,Chennai,2,Networking / Security
+2022,siem,Gurgaon,5,Networking / Security
+2022,siem,Hyderabad,6,Networking / Security
+2022,siem,Mumbai,5,Networking / Security
+2022,siem,Noida,2,Networking / Security
+2022,siem,Pune,6,Networking / Security
+2022,snowflake,Bangalore,29,Data Engineering / Big Data
+2022,snowflake,Chennai,5,Data Engineering / Big Data
+2022,snowflake,Delhi,1,Data Engineering / Big Data
+2022,snowflake,Gurgaon,2,Data Engineering / Big Data
+2022,snowflake,Hyderabad,4,Data Engineering / Big Data
+2022,snowflake,Mumbai,11,Data Engineering / Big Data
+2022,snowflake,Noida,5,Data Engineering / Big Data
+2022,snowflake,Pune,11,Data Engineering / Big Data
+2022,soc,Bangalore,75,Networking / Security
+2022,soc,Chennai,21,Networking / Security
+2022,soc,Gurgaon,32,Networking / Security
+2022,soc,Hyderabad,58,Networking / Security
+2022,soc,Mumbai,54,Networking / Security
+2022,soc,Noida,28,Networking / Security
+2022,soc,Pune,31,Networking / Security
+2022,spark,Bangalore,47,Data Engineering / Big Data
+2022,spark,Chennai,15,Data Engineering / Big Data
+2022,spark,Gurgaon,12,Data Engineering / Big Data
+2022,spark,Hyderabad,29,Data Engineering / Big Data
+2022,spark,Mumbai,19,Data Engineering / Big Data
+2022,spark,Noida,13,Data Engineering / Big Data
+2022,spark,Pune,17,Data Engineering / Big Data
+2022,spring,Bangalore,91,Programming / Backend
+2022,spring,Chennai,27,Programming / Backend
+2022,spring,Delhi,2,Programming / Backend
+2022,spring,Gurgaon,21,Programming / Backend
+2022,spring,Hyderabad,63,Programming / Backend
+2022,spring,Mumbai,63,Programming / Backend
+2022,spring,Noida,17,Programming / Backend
+2022,spring,Pune,47,Programming / Backend
+2022,spring boot,Bangalore,70,Programming / Backend
+2022,spring boot,Chennai,19,Programming / Backend
+2022,spring boot,Delhi,2,Programming / Backend
+2022,spring boot,Gurgaon,18,Programming / Backend
+2022,spring boot,Hyderabad,39,Programming / Backend
+2022,spring boot,Mumbai,52,Programming / Backend
+2022,spring boot,Noida,18,Programming / Backend
+2022,spring boot,Pune,41,Programming / Backend
+2022,sql,Bangalore,298,Data Science / Analytics
+2022,sql,Chennai,110,Data Science / Analytics
+2022,sql,Delhi,7,Data Science / Analytics
+2022,sql,Gurgaon,80,Data Science / Analytics
+2022,sql,Hyderabad,185,Data Science / Analytics
+2022,sql,Mumbai,130,Data Science / Analytics
+2022,sql,Noida,97,Data Science / Analytics
+2022,sql,Pune,135,Data Science / Analytics
+2022,sqlite,Bangalore,4,Database
+2022,sqlite,Chennai,2,Database
+2022,sqlite,Gurgaon,2,Database
+2022,sqlite,Hyderabad,2,Database
+2022,sqlite,Pune,4,Database
+2022,struts,Bangalore,2,Programming / Backend
+2022,struts,Hyderabad,2,Programming / Backend
+2022,struts,Noida,1,Programming / Backend
+2022,swift,Bangalore,9,Programming / Backend
+2022,swift,Chennai,3,Programming / Backend
+2022,swift,Gurgaon,2,Programming / Backend
+2022,swift,Hyderabad,5,Programming / Backend
+2022,swift,Mumbai,2,Programming / Backend
+2022,swift,Noida,3,Programming / Backend
+2022,swift,Pune,3,Programming / Backend
+2022,system design,Bangalore,14,Programming / Backend
+2022,system design,Chennai,8,Programming / Backend
+2022,system design,Gurgaon,6,Programming / Backend
+2022,system design,Hyderabad,12,Programming / Backend
+2022,system design,Mumbai,8,Programming / Backend
+2022,system design,Noida,8,Programming / Backend
+2022,system design,Pune,12,Programming / Backend
+2022,tableau,Bangalore,14,Data Science / Analytics
+2022,tableau,Chennai,3,Data Science / Analytics
+2022,tableau,Gurgaon,4,Data Science / Analytics
+2022,tableau,Hyderabad,15,Data Science / Analytics
+2022,tableau,Mumbai,16,Data Science / Analytics
+2022,tableau,Noida,4,Data Science / Analytics
+2022,tableau,Pune,9,Data Science / Analytics
+2022,tailwind,Chennai,1,Web Development
+2022,tailwind,Hyderabad,1,Web Development
+2022,tailwind,Noida,1,Web Development
+2022,tailwind,Pune,1,Web Development
+2022,tensorflow,Bangalore,15,Data Science / Analytics
+2022,tensorflow,Chennai,5,Data Science / Analytics
+2022,tensorflow,Gurgaon,3,Data Science / Analytics
+2022,tensorflow,Hyderabad,10,Data Science / Analytics
+2022,tensorflow,Mumbai,10,Data Science / Analytics
+2022,tensorflow,Noida,3,Data Science / Analytics
+2022,tensorflow,Pune,3,Data Science / Analytics
+2022,terraform,Bangalore,14,Cloud / DevOps
+2022,terraform,Chennai,8,Cloud / DevOps
+2022,terraform,Delhi,1,Cloud / DevOps
+2022,terraform,Gurgaon,2,Cloud / DevOps
+2022,terraform,Hyderabad,15,Cloud / DevOps
+2022,terraform,Mumbai,13,Cloud / DevOps
+2022,terraform,Noida,2,Cloud / DevOps
+2022,terraform,Pune,7,Cloud / DevOps
+2022,testng,Bangalore,2,Testing / QA
+2022,testng,Gurgaon,2,Testing / QA
+2022,testng,Hyderabad,1,Testing / QA
+2022,testng,Mumbai,2,Testing / QA
+2022,typescript,Bangalore,15,Web Development
+2022,typescript,Chennai,8,Web Development
+2022,typescript,Delhi,1,Web Development
+2022,typescript,Gurgaon,2,Web Development
+2022,typescript,Hyderabad,15,Web Development
+2022,typescript,Mumbai,15,Web Development
+2022,typescript,Noida,8,Web Development
+2022,typescript,Pune,13,Web Development
+2022,vpn,Bangalore,10,Networking / Security
+2022,vpn,Chennai,3,Networking / Security
+2022,vpn,Gurgaon,2,Networking / Security
+2022,vpn,Hyderabad,4,Networking / Security
+2022,vpn,Mumbai,4,Networking / Security
+2022,vpn,Noida,3,Networking / Security
+2022,vpn,Pune,3,Networking / Security
+2022,vue,Bangalore,2,Web Development
+2022,vue,Chennai,4,Web Development
+2022,vue,Gurgaon,2,Web Development
+2022,vue,Hyderabad,2,Web Development
+2022,vue,Mumbai,4,Web Development
+2022,vue,Noida,2,Web Development
+2022,vue,Pune,1,Web Development
+2022,xamarin,Bangalore,1,Mobile Development
+2023,airflow,Bangalore,9,Data Engineering / Big Data
+2023,airflow,Chennai,7,Data Engineering / Big Data
+2023,airflow,Delhi,2,Data Engineering / Big Data
+2023,airflow,Gurgaon,10,Data Engineering / Big Data
+2023,airflow,Hyderabad,8,Data Engineering / Big Data
+2023,airflow,Mumbai,3,Data Engineering / Big Data
+2023,airflow,Noida,6,Data Engineering / Big Data
+2023,algorithms,Bangalore,37,Programming / Backend
+2023,algorithms,Chennai,10,Programming / Backend
+2023,algorithms,Delhi,1,Programming / Backend
+2023,algorithms,Gurgaon,11,Programming / Backend
+2023,algorithms,Hyderabad,18,Programming / Backend
+2023,algorithms,Mumbai,17,Programming / Backend
+2023,algorithms,Noida,11,Programming / Backend
+2023,algorithms,Pune,14,Programming / Backend
+2023,android,Bangalore,27,Mobile Development
+2023,android,Chennai,6,Mobile Development
+2023,android,Delhi,1,Mobile Development
+2023,android,Gurgaon,7,Mobile Development
+2023,android,Hyderabad,24,Mobile Development
+2023,android,Mumbai,4,Mobile Development
+2023,android,Noida,3,Mobile Development
+2023,android,Pune,14,Mobile Development
+2023,angular,Bangalore,43,Web Development
+2023,angular,Chennai,18,Web Development
+2023,angular,Delhi,1,Web Development
+2023,angular,Gurgaon,16,Web Development
+2023,angular,Hyderabad,29,Web Development
+2023,angular,Mumbai,31,Web Development
+2023,angular,Noida,12,Web Development
+2023,angular,Pune,25,Web Development
+2023,ansible,Bangalore,17,Cloud / DevOps
+2023,ansible,Chennai,3,Cloud / DevOps
+2023,ansible,Delhi,1,Cloud / DevOps
+2023,ansible,Gurgaon,4,Cloud / DevOps
+2023,ansible,Hyderabad,5,Cloud / DevOps
+2023,ansible,Mumbai,5,Cloud / DevOps
+2023,ansible,Noida,3,Cloud / DevOps
+2023,ansible,Pune,9,Cloud / DevOps
+2023,asp.net,Bangalore,20,Programming / Backend
+2023,asp.net,Chennai,17,Programming / Backend
+2023,asp.net,Gurgaon,9,Programming / Backend
+2023,asp.net,Hyderabad,19,Programming / Backend
+2023,asp.net,Mumbai,16,Programming / Backend
+2023,asp.net,Noida,3,Programming / Backend
+2023,asp.net,Pune,15,Programming / Backend
+2023,automation testing,Bangalore,56,Testing / QA
+2023,automation testing,Chennai,18,Testing / QA
+2023,automation testing,Delhi,3,Testing / QA
+2023,automation testing,Gurgaon,17,Testing / QA
+2023,automation testing,Hyderabad,43,Testing / QA
+2023,automation testing,Mumbai,32,Testing / QA
+2023,automation testing,Noida,9,Testing / QA
+2023,automation testing,Pune,17,Testing / QA
+2023,aws,Bangalore,103,Cloud / DevOps
+2023,aws,Chennai,39,Cloud / DevOps
+2023,aws,Delhi,6,Cloud / DevOps
+2023,aws,Gurgaon,24,Cloud / DevOps
+2023,aws,Hyderabad,88,Cloud / DevOps
+2023,aws,Mumbai,58,Cloud / DevOps
+2023,aws,Noida,42,Cloud / DevOps
+2023,aws,Pune,54,Cloud / DevOps
+2023,azure,Bangalore,101,Cloud / DevOps
+2023,azure,Chennai,28,Cloud / DevOps
+2023,azure,Delhi,3,Cloud / DevOps
+2023,azure,Gurgaon,36,Cloud / DevOps
+2023,azure,Hyderabad,65,Cloud / DevOps
+2023,azure,Mumbai,49,Cloud / DevOps
+2023,azure,Noida,25,Cloud / DevOps
+2023,azure,Pune,65,Cloud / DevOps
+2023,bigquery,Bangalore,7,Data Engineering / Big Data
+2023,bigquery,Chennai,4,Data Engineering / Big Data
+2023,bigquery,Gurgaon,2,Data Engineering / Big Data
+2023,bigquery,Hyderabad,3,Data Engineering / Big Data
+2023,bigquery,Mumbai,2,Data Engineering / Big Data
+2023,bigquery,Noida,3,Data Engineering / Big Data
+2023,bigquery,Pune,3,Data Engineering / Big Data
+2023,bitbucket,Bangalore,2,Tools / Collaboration
+2023,bitbucket,Chennai,1,Tools / Collaboration
+2023,bitbucket,Hyderabad,1,Tools / Collaboration
+2023,bitbucket,Mumbai,2,Tools / Collaboration
+2023,bitbucket,Noida,2,Tools / Collaboration
+2023,blockchain,Bangalore,1,Emerging Tech
+2023,blockchain,Gurgaon,1,Emerging Tech
+2023,bootstrap,Bangalore,34,Web Development
+2023,bootstrap,Chennai,8,Web Development
+2023,bootstrap,Gurgaon,1,Web Development
+2023,bootstrap,Hyderabad,16,Web Development
+2023,bootstrap,Mumbai,8,Web Development
+2023,bootstrap,Noida,7,Web Development
+2023,bootstrap,Pune,14,Web Development
+2023,c++,Bangalore,116,Programming / Backend
+2023,c++,Chennai,31,Programming / Backend
+2023,c++,Gurgaon,24,Programming / Backend
+2023,c++,Hyderabad,81,Programming / Backend
+2023,c++,Mumbai,38,Programming / Backend
+2023,c++,Noida,19,Programming / Backend
+2023,c++,Pune,54,Programming / Backend
+2023,cassandra,Bangalore,2,Database
+2023,cassandra,Mumbai,3,Database
+2023,cassandra,Noida,1,Database
+2023,cassandra,Pune,3,Database
+2023,cloud architecture,Bangalore,7,Cloud / DevOps
+2023,cloud architecture,Chennai,3,Cloud / DevOps
+2023,cloud architecture,Delhi,1,Cloud / DevOps
+2023,cloud architecture,Gurgaon,2,Cloud / DevOps
+2023,cloud architecture,Hyderabad,3,Cloud / DevOps
+2023,cloud architecture,Mumbai,2,Cloud / DevOps
+2023,cloud architecture,Noida,1,Cloud / DevOps
+2023,cloud architecture,Pune,3,Cloud / DevOps
+2023,cloud computing,Bangalore,9,Cloud / DevOps
+2023,cloud computing,Chennai,3,Cloud / DevOps
+2023,cloud computing,Gurgaon,2,Cloud / DevOps
+2023,cloud computing,Hyderabad,12,Cloud / DevOps
+2023,cloud computing,Mumbai,3,Cloud / DevOps
+2023,cloud computing,Noida,5,Cloud / DevOps
+2023,cloud computing,Pune,4,Cloud / DevOps
+2023,computer vision,Bangalore,8,Data Science / Analytics
+2023,computer vision,Hyderabad,3,Data Science / Analytics
+2023,computer vision,Mumbai,1,Data Science / Analytics
+2023,computer vision,Noida,2,Data Science / Analytics
+2023,confluence,Bangalore,16,Tools / Collaboration
+2023,confluence,Chennai,3,Tools / Collaboration
+2023,confluence,Gurgaon,5,Tools / Collaboration
+2023,confluence,Hyderabad,7,Tools / Collaboration
+2023,confluence,Mumbai,4,Tools / Collaboration
+2023,confluence,Noida,1,Tools / Collaboration
+2023,confluence,Pune,4,Tools / Collaboration
+2023,css,Bangalore,317,Web Development
+2023,css,Chennai,56,Web Development
+2023,css,Delhi,3,Web Development
+2023,css,Gurgaon,35,Web Development
+2023,css,Hyderabad,188,Web Development
+2023,css,Mumbai,57,Web Development
+2023,css,Noida,54,Web Development
+2023,css,Pune,75,Web Development
+2023,cyber security,Bangalore,15,Networking / Security
+2023,cyber security,Chennai,5,Networking / Security
+2023,cyber security,Delhi,1,Networking / Security
+2023,cyber security,Gurgaon,2,Networking / Security
+2023,cyber security,Hyderabad,10,Networking / Security
+2023,cyber security,Mumbai,4,Networking / Security
+2023,cyber security,Noida,3,Networking / Security
+2023,cyber security,Pune,8,Networking / Security
+2023,cypress,Bangalore,2,Testing / QA
+2023,cypress,Chennai,1,Testing / QA
+2023,cypress,Hyderabad,1,Testing / QA
+2023,cypress,Mumbai,3,Testing / QA
+2023,cypress,Noida,2,Testing / QA
+2023,cypress,Pune,1,Testing / QA
+2023,data analysis,Bangalore,96,Data Science / Analytics
+2023,data analysis,Chennai,21,Data Science / Analytics
+2023,data analysis,Delhi,2,Data Science / Analytics
+2023,data analysis,Gurgaon,29,Data Science / Analytics
+2023,data analysis,Hyderabad,62,Data Science / Analytics
+2023,data analysis,Mumbai,59,Data Science / Analytics
+2023,data analysis,Noida,18,Data Science / Analytics
+2023,data analysis,Pune,59,Data Science / Analytics
+2023,data science,Bangalore,16,Data Science / Analytics
+2023,data science,Chennai,6,Data Science / Analytics
+2023,data science,Gurgaon,7,Data Science / Analytics
+2023,data science,Hyderabad,8,Data Science / Analytics
+2023,data science,Mumbai,10,Data Science / Analytics
+2023,data science,Noida,5,Data Science / Analytics
+2023,data science,Pune,9,Data Science / Analytics
+2023,data structures,Bangalore,19,Programming / Backend
+2023,data structures,Chennai,4,Programming / Backend
+2023,data structures,Gurgaon,7,Programming / Backend
+2023,data structures,Hyderabad,10,Programming / Backend
+2023,data structures,Mumbai,8,Programming / Backend
+2023,data structures,Noida,3,Programming / Backend
+2023,data structures,Pune,14,Programming / Backend
+2023,data warehousing,Bangalore,47,Data Engineering / Big Data
+2023,data warehousing,Chennai,12,Data Engineering / Big Data
+2023,data warehousing,Gurgaon,3,Data Engineering / Big Data
+2023,data warehousing,Hyderabad,26,Data Engineering / Big Data
+2023,data warehousing,Mumbai,16,Data Engineering / Big Data
+2023,data warehousing,Noida,5,Data Engineering / Big Data
+2023,data warehousing,Pune,14,Data Engineering / Big Data
+2023,databricks,Bangalore,4,Data Engineering / Big Data
+2023,databricks,Chennai,5,Data Engineering / Big Data
+2023,databricks,Gurgaon,4,Data Engineering / Big Data
+2023,databricks,Hyderabad,7,Data Engineering / Big Data
+2023,databricks,Mumbai,10,Data Engineering / Big Data
+2023,databricks,Noida,1,Data Engineering / Big Data
+2023,databricks,Pune,6,Data Engineering / Big Data
+2023,deep learning,Bangalore,11,Data Science / Analytics
+2023,deep learning,Chennai,2,Data Science / Analytics
+2023,deep learning,Gurgaon,3,Data Science / Analytics
+2023,deep learning,Hyderabad,7,Data Science / Analytics
+2023,deep learning,Mumbai,5,Data Science / Analytics
+2023,deep learning,Noida,2,Data Science / Analytics
+2023,deep learning,Pune,8,Data Science / Analytics
+2023,django,Bangalore,14,Programming / Backend
+2023,django,Chennai,5,Programming / Backend
+2023,django,Gurgaon,3,Programming / Backend
+2023,django,Hyderabad,9,Programming / Backend
+2023,django,Mumbai,7,Programming / Backend
+2023,django,Noida,3,Programming / Backend
+2023,django,Pune,7,Programming / Backend
+2023,docker,Bangalore,39,Cloud / DevOps
+2023,docker,Chennai,9,Cloud / DevOps
+2023,docker,Delhi,1,Cloud / DevOps
+2023,docker,Gurgaon,5,Cloud / DevOps
+2023,docker,Hyderabad,17,Cloud / DevOps
+2023,docker,Mumbai,18,Cloud / DevOps
+2023,docker,Noida,10,Cloud / DevOps
+2023,docker,Pune,13,Cloud / DevOps
+2023,ethical hacking,Mumbai,1,Networking / Security
+2023,etl,Bangalore,52,Data Engineering / Big Data
+2023,etl,Chennai,8,Data Engineering / Big Data
+2023,etl,Gurgaon,8,Data Engineering / Big Data
+2023,etl,Hyderabad,32,Data Engineering / Big Data
+2023,etl,Mumbai,25,Data Engineering / Big Data
+2023,etl,Noida,13,Data Engineering / Big Data
+2023,etl,Pune,27,Data Engineering / Big Data
+2023,excel,Bangalore,128,Data Science / Analytics
+2023,excel,Chennai,43,Data Science / Analytics
+2023,excel,Delhi,8,Data Science / Analytics
+2023,excel,Gurgaon,41,Data Science / Analytics
+2023,excel,Hyderabad,74,Data Science / Analytics
+2023,excel,Mumbai,98,Data Science / Analytics
+2023,excel,Noida,41,Data Science / Analytics
+2023,excel,Pune,74,Data Science / Analytics
+2023,fastapi,Gurgaon,1,Programming / Backend
+2023,fastapi,Mumbai,2,Programming / Backend
+2023,fastapi,Pune,2,Programming / Backend
+2023,firebase,Bangalore,1,Database
+2023,firebase,Chennai,2,Database
+2023,firebase,Mumbai,3,Database
+2023,firebase,Pune,1,Database
+2023,firewall,Bangalore,9,Networking / Security
+2023,firewall,Chennai,5,Networking / Security
+2023,firewall,Gurgaon,2,Networking / Security
+2023,firewall,Hyderabad,6,Networking / Security
+2023,firewall,Mumbai,4,Networking / Security
+2023,firewall,Noida,2,Networking / Security
+2023,firewall,Pune,3,Networking / Security
+2023,flask,Bangalore,8,Programming / Backend
+2023,flask,Chennai,4,Programming / Backend
+2023,flask,Gurgaon,5,Programming / Backend
+2023,flask,Hyderabad,4,Programming / Backend
+2023,flask,Mumbai,8,Programming / Backend
+2023,flask,Pune,6,Programming / Backend
+2023,flutter,Bangalore,6,Mobile Development
+2023,flutter,Chennai,2,Mobile Development
+2023,flutter,Hyderabad,2,Mobile Development
+2023,flutter,Mumbai,2,Mobile Development
+2023,flutter,Noida,1,Mobile Development
+2023,flutter,Pune,1,Mobile Development
+2023,gcp,Bangalore,37,Cloud / DevOps
+2023,gcp,Chennai,17,Cloud / DevOps
+2023,gcp,Gurgaon,11,Cloud / DevOps
+2023,gcp,Hyderabad,38,Cloud / DevOps
+2023,gcp,Mumbai,25,Cloud / DevOps
+2023,gcp,Noida,11,Cloud / DevOps
+2023,gcp,Pune,20,Cloud / DevOps
+2023,git,Bangalore,140,Tools / Collaboration
+2023,git,Chennai,59,Tools / Collaboration
+2023,git,Delhi,8,Tools / Collaboration
+2023,git,Gurgaon,48,Tools / Collaboration
+2023,git,Hyderabad,104,Tools / Collaboration
+2023,git,Mumbai,85,Tools / Collaboration
+2023,git,Noida,60,Tools / Collaboration
+2023,git,Pune,139,Tools / Collaboration
+2023,github,Bangalore,17,Tools / Collaboration
+2023,github,Chennai,12,Tools / Collaboration
+2023,github,Delhi,3,Tools / Collaboration
+2023,github,Gurgaon,10,Tools / Collaboration
+2023,github,Hyderabad,18,Tools / Collaboration
+2023,github,Mumbai,14,Tools / Collaboration
+2023,github,Noida,9,Tools / Collaboration
+2023,github,Pune,15,Tools / Collaboration
+2023,gitlab ci,Bangalore,2,Cloud / DevOps
+2023,gitlab ci,Chennai,1,Cloud / DevOps
+2023,gitlab ci,Gurgaon,4,Cloud / DevOps
+2023,gitlab ci,Mumbai,1,Cloud / DevOps
+2023,golang,Bangalore,10,Programming / Backend
+2023,golang,Chennai,4,Programming / Backend
+2023,golang,Gurgaon,2,Programming / Backend
+2023,golang,Hyderabad,5,Programming / Backend
+2023,golang,Mumbai,7,Programming / Backend
+2023,golang,Noida,2,Programming / Backend
+2023,golang,Pune,4,Programming / Backend
+2023,google cloud,Bangalore,1,Cloud / DevOps
+2023,google cloud,Chennai,1,Cloud / DevOps
+2023,google cloud,Hyderabad,5,Cloud / DevOps
+2023,google cloud,Mumbai,3,Cloud / DevOps
+2023,google cloud,Noida,1,Cloud / DevOps
+2023,google cloud,Pune,1,Cloud / DevOps
+2023,graphql,Bangalore,4,Programming / Backend
+2023,graphql,Chennai,1,Programming / Backend
+2023,graphql,Gurgaon,1,Programming / Backend
+2023,graphql,Hyderabad,6,Programming / Backend
+2023,graphql,Mumbai,2,Programming / Backend
+2023,graphql,Pune,2,Programming / Backend
+2023,hadoop,Bangalore,23,Data Engineering / Big Data
+2023,hadoop,Chennai,8,Data Engineering / Big Data
+2023,hadoop,Gurgaon,3,Data Engineering / Big Data
+2023,hadoop,Hyderabad,12,Data Engineering / Big Data
+2023,hadoop,Mumbai,5,Data Engineering / Big Data
+2023,hadoop,Noida,8,Data Engineering / Big Data
+2023,hadoop,Pune,4,Data Engineering / Big Data
+2023,hibernate,Bangalore,63,Programming / Backend
+2023,hibernate,Chennai,13,Programming / Backend
+2023,hibernate,Gurgaon,11,Programming / Backend
+2023,hibernate,Hyderabad,29,Programming / Backend
+2023,hibernate,Mumbai,24,Programming / Backend
+2023,hibernate,Noida,7,Programming / Backend
+2023,hibernate,Pune,40,Programming / Backend
+2023,html,Bangalore,80,Web Development
+2023,html,Chennai,36,Web Development
+2023,html,Delhi,2,Web Development
+2023,html,Gurgaon,22,Web Development
+2023,html,Hyderabad,50,Web Development
+2023,html,Mumbai,27,Web Development
+2023,html,Noida,22,Web Development
+2023,html,Pune,37,Web Development
+2023,ids,Bangalore,2,Networking / Security
+2023,ids,Hyderabad,1,Networking / Security
+2023,ids,Mumbai,2,Networking / Security
+2023,ids,Noida,3,Networking / Security
+2023,ids,Pune,1,Networking / Security
+2023,ios,Bangalore,23,Mobile Development
+2023,ios,Chennai,7,Mobile Development
+2023,ios,Delhi,1,Mobile Development
+2023,ios,Gurgaon,3,Mobile Development
+2023,ios,Hyderabad,10,Mobile Development
+2023,ios,Mumbai,2,Mobile Development
+2023,ios,Noida,9,Mobile Development
+2023,ios,Pune,8,Mobile Development
+2023,iot,Bangalore,20,Emerging Tech
+2023,iot,Chennai,3,Emerging Tech
+2023,iot,Gurgaon,6,Emerging Tech
+2023,iot,Hyderabad,18,Emerging Tech
+2023,iot,Mumbai,5,Emerging Tech
+2023,iot,Noida,5,Emerging Tech
+2023,iot,Pune,10,Emerging Tech
+2023,ips,Bangalore,8,Networking / Security
+2023,ips,Chennai,4,Networking / Security
+2023,ips,Gurgaon,1,Networking / Security
+2023,ips,Hyderabad,5,Networking / Security
+2023,ips,Mumbai,4,Networking / Security
+2023,ips,Noida,2,Networking / Security
+2023,ips,Pune,6,Networking / Security
+2023,java,Bangalore,360,Programming / Backend
+2023,java,Chennai,107,Programming / Backend
+2023,java,Delhi,10,Programming / Backend
+2023,java,Gurgaon,86,Programming / Backend
+2023,java,Hyderabad,213,Programming / Backend
+2023,java,Mumbai,172,Programming / Backend
+2023,java,Noida,92,Programming / Backend
+2023,java,Pune,158,Programming / Backend
+2023,javascript,Bangalore,151,Web Development
+2023,javascript,Chennai,58,Web Development
+2023,javascript,Delhi,1,Web Development
+2023,javascript,Gurgaon,25,Web Development
+2023,javascript,Hyderabad,108,Web Development
+2023,javascript,Mumbai,59,Web Development
+2023,javascript,Noida,37,Web Development
+2023,javascript,Pune,74,Web Development
+2023,jenkins,Bangalore,8,Cloud / DevOps
+2023,jenkins,Chennai,15,Cloud / DevOps
+2023,jenkins,Delhi,3,Cloud / DevOps
+2023,jenkins,Gurgaon,15,Cloud / DevOps
+2023,jenkins,Hyderabad,7,Cloud / DevOps
+2023,jenkins,Mumbai,5,Cloud / DevOps
+2023,jenkins,Noida,7,Cloud / DevOps
+2023,jenkins,Pune,4,Cloud / DevOps
+2023,jira,Bangalore,31,Tools / Collaboration
+2023,jira,Chennai,19,Tools / Collaboration
+2023,jira,Delhi,1,Tools / Collaboration
+2023,jira,Gurgaon,8,Tools / Collaboration
+2023,jira,Hyderabad,13,Tools / Collaboration
+2023,jira,Mumbai,11,Tools / Collaboration
+2023,jira,Noida,9,Tools / Collaboration
+2023,jira,Pune,13,Tools / Collaboration
+2023,jquery,Bangalore,26,Web Development
+2023,jquery,Chennai,8,Web Development
+2023,jquery,Delhi,1,Web Development
+2023,jquery,Gurgaon,5,Web Development
+2023,jquery,Hyderabad,15,Web Development
+2023,jquery,Mumbai,8,Web Development
+2023,jquery,Noida,14,Web Development
+2023,jquery,Pune,11,Web Development
+2023,junit,Bangalore,11,Testing / QA
+2023,junit,Chennai,1,Testing / QA
+2023,junit,Hyderabad,1,Testing / QA
+2023,junit,Mumbai,4,Testing / QA
+2023,junit,Noida,4,Testing / QA
+2023,junit,Pune,2,Testing / QA
+2023,kafka,Bangalore,20,Data Engineering / Big Data
+2023,kafka,Chennai,12,Data Engineering / Big Data
+2023,kafka,Gurgaon,11,Data Engineering / Big Data
+2023,kafka,Hyderabad,10,Data Engineering / Big Data
+2023,kafka,Mumbai,7,Data Engineering / Big Data
+2023,kafka,Noida,6,Data Engineering / Big Data
+2023,kafka,Pune,10,Data Engineering / Big Data
+2023,kotlin,Bangalore,4,Programming / Backend
+2023,kotlin,Chennai,3,Programming / Backend
+2023,kotlin,Gurgaon,3,Programming / Backend
+2023,kotlin,Hyderabad,5,Programming / Backend
+2023,kotlin,Mumbai,2,Programming / Backend
+2023,kotlin,Noida,2,Programming / Backend
+2023,kotlin,Pune,5,Programming / Backend
+2023,kubernetes,Bangalore,78,Cloud / DevOps
+2023,kubernetes,Chennai,24,Cloud / DevOps
+2023,kubernetes,Delhi,5,Cloud / DevOps
+2023,kubernetes,Gurgaon,18,Cloud / DevOps
+2023,kubernetes,Hyderabad,41,Cloud / DevOps
+2023,kubernetes,Mumbai,32,Cloud / DevOps
+2023,kubernetes,Noida,18,Cloud / DevOps
+2023,kubernetes,Pune,28,Cloud / DevOps
+2023,laravel,Bangalore,1,Programming / Backend
+2023,laravel,Chennai,1,Programming / Backend
+2023,laravel,Delhi,1,Programming / Backend
+2023,laravel,Hyderabad,3,Programming / Backend
+2023,laravel,Mumbai,3,Programming / Backend
+2023,laravel,Pune,3,Programming / Backend
+2023,linux,Bangalore,55,Cloud / DevOps
+2023,linux,Chennai,34,Cloud / DevOps
+2023,linux,Delhi,1,Cloud / DevOps
+2023,linux,Gurgaon,24,Cloud / DevOps
+2023,linux,Hyderabad,37,Cloud / DevOps
+2023,linux,Mumbai,17,Cloud / DevOps
+2023,linux,Noida,22,Cloud / DevOps
+2023,linux,Pune,44,Cloud / DevOps
+2023,load testing,Chennai,1,Testing / QA
+2023,load testing,Hyderabad,1,Testing / QA
+2023,load testing,Mumbai,2,Testing / QA
+2023,load testing,Pune,2,Testing / QA
+2023,looker,Bangalore,1,Data Science / Analytics
+2023,machine learning,Bangalore,75,Data Science / Analytics
+2023,machine learning,Chennai,20,Data Science / Analytics
+2023,machine learning,Delhi,4,Data Science / Analytics
+2023,machine learning,Gurgaon,12,Data Science / Analytics
+2023,machine learning,Hyderabad,45,Data Science / Analytics
+2023,machine learning,Mumbai,39,Data Science / Analytics
+2023,machine learning,Noida,14,Data Science / Analytics
+2023,machine learning,Pune,32,Data Science / Analytics
+2023,manual testing,Bangalore,30,Testing / QA
+2023,manual testing,Chennai,9,Testing / QA
+2023,manual testing,Delhi,1,Testing / QA
+2023,manual testing,Gurgaon,3,Testing / QA
+2023,manual testing,Hyderabad,29,Testing / QA
+2023,manual testing,Mumbai,15,Testing / QA
+2023,manual testing,Noida,4,Testing / QA
+2023,manual testing,Pune,16,Testing / QA
+2023,matlab,Bangalore,10,Other
+2023,matlab,Gurgaon,1,Other
+2023,matlab,Hyderabad,4,Other
+2023,matlab,Mumbai,2,Other
+2023,matlab,Noida,2,Other
+2023,matlab,Pune,2,Other
+2023,microservices,Bangalore,58,Programming / Backend
+2023,microservices,Chennai,31,Programming / Backend
+2023,microservices,Delhi,1,Programming / Backend
+2023,microservices,Gurgaon,13,Programming / Backend
+2023,microservices,Hyderabad,43,Programming / Backend
+2023,microservices,Mumbai,51,Programming / Backend
+2023,microservices,Noida,17,Programming / Backend
+2023,microservices,Pune,37,Programming / Backend
+2023,mongodb,Bangalore,17,Database
+2023,mongodb,Chennai,2,Database
+2023,mongodb,Delhi,1,Database
+2023,mongodb,Gurgaon,3,Database
+2023,mongodb,Hyderabad,8,Database
+2023,mongodb,Mumbai,11,Database
+2023,mongodb,Noida,6,Database
+2023,mongodb,Pune,10,Database
+2023,mysql,Bangalore,21,Database
+2023,mysql,Chennai,11,Database
+2023,mysql,Delhi,1,Database
+2023,mysql,Gurgaon,7,Database
+2023,mysql,Hyderabad,19,Database
+2023,mysql,Mumbai,18,Database
+2023,mysql,Noida,11,Database
+2023,mysql,Pune,24,Database
+2023,nagios,Bangalore,1,Cloud / DevOps
+2023,nagios,Hyderabad,5,Cloud / DevOps
+2023,nagios,Mumbai,1,Cloud / DevOps
+2023,neo4j,Pune,1,Database
+2023,networking,Bangalore,105,Networking / Security
+2023,networking,Chennai,37,Networking / Security
+2023,networking,Delhi,5,Networking / Security
+2023,networking,Gurgaon,22,Networking / Security
+2023,networking,Hyderabad,58,Networking / Security
+2023,networking,Mumbai,58,Networking / Security
+2023,networking,Noida,23,Networking / Security
+2023,networking,Pune,69,Networking / Security
+2023,nlp,Bangalore,2,Data Science / Analytics
+2023,nlp,Chennai,3,Data Science / Analytics
+2023,nlp,Gurgaon,1,Data Science / Analytics
+2023,nlp,Hyderabad,1,Data Science / Analytics
+2023,nlp,Noida,1,Data Science / Analytics
+2023,nlp,Pune,1,Data Science / Analytics
+2023,node js,Chennai,1,Web Development
+2023,node js,Mumbai,1,Web Development
+2023,numpy,Bangalore,8,Data Science / Analytics
+2023,numpy,Chennai,1,Data Science / Analytics
+2023,numpy,Gurgaon,2,Data Science / Analytics
+2023,numpy,Hyderabad,2,Data Science / Analytics
+2023,numpy,Mumbai,5,Data Science / Analytics
+2023,oop,Bangalore,28,Programming / Backend
+2023,oop,Chennai,11,Programming / Backend
+2023,oop,Gurgaon,7,Programming / Backend
+2023,oop,Hyderabad,20,Programming / Backend
+2023,oop,Mumbai,15,Programming / Backend
+2023,oop,Noida,6,Programming / Backend
+2023,oop,Pune,10,Programming / Backend
+2023,oracle,Bangalore,156,Database
+2023,oracle,Chennai,34,Database
+2023,oracle,Delhi,2,Database
+2023,oracle,Gurgaon,25,Database
+2023,oracle,Hyderabad,76,Database
+2023,oracle,Mumbai,34,Database
+2023,oracle,Noida,31,Database
+2023,oracle,Pune,73,Database
+2023,oracle erp,Bangalore,3,Enterprise / CRM
+2023,oracle erp,Chennai,1,Enterprise / CRM
+2023,oracle erp,Gurgaon,2,Enterprise / CRM
+2023,oracle erp,Hyderabad,1,Enterprise / CRM
+2023,oracle erp,Mumbai,1,Enterprise / CRM
+2023,oracle erp,Pune,2,Enterprise / CRM
+2023,pandas,Bangalore,9,Data Science / Analytics
+2023,pandas,Chennai,1,Data Science / Analytics
+2023,pandas,Gurgaon,4,Data Science / Analytics
+2023,pandas,Hyderabad,2,Data Science / Analytics
+2023,pandas,Mumbai,6,Data Science / Analytics
+2023,pandas,Noida,1,Data Science / Analytics
+2023,pandas,Pune,2,Data Science / Analytics
+2023,penetration testing,Bangalore,3,Networking / Security
+2023,penetration testing,Chennai,4,Networking / Security
+2023,penetration testing,Gurgaon,2,Networking / Security
+2023,penetration testing,Hyderabad,1,Networking / Security
+2023,penetration testing,Mumbai,3,Networking / Security
+2023,penetration testing,Noida,2,Networking / Security
+2023,performance testing,Bangalore,16,Testing / QA
+2023,performance testing,Chennai,9,Testing / QA
+2023,performance testing,Gurgaon,4,Testing / QA
+2023,performance testing,Hyderabad,15,Testing / QA
+2023,performance testing,Mumbai,4,Testing / QA
+2023,performance testing,Noida,4,Testing / QA
+2023,performance testing,Pune,10,Testing / QA
+2023,perl,Bangalore,7,Other
+2023,perl,Chennai,1,Other
+2023,perl,Hyderabad,4,Other
+2023,perl,Mumbai,3,Other
+2023,perl,Noida,4,Other
+2023,perl,Pune,6,Other
+2023,php,Bangalore,8,Programming / Backend
+2023,php,Chennai,2,Programming / Backend
+2023,php,Delhi,1,Programming / Backend
+2023,php,Gurgaon,5,Programming / Backend
+2023,php,Hyderabad,6,Programming / Backend
+2023,php,Mumbai,7,Programming / Backend
+2023,php,Noida,4,Programming / Backend
+2023,php,Pune,7,Programming / Backend
+2023,postgresql,Bangalore,18,Database
+2023,postgresql,Chennai,13,Database
+2023,postgresql,Delhi,1,Database
+2023,postgresql,Gurgaon,8,Database
+2023,postgresql,Hyderabad,18,Database
+2023,postgresql,Mumbai,16,Database
+2023,postgresql,Noida,12,Database
+2023,postgresql,Pune,14,Database
+2023,power bi,Bangalore,47,Data Science / Analytics
+2023,power bi,Chennai,13,Data Science / Analytics
+2023,power bi,Delhi,1,Data Science / Analytics
+2023,power bi,Gurgaon,10,Data Science / Analytics
+2023,power bi,Hyderabad,20,Data Science / Analytics
+2023,power bi,Mumbai,26,Data Science / Analytics
+2023,power bi,Noida,12,Data Science / Analytics
+2023,power bi,Pune,25,Data Science / Analytics
+2023,prometheus,Bangalore,1,Cloud / DevOps
+2023,prometheus,Gurgaon,1,Cloud / DevOps
+2023,prometheus,Hyderabad,1,Cloud / DevOps
+2023,prometheus,Mumbai,2,Cloud / DevOps
+2023,prometheus,Noida,1,Cloud / DevOps
+2023,pyspark,Bangalore,21,Data Engineering / Big Data
+2023,pyspark,Chennai,12,Data Engineering / Big Data
+2023,pyspark,Gurgaon,17,Data Engineering / Big Data
+2023,pyspark,Hyderabad,12,Data Engineering / Big Data
+2023,pyspark,Mumbai,15,Data Engineering / Big Data
+2023,pyspark,Noida,8,Data Engineering / Big Data
+2023,pyspark,Pune,11,Data Engineering / Big Data
+2023,python,Bangalore,320,Data Science / Analytics
+2023,python,Chennai,83,Data Science / Analytics
+2023,python,Delhi,9,Data Science / Analytics
+2023,python,Gurgaon,69,Data Science / Analytics
+2023,python,Hyderabad,217,Data Science / Analytics
+2023,python,Mumbai,140,Data Science / Analytics
+2023,python,Noida,66,Data Science / Analytics
+2023,python,Pune,129,Data Science / Analytics
+2023,pytorch,Bangalore,9,Data Science / Analytics
+2023,pytorch,Chennai,2,Data Science / Analytics
+2023,pytorch,Gurgaon,4,Data Science / Analytics
+2023,pytorch,Hyderabad,6,Data Science / Analytics
+2023,pytorch,Mumbai,5,Data Science / Analytics
+2023,pytorch,Pune,7,Data Science / Analytics
+2023,qlikview,Bangalore,1,Data Science / Analytics
+2023,qlikview,Delhi,1,Data Science / Analytics
+2023,qlikview,Gurgaon,2,Data Science / Analytics
+2023,qlikview,Hyderabad,3,Data Science / Analytics
+2023,qlikview,Mumbai,4,Data Science / Analytics
+2023,qlikview,Pune,2,Data Science / Analytics
+2023,react,Bangalore,71,Web Development
+2023,react,Chennai,21,Web Development
+2023,react,Delhi,2,Web Development
+2023,react,Gurgaon,27,Web Development
+2023,react,Hyderabad,47,Web Development
+2023,react,Mumbai,29,Web Development
+2023,react,Noida,30,Web Development
+2023,react,Pune,21,Web Development
+2023,react native,Bangalore,5,Mobile Development
+2023,react native,Chennai,2,Mobile Development
+2023,react native,Gurgaon,2,Mobile Development
+2023,react native,Hyderabad,7,Mobile Development
+2023,react native,Mumbai,2,Mobile Development
+2023,react native,Noida,3,Mobile Development
+2023,react native,Pune,4,Mobile Development
+2023,redis,Bangalore,3,Database
+2023,redis,Chennai,1,Database
+2023,redis,Hyderabad,3,Database
+2023,redis,Mumbai,2,Database
+2023,redis,Noida,2,Database
+2023,redis,Pune,1,Database
+2023,redshift,Bangalore,9,Data Engineering / Big Data
+2023,redshift,Chennai,3,Data Engineering / Big Data
+2023,redshift,Hyderabad,3,Data Engineering / Big Data
+2023,redshift,Mumbai,3,Data Engineering / Big Data
+2023,redshift,Pune,1,Data Engineering / Big Data
+2023,redux,Bangalore,22,Web Development
+2023,redux,Chennai,5,Web Development
+2023,redux,Delhi,2,Web Development
+2023,redux,Gurgaon,1,Web Development
+2023,redux,Hyderabad,9,Web Development
+2023,redux,Mumbai,5,Web Development
+2023,redux,Noida,4,Web Development
+2023,redux,Pune,7,Web Development
+2023,rest api,Bangalore,18,Programming / Backend
+2023,rest api,Chennai,6,Programming / Backend
+2023,rest api,Delhi,1,Programming / Backend
+2023,rest api,Gurgaon,3,Programming / Backend
+2023,rest api,Hyderabad,7,Programming / Backend
+2023,rest api,Mumbai,11,Programming / Backend
+2023,rest api,Noida,4,Programming / Backend
+2023,rest api,Pune,8,Programming / Backend
+2023,robotics,Bangalore,2,Emerging Tech
+2023,robotics,Chennai,1,Emerging Tech
+2023,robotics,Gurgaon,2,Emerging Tech
+2023,robotics,Hyderabad,3,Emerging Tech
+2023,robotics,Mumbai,1,Emerging Tech
+2023,robotics,Noida,2,Emerging Tech
+2023,robotics,Pune,3,Emerging Tech
+2023,ruby,Bangalore,6,Programming / Backend
+2023,ruby,Gurgaon,3,Programming / Backend
+2023,ruby,Mumbai,1,Programming / Backend
+2023,ruby,Noida,1,Programming / Backend
+2023,ruby,Pune,3,Programming / Backend
+2023,rust,Bangalore,2,Programming / Backend
+2023,rust,Chennai,1,Programming / Backend
+2023,rust,Gurgaon,2,Programming / Backend
+2023,rust,Mumbai,2,Programming / Backend
+2023,rust,Pune,2,Programming / Backend
+2023,salesforce,Bangalore,41,Enterprise / CRM
+2023,salesforce,Chennai,13,Enterprise / CRM
+2023,salesforce,Delhi,1,Enterprise / CRM
+2023,salesforce,Gurgaon,7,Enterprise / CRM
+2023,salesforce,Hyderabad,32,Enterprise / CRM
+2023,salesforce,Mumbai,13,Enterprise / CRM
+2023,salesforce,Noida,11,Enterprise / CRM
+2023,salesforce,Pune,15,Enterprise / CRM
+2023,sap,Bangalore,426,Enterprise / CRM
+2023,sap,Chennai,119,Enterprise / CRM
+2023,sap,Delhi,10,Enterprise / CRM
+2023,sap,Gurgaon,89,Enterprise / CRM
+2023,sap,Hyderabad,217,Enterprise / CRM
+2023,sap,Mumbai,126,Enterprise / CRM
+2023,sap,Noida,79,Enterprise / CRM
+2023,sap,Pune,154,Enterprise / CRM
+2023,sap bi,Bangalore,7,Other
+2023,sap bi,Chennai,4,Other
+2023,sap bi,Gurgaon,2,Other
+2023,sap bi,Hyderabad,7,Other
+2023,sap bi,Mumbai,3,Other
+2023,sap bi,Noida,1,Other
+2023,sap bi,Pune,3,Other
+2023,sass,Bangalore,3,Web Development
+2023,sass,Chennai,1,Web Development
+2023,sass,Gurgaon,1,Web Development
+2023,sass,Hyderabad,3,Web Development
+2023,sass,Noida,1,Web Development
+2023,sass,Pune,2,Web Development
+2023,scala,Bangalore,31,Programming / Backend
+2023,scala,Chennai,16,Programming / Backend
+2023,scala,Delhi,2,Programming / Backend
+2023,scala,Gurgaon,16,Programming / Backend
+2023,scala,Hyderabad,34,Programming / Backend
+2023,scala,Mumbai,12,Programming / Backend
+2023,scala,Noida,10,Programming / Backend
+2023,scala,Pune,13,Programming / Backend
+2023,selenium,Bangalore,35,Testing / QA
+2023,selenium,Chennai,10,Testing / QA
+2023,selenium,Delhi,2,Testing / QA
+2023,selenium,Gurgaon,15,Testing / QA
+2023,selenium,Hyderabad,20,Testing / QA
+2023,selenium,Mumbai,28,Testing / QA
+2023,selenium,Noida,8,Testing / QA
+2023,selenium,Pune,22,Testing / QA
+2023,servicenow,Bangalore,35,Enterprise / CRM
+2023,servicenow,Chennai,9,Enterprise / CRM
+2023,servicenow,Gurgaon,6,Enterprise / CRM
+2023,servicenow,Hyderabad,12,Enterprise / CRM
+2023,servicenow,Mumbai,10,Enterprise / CRM
+2023,servicenow,Noida,6,Enterprise / CRM
+2023,servicenow,Pune,11,Enterprise / CRM
+2023,shell scripting,Bangalore,18,Cloud / DevOps
+2023,shell scripting,Chennai,8,Cloud / DevOps
+2023,shell scripting,Delhi,1,Cloud / DevOps
+2023,shell scripting,Gurgaon,11,Cloud / DevOps
+2023,shell scripting,Hyderabad,5,Cloud / DevOps
+2023,shell scripting,Mumbai,4,Cloud / DevOps
+2023,shell scripting,Noida,4,Cloud / DevOps
+2023,shell scripting,Pune,5,Cloud / DevOps
+2023,siem,Bangalore,16,Networking / Security
+2023,siem,Chennai,6,Networking / Security
+2023,siem,Gurgaon,2,Networking / Security
+2023,siem,Hyderabad,10,Networking / Security
+2023,siem,Mumbai,8,Networking / Security
+2023,siem,Noida,2,Networking / Security
+2023,siem,Pune,4,Networking / Security
+2023,snowflake,Bangalore,21,Data Engineering / Big Data
+2023,snowflake,Chennai,7,Data Engineering / Big Data
+2023,snowflake,Gurgaon,5,Data Engineering / Big Data
+2023,snowflake,Hyderabad,10,Data Engineering / Big Data
+2023,snowflake,Mumbai,14,Data Engineering / Big Data
+2023,snowflake,Noida,4,Data Engineering / Big Data
+2023,snowflake,Pune,9,Data Engineering / Big Data
+2023,soc,Bangalore,73,Networking / Security
+2023,soc,Chennai,34,Networking / Security
+2023,soc,Delhi,6,Networking / Security
+2023,soc,Gurgaon,29,Networking / Security
+2023,soc,Hyderabad,62,Networking / Security
+2023,soc,Mumbai,56,Networking / Security
+2023,soc,Noida,28,Networking / Security
+2023,soc,Pune,39,Networking / Security
+2023,spark,Bangalore,36,Data Engineering / Big Data
+2023,spark,Chennai,19,Data Engineering / Big Data
+2023,spark,Delhi,1,Data Engineering / Big Data
+2023,spark,Gurgaon,17,Data Engineering / Big Data
+2023,spark,Hyderabad,24,Data Engineering / Big Data
+2023,spark,Mumbai,20,Data Engineering / Big Data
+2023,spark,Noida,11,Data Engineering / Big Data
+2023,spark,Pune,12,Data Engineering / Big Data
+2023,spring,Bangalore,86,Programming / Backend
+2023,spring,Chennai,37,Programming / Backend
+2023,spring,Delhi,2,Programming / Backend
+2023,spring,Gurgaon,22,Programming / Backend
+2023,spring,Hyderabad,49,Programming / Backend
+2023,spring,Mumbai,55,Programming / Backend
+2023,spring,Noida,31,Programming / Backend
+2023,spring,Pune,50,Programming / Backend
+2023,spring boot,Bangalore,63,Programming / Backend
+2023,spring boot,Chennai,22,Programming / Backend
+2023,spring boot,Delhi,1,Programming / Backend
+2023,spring boot,Gurgaon,22,Programming / Backend
+2023,spring boot,Hyderabad,34,Programming / Backend
+2023,spring boot,Mumbai,47,Programming / Backend
+2023,spring boot,Noida,25,Programming / Backend
+2023,spring boot,Pune,41,Programming / Backend
+2023,sql,Bangalore,269,Data Science / Analytics
+2023,sql,Chennai,117,Data Science / Analytics
+2023,sql,Delhi,4,Data Science / Analytics
+2023,sql,Gurgaon,72,Data Science / Analytics
+2023,sql,Hyderabad,197,Data Science / Analytics
+2023,sql,Mumbai,152,Data Science / Analytics
+2023,sql,Noida,86,Data Science / Analytics
+2023,sql,Pune,159,Data Science / Analytics
+2023,sqlite,Bangalore,6,Database
+2023,sqlite,Gurgaon,1,Database
+2023,sqlite,Hyderabad,3,Database
+2023,sqlite,Mumbai,1,Database
+2023,sqlite,Noida,1,Database
+2023,sqlite,Pune,4,Database
+2023,struts,Bangalore,1,Programming / Backend
+2023,struts,Hyderabad,1,Programming / Backend
+2023,struts,Mumbai,4,Programming / Backend
+2023,swift,Bangalore,6,Programming / Backend
+2023,swift,Chennai,1,Programming / Backend
+2023,swift,Delhi,1,Programming / Backend
+2023,swift,Gurgaon,1,Programming / Backend
+2023,swift,Hyderabad,3,Programming / Backend
+2023,swift,Mumbai,2,Programming / Backend
+2023,swift,Pune,1,Programming / Backend
+2023,system design,Bangalore,13,Programming / Backend
+2023,system design,Chennai,9,Programming / Backend
+2023,system design,Gurgaon,7,Programming / Backend
+2023,system design,Hyderabad,6,Programming / Backend
+2023,system design,Mumbai,6,Programming / Backend
+2023,system design,Noida,3,Programming / Backend
+2023,system design,Pune,9,Programming / Backend
+2023,tableau,Bangalore,11,Data Science / Analytics
+2023,tableau,Chennai,8,Data Science / Analytics
+2023,tableau,Gurgaon,4,Data Science / Analytics
+2023,tableau,Hyderabad,10,Data Science / Analytics
+2023,tableau,Mumbai,12,Data Science / Analytics
+2023,tableau,Noida,5,Data Science / Analytics
+2023,tableau,Pune,6,Data Science / Analytics
+2023,tailwind,Mumbai,1,Web Development
+2023,tailwind,Pune,1,Web Development
+2023,tensorflow,Bangalore,15,Data Science / Analytics
+2023,tensorflow,Chennai,5,Data Science / Analytics
+2023,tensorflow,Gurgaon,2,Data Science / Analytics
+2023,tensorflow,Hyderabad,7,Data Science / Analytics
+2023,tensorflow,Mumbai,6,Data Science / Analytics
+2023,tensorflow,Noida,3,Data Science / Analytics
+2023,tensorflow,Pune,9,Data Science / Analytics
+2023,terraform,Bangalore,16,Cloud / DevOps
+2023,terraform,Chennai,4,Cloud / DevOps
+2023,terraform,Gurgaon,3,Cloud / DevOps
+2023,terraform,Hyderabad,6,Cloud / DevOps
+2023,terraform,Mumbai,8,Cloud / DevOps
+2023,terraform,Noida,7,Cloud / DevOps
+2023,terraform,Pune,7,Cloud / DevOps
+2023,testng,Bangalore,3,Testing / QA
+2023,testng,Chennai,1,Testing / QA
+2023,testng,Gurgaon,1,Testing / QA
+2023,testng,Noida,1,Testing / QA
+2023,testng,Pune,1,Testing / QA
+2023,typescript,Bangalore,16,Web Development
+2023,typescript,Chennai,9,Web Development
+2023,typescript,Gurgaon,7,Web Development
+2023,typescript,Hyderabad,9,Web Development
+2023,typescript,Mumbai,9,Web Development
+2023,typescript,Noida,7,Web Development
+2023,typescript,Pune,14,Web Development
+2023,vpn,Bangalore,6,Networking / Security
+2023,vpn,Chennai,3,Networking / Security
+2023,vpn,Hyderabad,3,Networking / Security
+2023,vpn,Mumbai,5,Networking / Security
+2023,vpn,Noida,4,Networking / Security
+2023,vpn,Pune,5,Networking / Security
+2023,vue,Bangalore,4,Web Development
+2023,vue,Hyderabad,7,Web Development
+2023,vue,Mumbai,4,Web Development
+2023,vue,Noida,1,Web Development
+2023,vue,Pune,2,Web Development
+2023,xamarin,Hyderabad,2,Mobile Development
+2024,airflow,Bangalore,13,Data Engineering / Big Data
+2024,airflow,Chennai,4,Data Engineering / Big Data
+2024,airflow,Gurgaon,7,Data Engineering / Big Data
+2024,airflow,Hyderabad,5,Data Engineering / Big Data
+2024,airflow,Mumbai,3,Data Engineering / Big Data
+2024,airflow,Noida,5,Data Engineering / Big Data
+2024,airflow,Pune,2,Data Engineering / Big Data
+2024,algorithms,Bangalore,52,Programming / Backend
+2024,algorithms,Chennai,9,Programming / Backend
+2024,algorithms,Delhi,1,Programming / Backend
+2024,algorithms,Gurgaon,5,Programming / Backend
+2024,algorithms,Hyderabad,23,Programming / Backend
+2024,algorithms,Mumbai,14,Programming / Backend
+2024,algorithms,Noida,9,Programming / Backend
+2024,algorithms,Pune,13,Programming / Backend
+2024,android,Bangalore,29,Mobile Development
+2024,android,Chennai,9,Mobile Development
+2024,android,Gurgaon,3,Mobile Development
+2024,android,Hyderabad,17,Mobile Development
+2024,android,Mumbai,8,Mobile Development
+2024,android,Noida,1,Mobile Development
+2024,android,Pune,12,Mobile Development
+2024,angular,Bangalore,41,Web Development
+2024,angular,Chennai,22,Web Development
+2024,angular,Delhi,5,Web Development
+2024,angular,Gurgaon,14,Web Development
+2024,angular,Hyderabad,23,Web Development
+2024,angular,Mumbai,26,Web Development
+2024,angular,Noida,22,Web Development
+2024,angular,Pune,21,Web Development
+2024,ansible,Bangalore,14,Cloud / DevOps
+2024,ansible,Chennai,5,Cloud / DevOps
+2024,ansible,Gurgaon,3,Cloud / DevOps
+2024,ansible,Hyderabad,11,Cloud / DevOps
+2024,ansible,Mumbai,7,Cloud / DevOps
+2024,ansible,Noida,3,Cloud / DevOps
+2024,ansible,Pune,3,Cloud / DevOps
+2024,asp.net,Bangalore,19,Programming / Backend
+2024,asp.net,Chennai,4,Programming / Backend
+2024,asp.net,Gurgaon,4,Programming / Backend
+2024,asp.net,Hyderabad,10,Programming / Backend
+2024,asp.net,Mumbai,11,Programming / Backend
+2024,asp.net,Noida,6,Programming / Backend
+2024,asp.net,Pune,9,Programming / Backend
+2024,automation testing,Bangalore,55,Testing / QA
+2024,automation testing,Chennai,9,Testing / QA
+2024,automation testing,Gurgaon,8,Testing / QA
+2024,automation testing,Hyderabad,29,Testing / QA
+2024,automation testing,Mumbai,24,Testing / QA
+2024,automation testing,Noida,12,Testing / QA
+2024,automation testing,Pune,19,Testing / QA
+2024,aws,Bangalore,98,Cloud / DevOps
+2024,aws,Chennai,45,Cloud / DevOps
+2024,aws,Delhi,3,Cloud / DevOps
+2024,aws,Gurgaon,30,Cloud / DevOps
+2024,aws,Hyderabad,81,Cloud / DevOps
+2024,aws,Mumbai,46,Cloud / DevOps
+2024,aws,Noida,28,Cloud / DevOps
+2024,aws,Pune,52,Cloud / DevOps
+2024,azure,Bangalore,126,Cloud / DevOps
+2024,azure,Chennai,36,Cloud / DevOps
+2024,azure,Delhi,2,Cloud / DevOps
+2024,azure,Gurgaon,34,Cloud / DevOps
+2024,azure,Hyderabad,73,Cloud / DevOps
+2024,azure,Mumbai,67,Cloud / DevOps
+2024,azure,Noida,28,Cloud / DevOps
+2024,azure,Pune,51,Cloud / DevOps
+2024,bigquery,Bangalore,7,Data Engineering / Big Data
+2024,bigquery,Chennai,5,Data Engineering / Big Data
+2024,bigquery,Delhi,1,Data Engineering / Big Data
+2024,bigquery,Gurgaon,3,Data Engineering / Big Data
+2024,bigquery,Hyderabad,4,Data Engineering / Big Data
+2024,bigquery,Mumbai,2,Data Engineering / Big Data
+2024,bigquery,Noida,6,Data Engineering / Big Data
+2024,bigquery,Pune,4,Data Engineering / Big Data
+2024,bitbucket,Bangalore,4,Tools / Collaboration
+2024,bitbucket,Chennai,2,Tools / Collaboration
+2024,bitbucket,Delhi,1,Tools / Collaboration
+2024,bitbucket,Gurgaon,1,Tools / Collaboration
+2024,bitbucket,Hyderabad,1,Tools / Collaboration
+2024,bitbucket,Mumbai,2,Tools / Collaboration
+2024,blockchain,Hyderabad,1,Emerging Tech
+2024,blockchain,Mumbai,2,Emerging Tech
+2024,bootstrap,Bangalore,33,Web Development
+2024,bootstrap,Chennai,5,Web Development
+2024,bootstrap,Gurgaon,11,Web Development
+2024,bootstrap,Hyderabad,15,Web Development
+2024,bootstrap,Mumbai,5,Web Development
+2024,bootstrap,Noida,6,Web Development
+2024,bootstrap,Pune,9,Web Development
+2024,c++,Bangalore,118,Programming / Backend
+2024,c++,Chennai,28,Programming / Backend
+2024,c++,Delhi,1,Programming / Backend
+2024,c++,Gurgaon,17,Programming / Backend
+2024,c++,Hyderabad,67,Programming / Backend
+2024,c++,Mumbai,35,Programming / Backend
+2024,c++,Noida,23,Programming / Backend
+2024,c++,Pune,41,Programming / Backend
+2024,cassandra,Bangalore,3,Database
+2024,cassandra,Hyderabad,3,Database
+2024,cassandra,Mumbai,3,Database
+2024,cassandra,Noida,1,Database
+2024,cloud architecture,Bangalore,3,Cloud / DevOps
+2024,cloud architecture,Gurgaon,1,Cloud / DevOps
+2024,cloud architecture,Hyderabad,3,Cloud / DevOps
+2024,cloud computing,Bangalore,20,Cloud / DevOps
+2024,cloud computing,Chennai,1,Cloud / DevOps
+2024,cloud computing,Gurgaon,4,Cloud / DevOps
+2024,cloud computing,Hyderabad,8,Cloud / DevOps
+2024,cloud computing,Mumbai,3,Cloud / DevOps
+2024,cloud computing,Noida,1,Cloud / DevOps
+2024,cloud computing,Pune,9,Cloud / DevOps
+2024,computer vision,Bangalore,2,Data Science / Analytics
+2024,computer vision,Gurgaon,2,Data Science / Analytics
+2024,computer vision,Hyderabad,4,Data Science / Analytics
+2024,computer vision,Mumbai,1,Data Science / Analytics
+2024,computer vision,Noida,5,Data Science / Analytics
+2024,computer vision,Pune,3,Data Science / Analytics
+2024,confluence,Bangalore,6,Tools / Collaboration
+2024,confluence,Chennai,3,Tools / Collaboration
+2024,confluence,Hyderabad,6,Tools / Collaboration
+2024,confluence,Mumbai,4,Tools / Collaboration
+2024,confluence,Noida,5,Tools / Collaboration
+2024,confluence,Pune,3,Tools / Collaboration
+2024,css,Bangalore,286,Web Development
+2024,css,Chennai,60,Web Development
+2024,css,Delhi,3,Web Development
+2024,css,Gurgaon,61,Web Development
+2024,css,Hyderabad,168,Web Development
+2024,css,Mumbai,62,Web Development
+2024,css,Noida,51,Web Development
+2024,css,Pune,99,Web Development
+2024,cyber security,Bangalore,33,Networking / Security
+2024,cyber security,Chennai,5,Networking / Security
+2024,cyber security,Delhi,2,Networking / Security
+2024,cyber security,Gurgaon,2,Networking / Security
+2024,cyber security,Hyderabad,19,Networking / Security
+2024,cyber security,Mumbai,9,Networking / Security
+2024,cyber security,Noida,7,Networking / Security
+2024,cyber security,Pune,16,Networking / Security
+2024,cypress,Bangalore,4,Testing / QA
+2024,cypress,Chennai,1,Testing / QA
+2024,cypress,Hyderabad,2,Testing / QA
+2024,cypress,Noida,1,Testing / QA
+2024,cypress,Pune,3,Testing / QA
+2024,data analysis,Bangalore,90,Data Science / Analytics
+2024,data analysis,Chennai,26,Data Science / Analytics
+2024,data analysis,Gurgaon,27,Data Science / Analytics
+2024,data analysis,Hyderabad,55,Data Science / Analytics
+2024,data analysis,Mumbai,49,Data Science / Analytics
+2024,data analysis,Noida,25,Data Science / Analytics
+2024,data analysis,Pune,57,Data Science / Analytics
+2024,data science,Bangalore,13,Data Science / Analytics
+2024,data science,Chennai,6,Data Science / Analytics
+2024,data science,Gurgaon,2,Data Science / Analytics
+2024,data science,Hyderabad,6,Data Science / Analytics
+2024,data science,Mumbai,8,Data Science / Analytics
+2024,data science,Noida,5,Data Science / Analytics
+2024,data science,Pune,5,Data Science / Analytics
+2024,data structures,Bangalore,23,Programming / Backend
+2024,data structures,Chennai,10,Programming / Backend
+2024,data structures,Gurgaon,7,Programming / Backend
+2024,data structures,Hyderabad,16,Programming / Backend
+2024,data structures,Mumbai,11,Programming / Backend
+2024,data structures,Noida,5,Programming / Backend
+2024,data structures,Pune,9,Programming / Backend
+2024,data warehousing,Bangalore,46,Data Engineering / Big Data
+2024,data warehousing,Chennai,4,Data Engineering / Big Data
+2024,data warehousing,Gurgaon,7,Data Engineering / Big Data
+2024,data warehousing,Hyderabad,24,Data Engineering / Big Data
+2024,data warehousing,Mumbai,11,Data Engineering / Big Data
+2024,data warehousing,Noida,4,Data Engineering / Big Data
+2024,data warehousing,Pune,14,Data Engineering / Big Data
+2024,databricks,Bangalore,8,Data Engineering / Big Data
+2024,databricks,Chennai,8,Data Engineering / Big Data
+2024,databricks,Gurgaon,2,Data Engineering / Big Data
+2024,databricks,Hyderabad,5,Data Engineering / Big Data
+2024,databricks,Mumbai,6,Data Engineering / Big Data
+2024,databricks,Noida,1,Data Engineering / Big Data
+2024,databricks,Pune,3,Data Engineering / Big Data
+2024,deep learning,Bangalore,7,Data Science / Analytics
+2024,deep learning,Chennai,3,Data Science / Analytics
+2024,deep learning,Gurgaon,3,Data Science / Analytics
+2024,deep learning,Hyderabad,13,Data Science / Analytics
+2024,deep learning,Mumbai,5,Data Science / Analytics
+2024,deep learning,Noida,5,Data Science / Analytics
+2024,deep learning,Pune,4,Data Science / Analytics
+2024,django,Bangalore,12,Programming / Backend
+2024,django,Chennai,5,Programming / Backend
+2024,django,Gurgaon,8,Programming / Backend
+2024,django,Hyderabad,8,Programming / Backend
+2024,django,Mumbai,8,Programming / Backend
+2024,django,Noida,2,Programming / Backend
+2024,django,Pune,5,Programming / Backend
+2024,docker,Bangalore,40,Cloud / DevOps
+2024,docker,Chennai,10,Cloud / DevOps
+2024,docker,Delhi,1,Cloud / DevOps
+2024,docker,Gurgaon,10,Cloud / DevOps
+2024,docker,Hyderabad,17,Cloud / DevOps
+2024,docker,Mumbai,17,Cloud / DevOps
+2024,docker,Noida,11,Cloud / DevOps
+2024,docker,Pune,19,Cloud / DevOps
+2024,dynamodb,Bangalore,1,Database
+2024,dynamodb,Gurgaon,1,Database
+2024,dynamodb,Mumbai,1,Database
+2024,ethical hacking,Bangalore,3,Networking / Security
+2024,ethical hacking,Pune,1,Networking / Security
+2024,etl,Bangalore,70,Data Engineering / Big Data
+2024,etl,Chennai,12,Data Engineering / Big Data
+2024,etl,Delhi,1,Data Engineering / Big Data
+2024,etl,Gurgaon,15,Data Engineering / Big Data
+2024,etl,Hyderabad,32,Data Engineering / Big Data
+2024,etl,Mumbai,17,Data Engineering / Big Data
+2024,etl,Noida,12,Data Engineering / Big Data
+2024,etl,Pune,19,Data Engineering / Big Data
+2024,excel,Bangalore,131,Data Science / Analytics
+2024,excel,Chennai,44,Data Science / Analytics
+2024,excel,Delhi,3,Data Science / Analytics
+2024,excel,Gurgaon,36,Data Science / Analytics
+2024,excel,Hyderabad,73,Data Science / Analytics
+2024,excel,Mumbai,76,Data Science / Analytics
+2024,excel,Noida,47,Data Science / Analytics
+2024,excel,Pune,84,Data Science / Analytics
+2024,fastapi,Bangalore,1,Programming / Backend
+2024,fastapi,Chennai,2,Programming / Backend
+2024,fastapi,Gurgaon,1,Programming / Backend
+2024,fastapi,Hyderabad,1,Programming / Backend
+2024,fastapi,Mumbai,1,Programming / Backend
+2024,firebase,Bangalore,3,Database
+2024,firebase,Chennai,1,Database
+2024,firebase,Hyderabad,3,Database
+2024,firewall,Bangalore,9,Networking / Security
+2024,firewall,Chennai,2,Networking / Security
+2024,firewall,Gurgaon,2,Networking / Security
+2024,firewall,Hyderabad,10,Networking / Security
+2024,firewall,Mumbai,7,Networking / Security
+2024,firewall,Noida,3,Networking / Security
+2024,firewall,Pune,3,Networking / Security
+2024,flask,Bangalore,6,Programming / Backend
+2024,flask,Chennai,3,Programming / Backend
+2024,flask,Gurgaon,2,Programming / Backend
+2024,flask,Hyderabad,5,Programming / Backend
+2024,flask,Mumbai,6,Programming / Backend
+2024,flask,Noida,4,Programming / Backend
+2024,flask,Pune,2,Programming / Backend
+2024,flutter,Bangalore,5,Mobile Development
+2024,flutter,Chennai,3,Mobile Development
+2024,flutter,Gurgaon,1,Mobile Development
+2024,flutter,Hyderabad,3,Mobile Development
+2024,flutter,Noida,1,Mobile Development
+2024,flutter,Pune,1,Mobile Development
+2024,gcp,Bangalore,35,Cloud / DevOps
+2024,gcp,Chennai,19,Cloud / DevOps
+2024,gcp,Delhi,2,Cloud / DevOps
+2024,gcp,Gurgaon,16,Cloud / DevOps
+2024,gcp,Hyderabad,30,Cloud / DevOps
+2024,gcp,Mumbai,17,Cloud / DevOps
+2024,gcp,Noida,22,Cloud / DevOps
+2024,gcp,Pune,19,Cloud / DevOps
+2024,git,Bangalore,161,Tools / Collaboration
+2024,git,Chennai,52,Tools / Collaboration
+2024,git,Delhi,5,Tools / Collaboration
+2024,git,Gurgaon,48,Tools / Collaboration
+2024,git,Hyderabad,104,Tools / Collaboration
+2024,git,Mumbai,68,Tools / Collaboration
+2024,git,Noida,56,Tools / Collaboration
+2024,git,Pune,93,Tools / Collaboration
+2024,github,Bangalore,24,Tools / Collaboration
+2024,github,Chennai,7,Tools / Collaboration
+2024,github,Delhi,1,Tools / Collaboration
+2024,github,Gurgaon,6,Tools / Collaboration
+2024,github,Hyderabad,19,Tools / Collaboration
+2024,github,Mumbai,11,Tools / Collaboration
+2024,github,Noida,7,Tools / Collaboration
+2024,github,Pune,14,Tools / Collaboration
+2024,gitlab ci,Bangalore,1,Cloud / DevOps
+2024,gitlab ci,Chennai,1,Cloud / DevOps
+2024,gitlab ci,Noida,1,Cloud / DevOps
+2024,golang,Bangalore,7,Programming / Backend
+2024,golang,Chennai,5,Programming / Backend
+2024,golang,Gurgaon,5,Programming / Backend
+2024,golang,Hyderabad,8,Programming / Backend
+2024,golang,Mumbai,6,Programming / Backend
+2024,golang,Noida,2,Programming / Backend
+2024,golang,Pune,8,Programming / Backend
+2024,google cloud,Bangalore,4,Cloud / DevOps
+2024,google cloud,Chennai,2,Cloud / DevOps
+2024,google cloud,Gurgaon,1,Cloud / DevOps
+2024,google cloud,Noida,1,Cloud / DevOps
+2024,google cloud,Pune,1,Cloud / DevOps
+2024,graphql,Bangalore,4,Programming / Backend
+2024,graphql,Chennai,3,Programming / Backend
+2024,graphql,Gurgaon,1,Programming / Backend
+2024,graphql,Hyderabad,3,Programming / Backend
+2024,graphql,Mumbai,3,Programming / Backend
+2024,graphql,Noida,3,Programming / Backend
+2024,graphql,Pune,3,Programming / Backend
+2024,hadoop,Bangalore,19,Data Engineering / Big Data
+2024,hadoop,Chennai,8,Data Engineering / Big Data
+2024,hadoop,Gurgaon,3,Data Engineering / Big Data
+2024,hadoop,Hyderabad,9,Data Engineering / Big Data
+2024,hadoop,Noida,3,Data Engineering / Big Data
+2024,hadoop,Pune,3,Data Engineering / Big Data
+2024,hibernate,Bangalore,65,Programming / Backend
+2024,hibernate,Chennai,14,Programming / Backend
+2024,hibernate,Delhi,1,Programming / Backend
+2024,hibernate,Gurgaon,13,Programming / Backend
+2024,hibernate,Hyderabad,44,Programming / Backend
+2024,hibernate,Mumbai,26,Programming / Backend
+2024,hibernate,Noida,12,Programming / Backend
+2024,hibernate,Pune,30,Programming / Backend
+2024,html,Bangalore,76,Web Development
+2024,html,Chennai,30,Web Development
+2024,html,Delhi,1,Web Development
+2024,html,Gurgaon,18,Web Development
+2024,html,Hyderabad,53,Web Development
+2024,html,Mumbai,42,Web Development
+2024,html,Noida,17,Web Development
+2024,html,Pune,46,Web Development
+2024,ids,Bangalore,1,Networking / Security
+2024,ids,Gurgaon,1,Networking / Security
+2024,ids,Hyderabad,3,Networking / Security
+2024,ids,Pune,2,Networking / Security
+2024,ios,Bangalore,16,Mobile Development
+2024,ios,Chennai,10,Mobile Development
+2024,ios,Gurgaon,4,Mobile Development
+2024,ios,Hyderabad,11,Mobile Development
+2024,ios,Mumbai,6,Mobile Development
+2024,ios,Noida,6,Mobile Development
+2024,ios,Pune,6,Mobile Development
+2024,iot,Bangalore,21,Emerging Tech
+2024,iot,Chennai,4,Emerging Tech
+2024,iot,Delhi,1,Emerging Tech
+2024,iot,Gurgaon,5,Emerging Tech
+2024,iot,Hyderabad,15,Emerging Tech
+2024,iot,Mumbai,7,Emerging Tech
+2024,iot,Noida,7,Emerging Tech
+2024,iot,Pune,7,Emerging Tech
+2024,ips,Bangalore,13,Networking / Security
+2024,ips,Chennai,3,Networking / Security
+2024,ips,Gurgaon,2,Networking / Security
+2024,ips,Hyderabad,8,Networking / Security
+2024,ips,Mumbai,3,Networking / Security
+2024,ips,Noida,2,Networking / Security
+2024,ips,Pune,7,Networking / Security
+2024,java,Bangalore,326,Programming / Backend
+2024,java,Chennai,109,Programming / Backend
+2024,java,Delhi,4,Programming / Backend
+2024,java,Gurgaon,92,Programming / Backend
+2024,java,Hyderabad,200,Programming / Backend
+2024,java,Mumbai,154,Programming / Backend
+2024,java,Noida,94,Programming / Backend
+2024,java,Pune,168,Programming / Backend
+2024,javascript,Bangalore,152,Web Development
+2024,javascript,Chennai,47,Web Development
+2024,javascript,Gurgaon,33,Web Development
+2024,javascript,Hyderabad,95,Web Development
+2024,javascript,Mumbai,63,Web Development
+2024,javascript,Noida,32,Web Development
+2024,javascript,Pune,70,Web Development
+2024,jenkins,Bangalore,11,Cloud / DevOps
+2024,jenkins,Chennai,10,Cloud / DevOps
+2024,jenkins,Gurgaon,7,Cloud / DevOps
+2024,jenkins,Hyderabad,5,Cloud / DevOps
+2024,jenkins,Mumbai,9,Cloud / DevOps
+2024,jenkins,Noida,10,Cloud / DevOps
+2024,jenkins,Pune,6,Cloud / DevOps
+2024,jira,Bangalore,24,Tools / Collaboration
+2024,jira,Chennai,10,Tools / Collaboration
+2024,jira,Delhi,1,Tools / Collaboration
+2024,jira,Gurgaon,4,Tools / Collaboration
+2024,jira,Hyderabad,13,Tools / Collaboration
+2024,jira,Mumbai,10,Tools / Collaboration
+2024,jira,Noida,8,Tools / Collaboration
+2024,jira,Pune,18,Tools / Collaboration
+2024,jquery,Bangalore,26,Web Development
+2024,jquery,Chennai,10,Web Development
+2024,jquery,Delhi,1,Web Development
+2024,jquery,Gurgaon,9,Web Development
+2024,jquery,Hyderabad,14,Web Development
+2024,jquery,Mumbai,5,Web Development
+2024,jquery,Noida,15,Web Development
+2024,jquery,Pune,18,Web Development
+2024,junit,Bangalore,7,Testing / QA
+2024,junit,Delhi,1,Testing / QA
+2024,junit,Gurgaon,2,Testing / QA
+2024,junit,Hyderabad,5,Testing / QA
+2024,junit,Mumbai,3,Testing / QA
+2024,junit,Pune,3,Testing / QA
+2024,kafka,Bangalore,17,Data Engineering / Big Data
+2024,kafka,Chennai,5,Data Engineering / Big Data
+2024,kafka,Delhi,2,Data Engineering / Big Data
+2024,kafka,Gurgaon,4,Data Engineering / Big Data
+2024,kafka,Hyderabad,13,Data Engineering / Big Data
+2024,kafka,Mumbai,9,Data Engineering / Big Data
+2024,kafka,Noida,7,Data Engineering / Big Data
+2024,kafka,Pune,8,Data Engineering / Big Data
+2024,kotlin,Bangalore,6,Programming / Backend
+2024,kotlin,Delhi,1,Programming / Backend
+2024,kotlin,Hyderabad,7,Programming / Backend
+2024,kotlin,Mumbai,5,Programming / Backend
+2024,kotlin,Noida,1,Programming / Backend
+2024,kotlin,Pune,7,Programming / Backend
+2024,kubernetes,Bangalore,88,Cloud / DevOps
+2024,kubernetes,Chennai,30,Cloud / DevOps
+2024,kubernetes,Delhi,1,Cloud / DevOps
+2024,kubernetes,Gurgaon,22,Cloud / DevOps
+2024,kubernetes,Hyderabad,45,Cloud / DevOps
+2024,kubernetes,Mumbai,37,Cloud / DevOps
+2024,kubernetes,Noida,17,Cloud / DevOps
+2024,kubernetes,Pune,28,Cloud / DevOps
+2024,laravel,Bangalore,3,Programming / Backend
+2024,laravel,Chennai,1,Programming / Backend
+2024,laravel,Gurgaon,1,Programming / Backend
+2024,laravel,Hyderabad,2,Programming / Backend
+2024,laravel,Mumbai,4,Programming / Backend
+2024,laravel,Noida,2,Programming / Backend
+2024,laravel,Pune,1,Programming / Backend
+2024,linux,Bangalore,54,Cloud / DevOps
+2024,linux,Chennai,28,Cloud / DevOps
+2024,linux,Delhi,2,Cloud / DevOps
+2024,linux,Gurgaon,20,Cloud / DevOps
+2024,linux,Hyderabad,47,Cloud / DevOps
+2024,linux,Mumbai,26,Cloud / DevOps
+2024,linux,Noida,18,Cloud / DevOps
+2024,linux,Pune,26,Cloud / DevOps
+2024,load testing,Bangalore,2,Testing / QA
+2024,load testing,Gurgaon,3,Testing / QA
+2024,load testing,Hyderabad,1,Testing / QA
+2024,load testing,Mumbai,1,Testing / QA
+2024,looker,Bangalore,1,Data Science / Analytics
+2024,looker,Gurgaon,1,Data Science / Analytics
+2024,looker,Mumbai,1,Data Science / Analytics
+2024,looker,Noida,1,Data Science / Analytics
+2024,looker,Pune,1,Data Science / Analytics
+2024,machine learning,Bangalore,63,Data Science / Analytics
+2024,machine learning,Chennai,14,Data Science / Analytics
+2024,machine learning,Delhi,2,Data Science / Analytics
+2024,machine learning,Gurgaon,15,Data Science / Analytics
+2024,machine learning,Hyderabad,38,Data Science / Analytics
+2024,machine learning,Mumbai,29,Data Science / Analytics
+2024,machine learning,Noida,11,Data Science / Analytics
+2024,machine learning,Pune,28,Data Science / Analytics
+2024,manual testing,Bangalore,22,Testing / QA
+2024,manual testing,Chennai,5,Testing / QA
+2024,manual testing,Gurgaon,7,Testing / QA
+2024,manual testing,Hyderabad,11,Testing / QA
+2024,manual testing,Mumbai,11,Testing / QA
+2024,manual testing,Noida,9,Testing / QA
+2024,manual testing,Pune,9,Testing / QA
+2024,mariadb,Gurgaon,1,Database
+2024,mariadb,Hyderabad,1,Database
+2024,mariadb,Noida,1,Database
+2024,mariadb,Pune,1,Database
+2024,matlab,Bangalore,9,Other
+2024,matlab,Chennai,6,Other
+2024,matlab,Delhi,1,Other
+2024,matlab,Gurgaon,1,Other
+2024,matlab,Hyderabad,4,Other
+2024,matlab,Mumbai,5,Other
+2024,matlab,Pune,5,Other
+2024,matplotlib,Bangalore,1,Data Science / Analytics
+2024,matplotlib,Noida,1,Data Science / Analytics
+2024,microservices,Bangalore,73,Programming / Backend
+2024,microservices,Chennai,33,Programming / Backend
+2024,microservices,Delhi,3,Programming / Backend
+2024,microservices,Gurgaon,26,Programming / Backend
+2024,microservices,Hyderabad,36,Programming / Backend
+2024,microservices,Mumbai,38,Programming / Backend
+2024,microservices,Noida,24,Programming / Backend
+2024,microservices,Pune,45,Programming / Backend
+2024,mongodb,Bangalore,4,Database
+2024,mongodb,Chennai,3,Database
+2024,mongodb,Gurgaon,2,Database
+2024,mongodb,Hyderabad,8,Database
+2024,mongodb,Mumbai,7,Database
+2024,mongodb,Noida,3,Database
+2024,mongodb,Pune,3,Database
+2024,mysql,Bangalore,16,Database
+2024,mysql,Chennai,8,Database
+2024,mysql,Gurgaon,13,Database
+2024,mysql,Hyderabad,16,Database
+2024,mysql,Mumbai,9,Database
+2024,mysql,Noida,3,Database
+2024,mysql,Pune,15,Database
+2024,nagios,Bangalore,2,Cloud / DevOps
+2024,nagios,Chennai,2,Cloud / DevOps
+2024,nagios,Hyderabad,1,Cloud / DevOps
+2024,nagios,Mumbai,1,Cloud / DevOps
+2024,nagios,Noida,1,Cloud / DevOps
+2024,nagios,Pune,1,Cloud / DevOps
+2024,neo4j,Chennai,1,Database
+2024,neo4j,Mumbai,3,Database
+2024,networking,Bangalore,114,Networking / Security
+2024,networking,Chennai,29,Networking / Security
+2024,networking,Delhi,4,Networking / Security
+2024,networking,Gurgaon,37,Networking / Security
+2024,networking,Hyderabad,83,Networking / Security
+2024,networking,Mumbai,77,Networking / Security
+2024,networking,Noida,33,Networking / Security
+2024,networking,Pune,58,Networking / Security
+2024,nlp,Bangalore,4,Data Science / Analytics
+2024,nlp,Gurgaon,1,Data Science / Analytics
+2024,nlp,Hyderabad,4,Data Science / Analytics
+2024,nlp,Pune,1,Data Science / Analytics
+2024,node js,Bangalore,2,Web Development
+2024,node js,Chennai,2,Web Development
+2024,node js,Gurgaon,1,Web Development
+2024,node js,Mumbai,1,Web Development
+2024,numpy,Bangalore,6,Data Science / Analytics
+2024,numpy,Hyderabad,1,Data Science / Analytics
+2024,numpy,Mumbai,2,Data Science / Analytics
+2024,numpy,Noida,1,Data Science / Analytics
+2024,oop,Bangalore,29,Programming / Backend
+2024,oop,Chennai,9,Programming / Backend
+2024,oop,Delhi,2,Programming / Backend
+2024,oop,Gurgaon,8,Programming / Backend
+2024,oop,Hyderabad,6,Programming / Backend
+2024,oop,Mumbai,10,Programming / Backend
+2024,oop,Noida,5,Programming / Backend
+2024,oop,Pune,13,Programming / Backend
+2024,oracle,Bangalore,168,Database
+2024,oracle,Chennai,36,Database
+2024,oracle,Delhi,2,Database
+2024,oracle,Gurgaon,27,Database
+2024,oracle,Hyderabad,111,Database
+2024,oracle,Mumbai,44,Database
+2024,oracle,Noida,27,Database
+2024,oracle,Pune,72,Database
+2024,oracle erp,Bangalore,1,Enterprise / CRM
+2024,oracle erp,Chennai,1,Enterprise / CRM
+2024,oracle erp,Gurgaon,2,Enterprise / CRM
+2024,oracle erp,Hyderabad,2,Enterprise / CRM
+2024,oracle erp,Mumbai,3,Enterprise / CRM
+2024,pandas,Bangalore,2,Data Science / Analytics
+2024,pandas,Chennai,2,Data Science / Analytics
+2024,pandas,Gurgaon,1,Data Science / Analytics
+2024,pandas,Hyderabad,1,Data Science / Analytics
+2024,pandas,Mumbai,2,Data Science / Analytics
+2024,pandas,Noida,4,Data Science / Analytics
+2024,pandas,Pune,1,Data Science / Analytics
+2024,penetration testing,Bangalore,5,Networking / Security
+2024,penetration testing,Chennai,2,Networking / Security
+2024,penetration testing,Gurgaon,2,Networking / Security
+2024,penetration testing,Hyderabad,2,Networking / Security
+2024,penetration testing,Mumbai,2,Networking / Security
+2024,performance testing,Bangalore,21,Testing / QA
+2024,performance testing,Chennai,6,Testing / QA
+2024,performance testing,Delhi,1,Testing / QA
+2024,performance testing,Gurgaon,1,Testing / QA
+2024,performance testing,Hyderabad,13,Testing / QA
+2024,performance testing,Mumbai,5,Testing / QA
+2024,performance testing,Noida,7,Testing / QA
+2024,performance testing,Pune,4,Testing / QA
+2024,perl,Bangalore,4,Other
+2024,perl,Chennai,4,Other
+2024,perl,Hyderabad,7,Other
+2024,perl,Mumbai,1,Other
+2024,perl,Noida,3,Other
+2024,perl,Pune,1,Other
+2024,php,Bangalore,9,Programming / Backend
+2024,php,Chennai,7,Programming / Backend
+2024,php,Gurgaon,4,Programming / Backend
+2024,php,Hyderabad,8,Programming / Backend
+2024,php,Mumbai,8,Programming / Backend
+2024,php,Noida,3,Programming / Backend
+2024,php,Pune,4,Programming / Backend
+2024,postgresql,Bangalore,25,Database
+2024,postgresql,Chennai,10,Database
+2024,postgresql,Delhi,1,Database
+2024,postgresql,Gurgaon,12,Database
+2024,postgresql,Hyderabad,14,Database
+2024,postgresql,Mumbai,9,Database
+2024,postgresql,Noida,11,Database
+2024,postgresql,Pune,15,Database
+2024,power bi,Bangalore,37,Data Science / Analytics
+2024,power bi,Chennai,13,Data Science / Analytics
+2024,power bi,Delhi,1,Data Science / Analytics
+2024,power bi,Gurgaon,11,Data Science / Analytics
+2024,power bi,Hyderabad,23,Data Science / Analytics
+2024,power bi,Mumbai,33,Data Science / Analytics
+2024,power bi,Noida,15,Data Science / Analytics
+2024,power bi,Pune,33,Data Science / Analytics
+2024,prometheus,Bangalore,4,Cloud / DevOps
+2024,prometheus,Chennai,1,Cloud / DevOps
+2024,prometheus,Hyderabad,2,Cloud / DevOps
+2024,prometheus,Mumbai,1,Cloud / DevOps
+2024,prometheus,Noida,1,Cloud / DevOps
+2024,prometheus,Pune,1,Cloud / DevOps
+2024,pyspark,Bangalore,22,Data Engineering / Big Data
+2024,pyspark,Chennai,10,Data Engineering / Big Data
+2024,pyspark,Delhi,1,Data Engineering / Big Data
+2024,pyspark,Gurgaon,10,Data Engineering / Big Data
+2024,pyspark,Hyderabad,19,Data Engineering / Big Data
+2024,pyspark,Mumbai,20,Data Engineering / Big Data
+2024,pyspark,Noida,4,Data Engineering / Big Data
+2024,pyspark,Pune,14,Data Engineering / Big Data
+2024,python,Bangalore,375,Data Science / Analytics
+2024,python,Chennai,77,Data Science / Analytics
+2024,python,Delhi,6,Data Science / Analytics
+2024,python,Gurgaon,62,Data Science / Analytics
+2024,python,Hyderabad,170,Data Science / Analytics
+2024,python,Mumbai,117,Data Science / Analytics
+2024,python,Noida,65,Data Science / Analytics
+2024,python,Pune,135,Data Science / Analytics
+2024,pytorch,Bangalore,18,Data Science / Analytics
+2024,pytorch,Chennai,1,Data Science / Analytics
+2024,pytorch,Gurgaon,4,Data Science / Analytics
+2024,pytorch,Hyderabad,10,Data Science / Analytics
+2024,pytorch,Mumbai,4,Data Science / Analytics
+2024,pytorch,Noida,1,Data Science / Analytics
+2024,pytorch,Pune,4,Data Science / Analytics
+2024,qlikview,Bangalore,2,Data Science / Analytics
+2024,qlikview,Chennai,1,Data Science / Analytics
+2024,qlikview,Gurgaon,2,Data Science / Analytics
+2024,qlikview,Hyderabad,1,Data Science / Analytics
+2024,qlikview,Mumbai,4,Data Science / Analytics
+2024,qlikview,Noida,1,Data Science / Analytics
+2024,qlikview,Pune,1,Data Science / Analytics
+2024,react,Bangalore,62,Web Development
+2024,react,Chennai,31,Web Development
+2024,react,Delhi,6,Web Development
+2024,react,Gurgaon,19,Web Development
+2024,react,Hyderabad,48,Web Development
+2024,react,Mumbai,43,Web Development
+2024,react,Noida,19,Web Development
+2024,react,Pune,44,Web Development
+2024,react native,Bangalore,9,Mobile Development
+2024,react native,Chennai,1,Mobile Development
+2024,react native,Gurgaon,2,Mobile Development
+2024,react native,Hyderabad,8,Mobile Development
+2024,react native,Mumbai,2,Mobile Development
+2024,react native,Noida,1,Mobile Development
+2024,react native,Pune,4,Mobile Development
+2024,redis,Bangalore,3,Database
+2024,redis,Chennai,2,Database
+2024,redis,Gurgaon,2,Database
+2024,redis,Hyderabad,2,Database
+2024,redis,Mumbai,2,Database
+2024,redis,Noida,1,Database
+2024,redis,Pune,2,Database
+2024,redshift,Bangalore,7,Data Engineering / Big Data
+2024,redshift,Chennai,1,Data Engineering / Big Data
+2024,redshift,Gurgaon,1,Data Engineering / Big Data
+2024,redshift,Hyderabad,4,Data Engineering / Big Data
+2024,redshift,Mumbai,6,Data Engineering / Big Data
+2024,redshift,Pune,2,Data Engineering / Big Data
+2024,redux,Bangalore,17,Web Development
+2024,redux,Chennai,7,Web Development
+2024,redux,Gurgaon,2,Web Development
+2024,redux,Hyderabad,13,Web Development
+2024,redux,Mumbai,7,Web Development
+2024,redux,Noida,4,Web Development
+2024,redux,Pune,9,Web Development
+2024,rest api,Bangalore,16,Programming / Backend
+2024,rest api,Chennai,6,Programming / Backend
+2024,rest api,Gurgaon,3,Programming / Backend
+2024,rest api,Hyderabad,15,Programming / Backend
+2024,rest api,Mumbai,6,Programming / Backend
+2024,rest api,Noida,4,Programming / Backend
+2024,rest api,Pune,3,Programming / Backend
+2024,robotics,Bangalore,7,Emerging Tech
+2024,robotics,Gurgaon,2,Emerging Tech
+2024,robotics,Hyderabad,2,Emerging Tech
+2024,robotics,Mumbai,5,Emerging Tech
+2024,robotics,Noida,1,Emerging Tech
+2024,robotics,Pune,2,Emerging Tech
+2024,ruby,Bangalore,1,Programming / Backend
+2024,ruby,Chennai,2,Programming / Backend
+2024,ruby,Gurgaon,1,Programming / Backend
+2024,ruby,Hyderabad,1,Programming / Backend
+2024,ruby,Mumbai,2,Programming / Backend
+2024,ruby,Noida,2,Programming / Backend
+2024,ruby,Pune,3,Programming / Backend
+2024,rust,Hyderabad,1,Programming / Backend
+2024,rust,Noida,1,Programming / Backend
+2024,rust,Pune,1,Programming / Backend
+2024,salesforce,Bangalore,64,Enterprise / CRM
+2024,salesforce,Chennai,10,Enterprise / CRM
+2024,salesforce,Gurgaon,13,Enterprise / CRM
+2024,salesforce,Hyderabad,26,Enterprise / CRM
+2024,salesforce,Mumbai,15,Enterprise / CRM
+2024,salesforce,Noida,12,Enterprise / CRM
+2024,salesforce,Pune,18,Enterprise / CRM
+2024,sap,Bangalore,357,Enterprise / CRM
+2024,sap,Chennai,119,Enterprise / CRM
+2024,sap,Delhi,10,Enterprise / CRM
+2024,sap,Gurgaon,106,Enterprise / CRM
+2024,sap,Hyderabad,229,Enterprise / CRM
+2024,sap,Mumbai,126,Enterprise / CRM
+2024,sap,Noida,89,Enterprise / CRM
+2024,sap,Pune,176,Enterprise / CRM
+2024,sap bi,Bangalore,11,Other
+2024,sap bi,Chennai,3,Other
+2024,sap bi,Delhi,1,Other
+2024,sap bi,Gurgaon,2,Other
+2024,sap bi,Hyderabad,7,Other
+2024,sap bi,Mumbai,1,Other
+2024,sap bi,Noida,3,Other
+2024,sass,Gurgaon,1,Web Development
+2024,sass,Mumbai,1,Web Development
+2024,sass,Noida,2,Web Development
+2024,scala,Bangalore,39,Programming / Backend
+2024,scala,Chennai,16,Programming / Backend
+2024,scala,Delhi,1,Programming / Backend
+2024,scala,Gurgaon,11,Programming / Backend
+2024,scala,Hyderabad,31,Programming / Backend
+2024,scala,Mumbai,10,Programming / Backend
+2024,scala,Noida,7,Programming / Backend
+2024,scala,Pune,9,Programming / Backend
+2024,selenium,Bangalore,41,Testing / QA
+2024,selenium,Chennai,17,Testing / QA
+2024,selenium,Delhi,1,Testing / QA
+2024,selenium,Gurgaon,16,Testing / QA
+2024,selenium,Hyderabad,20,Testing / QA
+2024,selenium,Mumbai,22,Testing / QA
+2024,selenium,Noida,9,Testing / QA
+2024,selenium,Pune,18,Testing / QA
+2024,servicenow,Bangalore,27,Enterprise / CRM
+2024,servicenow,Chennai,9,Enterprise / CRM
+2024,servicenow,Gurgaon,6,Enterprise / CRM
+2024,servicenow,Hyderabad,14,Enterprise / CRM
+2024,servicenow,Mumbai,13,Enterprise / CRM
+2024,servicenow,Noida,6,Enterprise / CRM
+2024,servicenow,Pune,6,Enterprise / CRM
+2024,shell scripting,Bangalore,12,Cloud / DevOps
+2024,shell scripting,Chennai,6,Cloud / DevOps
+2024,shell scripting,Delhi,2,Cloud / DevOps
+2024,shell scripting,Gurgaon,3,Cloud / DevOps
+2024,shell scripting,Hyderabad,11,Cloud / DevOps
+2024,shell scripting,Mumbai,7,Cloud / DevOps
+2024,shell scripting,Noida,7,Cloud / DevOps
+2024,shell scripting,Pune,2,Cloud / DevOps
+2024,siem,Bangalore,17,Networking / Security
+2024,siem,Chennai,3,Networking / Security
+2024,siem,Gurgaon,2,Networking / Security
+2024,siem,Hyderabad,8,Networking / Security
+2024,siem,Mumbai,4,Networking / Security
+2024,siem,Noida,5,Networking / Security
+2024,siem,Pune,6,Networking / Security
+2024,snowflake,Bangalore,25,Data Engineering / Big Data
+2024,snowflake,Chennai,11,Data Engineering / Big Data
+2024,snowflake,Gurgaon,3,Data Engineering / Big Data
+2024,snowflake,Hyderabad,14,Data Engineering / Big Data
+2024,snowflake,Mumbai,16,Data Engineering / Big Data
+2024,snowflake,Noida,9,Data Engineering / Big Data
+2024,snowflake,Pune,10,Data Engineering / Big Data
+2024,soc,Bangalore,78,Networking / Security
+2024,soc,Chennai,32,Networking / Security
+2024,soc,Delhi,1,Networking / Security
+2024,soc,Gurgaon,22,Networking / Security
+2024,soc,Hyderabad,42,Networking / Security
+2024,soc,Mumbai,57,Networking / Security
+2024,soc,Noida,19,Networking / Security
+2024,soc,Pune,40,Networking / Security
+2024,spark,Bangalore,33,Data Engineering / Big Data
+2024,spark,Chennai,15,Data Engineering / Big Data
+2024,spark,Delhi,1,Data Engineering / Big Data
+2024,spark,Gurgaon,16,Data Engineering / Big Data
+2024,spark,Hyderabad,27,Data Engineering / Big Data
+2024,spark,Mumbai,18,Data Engineering / Big Data
+2024,spark,Noida,14,Data Engineering / Big Data
+2024,spark,Pune,15,Data Engineering / Big Data
+2024,spring,Bangalore,92,Programming / Backend
+2024,spring,Chennai,34,Programming / Backend
+2024,spring,Delhi,1,Programming / Backend
+2024,spring,Gurgaon,31,Programming / Backend
+2024,spring,Hyderabad,53,Programming / Backend
+2024,spring,Mumbai,42,Programming / Backend
+2024,spring,Noida,27,Programming / Backend
+2024,spring,Pune,52,Programming / Backend
+2024,spring boot,Bangalore,69,Programming / Backend
+2024,spring boot,Chennai,23,Programming / Backend
+2024,spring boot,Delhi,1,Programming / Backend
+2024,spring boot,Gurgaon,24,Programming / Backend
+2024,spring boot,Hyderabad,40,Programming / Backend
+2024,spring boot,Mumbai,30,Programming / Backend
+2024,spring boot,Noida,23,Programming / Backend
+2024,spring boot,Pune,46,Programming / Backend
+2024,sql,Bangalore,298,Data Science / Analytics
+2024,sql,Chennai,97,Data Science / Analytics
+2024,sql,Delhi,7,Data Science / Analytics
+2024,sql,Gurgaon,96,Data Science / Analytics
+2024,sql,Hyderabad,214,Data Science / Analytics
+2024,sql,Mumbai,139,Data Science / Analytics
+2024,sql,Noida,64,Data Science / Analytics
+2024,sql,Pune,148,Data Science / Analytics
+2024,sqlite,Bangalore,6,Database
+2024,sqlite,Hyderabad,2,Database
+2024,sqlite,Mumbai,1,Database
+2024,sqlite,Pune,1,Database
+2024,struts,Bangalore,2,Programming / Backend
+2024,struts,Chennai,2,Programming / Backend
+2024,struts,Hyderabad,1,Programming / Backend
+2024,swift,Bangalore,5,Programming / Backend
+2024,swift,Chennai,2,Programming / Backend
+2024,swift,Delhi,1,Programming / Backend
+2024,swift,Gurgaon,3,Programming / Backend
+2024,swift,Hyderabad,5,Programming / Backend
+2024,swift,Mumbai,3,Programming / Backend
+2024,swift,Noida,4,Programming / Backend
+2024,swift,Pune,2,Programming / Backend
+2024,system design,Bangalore,13,Programming / Backend
+2024,system design,Chennai,8,Programming / Backend
+2024,system design,Gurgaon,4,Programming / Backend
+2024,system design,Hyderabad,13,Programming / Backend
+2024,system design,Mumbai,5,Programming / Backend
+2024,system design,Noida,5,Programming / Backend
+2024,system design,Pune,11,Programming / Backend
+2024,tableau,Bangalore,29,Data Science / Analytics
+2024,tableau,Chennai,8,Data Science / Analytics
+2024,tableau,Gurgaon,6,Data Science / Analytics
+2024,tableau,Hyderabad,14,Data Science / Analytics
+2024,tableau,Mumbai,19,Data Science / Analytics
+2024,tableau,Noida,3,Data Science / Analytics
+2024,tableau,Pune,8,Data Science / Analytics
+2024,tailwind,Hyderabad,1,Web Development
+2024,tailwind,Mumbai,1,Web Development
+2024,tensorflow,Bangalore,15,Data Science / Analytics
+2024,tensorflow,Chennai,3,Data Science / Analytics
+2024,tensorflow,Hyderabad,15,Data Science / Analytics
+2024,tensorflow,Mumbai,4,Data Science / Analytics
+2024,tensorflow,Noida,2,Data Science / Analytics
+2024,tensorflow,Pune,4,Data Science / Analytics
+2024,terraform,Bangalore,18,Cloud / DevOps
+2024,terraform,Chennai,8,Cloud / DevOps
+2024,terraform,Gurgaon,10,Cloud / DevOps
+2024,terraform,Hyderabad,13,Cloud / DevOps
+2024,terraform,Mumbai,11,Cloud / DevOps
+2024,terraform,Noida,4,Cloud / DevOps
+2024,terraform,Pune,10,Cloud / DevOps
+2024,testng,Bangalore,1,Testing / QA
+2024,testng,Pune,1,Testing / QA
+2024,typescript,Bangalore,19,Web Development
+2024,typescript,Chennai,9,Web Development
+2024,typescript,Gurgaon,8,Web Development
+2024,typescript,Hyderabad,10,Web Development
+2024,typescript,Mumbai,15,Web Development
+2024,typescript,Noida,3,Web Development
+2024,typescript,Pune,13,Web Development
+2024,vpn,Bangalore,5,Networking / Security
+2024,vpn,Chennai,4,Networking / Security
+2024,vpn,Gurgaon,4,Networking / Security
+2024,vpn,Hyderabad,3,Networking / Security
+2024,vpn,Mumbai,2,Networking / Security
+2024,vpn,Noida,5,Networking / Security
+2024,vpn,Pune,2,Networking / Security
+2024,vue,Bangalore,5,Web Development
+2024,vue,Chennai,3,Web Development
+2024,vue,Gurgaon,1,Web Development
+2024,vue,Hyderabad,2,Web Development
+2024,vue,Mumbai,5,Web Development
+2024,vue,Noida,4,Web Development
+2024,vue,Pune,3,Web Development
+2024,xamarin,Bangalore,1,Mobile Development
+2024,xgboost,Hyderabad,1,Data Science / Analytics
+2025,airflow,Bangalore,12,Data Engineering / Big Data
+2025,airflow,Chennai,10,Data Engineering / Big Data
+2025,airflow,Delhi,3,Data Engineering / Big Data
+2025,airflow,Gurgaon,8,Data Engineering / Big Data
+2025,airflow,Hyderabad,7,Data Engineering / Big Data
+2025,airflow,Mumbai,2,Data Engineering / Big Data
+2025,airflow,Noida,5,Data Engineering / Big Data
+2025,airflow,Pune,1,Data Engineering / Big Data
+2025,algorithms,Bangalore,47,Programming / Backend
+2025,algorithms,Chennai,12,Programming / Backend
+2025,algorithms,Delhi,1,Programming / Backend
+2025,algorithms,Gurgaon,12,Programming / Backend
+2025,algorithms,Hyderabad,24,Programming / Backend
+2025,algorithms,Mumbai,15,Programming / Backend
+2025,algorithms,Noida,13,Programming / Backend
+2025,algorithms,Pune,15,Programming / Backend
+2025,android,Bangalore,31,Mobile Development
+2025,android,Chennai,8,Mobile Development
+2025,android,Gurgaon,3,Mobile Development
+2025,android,Hyderabad,15,Mobile Development
+2025,android,Mumbai,4,Mobile Development
+2025,android,Noida,8,Mobile Development
+2025,android,Pune,9,Mobile Development
+2025,angular,Bangalore,30,Web Development
+2025,angular,Chennai,19,Web Development
+2025,angular,Delhi,2,Web Development
+2025,angular,Gurgaon,19,Web Development
+2025,angular,Hyderabad,27,Web Development
+2025,angular,Mumbai,25,Web Development
+2025,angular,Noida,18,Web Development
+2025,angular,Pune,19,Web Development
+2025,ansible,Bangalore,14,Cloud / DevOps
+2025,ansible,Chennai,3,Cloud / DevOps
+2025,ansible,Gurgaon,7,Cloud / DevOps
+2025,ansible,Hyderabad,8,Cloud / DevOps
+2025,ansible,Mumbai,6,Cloud / DevOps
+2025,ansible,Noida,3,Cloud / DevOps
+2025,ansible,Pune,7,Cloud / DevOps
+2025,asp.net,Bangalore,16,Programming / Backend
+2025,asp.net,Chennai,5,Programming / Backend
+2025,asp.net,Delhi,1,Programming / Backend
+2025,asp.net,Gurgaon,8,Programming / Backend
+2025,asp.net,Hyderabad,13,Programming / Backend
+2025,asp.net,Mumbai,11,Programming / Backend
+2025,asp.net,Noida,8,Programming / Backend
+2025,asp.net,Pune,7,Programming / Backend
+2025,automation testing,Bangalore,72,Testing / QA
+2025,automation testing,Chennai,21,Testing / QA
+2025,automation testing,Delhi,4,Testing / QA
+2025,automation testing,Gurgaon,15,Testing / QA
+2025,automation testing,Hyderabad,39,Testing / QA
+2025,automation testing,Mumbai,29,Testing / QA
+2025,automation testing,Noida,10,Testing / QA
+2025,automation testing,Pune,22,Testing / QA
+2025,aws,Bangalore,105,Cloud / DevOps
+2025,aws,Chennai,39,Cloud / DevOps
+2025,aws,Delhi,5,Cloud / DevOps
+2025,aws,Gurgaon,30,Cloud / DevOps
+2025,aws,Hyderabad,72,Cloud / DevOps
+2025,aws,Mumbai,58,Cloud / DevOps
+2025,aws,Noida,43,Cloud / DevOps
+2025,aws,Pune,48,Cloud / DevOps
+2025,azure,Bangalore,107,Cloud / DevOps
+2025,azure,Chennai,33,Cloud / DevOps
+2025,azure,Delhi,3,Cloud / DevOps
+2025,azure,Gurgaon,38,Cloud / DevOps
+2025,azure,Hyderabad,63,Cloud / DevOps
+2025,azure,Mumbai,54,Cloud / DevOps
+2025,azure,Noida,26,Cloud / DevOps
+2025,azure,Pune,43,Cloud / DevOps
+2025,bigquery,Bangalore,5,Data Engineering / Big Data
+2025,bigquery,Chennai,4,Data Engineering / Big Data
+2025,bigquery,Gurgaon,1,Data Engineering / Big Data
+2025,bigquery,Hyderabad,5,Data Engineering / Big Data
+2025,bigquery,Noida,5,Data Engineering / Big Data
+2025,bigquery,Pune,6,Data Engineering / Big Data
+2025,bitbucket,Bangalore,4,Tools / Collaboration
+2025,bitbucket,Chennai,1,Tools / Collaboration
+2025,bitbucket,Gurgaon,1,Tools / Collaboration
+2025,bitbucket,Hyderabad,2,Tools / Collaboration
+2025,blockchain,Bangalore,1,Emerging Tech
+2025,blockchain,Chennai,1,Emerging Tech
+2025,bootstrap,Bangalore,23,Web Development
+2025,bootstrap,Chennai,7,Web Development
+2025,bootstrap,Delhi,2,Web Development
+2025,bootstrap,Gurgaon,6,Web Development
+2025,bootstrap,Hyderabad,13,Web Development
+2025,bootstrap,Mumbai,8,Web Development
+2025,bootstrap,Noida,8,Web Development
+2025,bootstrap,Pune,15,Web Development
+2025,c++,Bangalore,134,Programming / Backend
+2025,c++,Chennai,37,Programming / Backend
+2025,c++,Delhi,1,Programming / Backend
+2025,c++,Gurgaon,30,Programming / Backend
+2025,c++,Hyderabad,72,Programming / Backend
+2025,c++,Mumbai,44,Programming / Backend
+2025,c++,Noida,21,Programming / Backend
+2025,c++,Pune,48,Programming / Backend
+2025,cassandra,Bangalore,4,Database
+2025,cassandra,Chennai,1,Database
+2025,cassandra,Gurgaon,2,Database
+2025,cassandra,Hyderabad,2,Database
+2025,cassandra,Noida,2,Database
+2025,cassandra,Pune,2,Database
+2025,cloud architecture,Bangalore,5,Cloud / DevOps
+2025,cloud architecture,Hyderabad,2,Cloud / DevOps
+2025,cloud architecture,Mumbai,2,Cloud / DevOps
+2025,cloud architecture,Pune,1,Cloud / DevOps
+2025,cloud computing,Bangalore,17,Cloud / DevOps
+2025,cloud computing,Chennai,3,Cloud / DevOps
+2025,cloud computing,Delhi,1,Cloud / DevOps
+2025,cloud computing,Gurgaon,4,Cloud / DevOps
+2025,cloud computing,Hyderabad,14,Cloud / DevOps
+2025,cloud computing,Mumbai,6,Cloud / DevOps
+2025,cloud computing,Noida,2,Cloud / DevOps
+2025,cloud computing,Pune,2,Cloud / DevOps
+2025,computer vision,Bangalore,2,Data Science / Analytics
+2025,computer vision,Chennai,2,Data Science / Analytics
+2025,computer vision,Hyderabad,2,Data Science / Analytics
+2025,computer vision,Mumbai,3,Data Science / Analytics
+2025,computer vision,Noida,1,Data Science / Analytics
+2025,computer vision,Pune,1,Data Science / Analytics
+2025,confluence,Bangalore,11,Tools / Collaboration
+2025,confluence,Chennai,8,Tools / Collaboration
+2025,confluence,Delhi,2,Tools / Collaboration
+2025,confluence,Gurgaon,6,Tools / Collaboration
+2025,confluence,Hyderabad,3,Tools / Collaboration
+2025,confluence,Mumbai,5,Tools / Collaboration
+2025,confluence,Noida,5,Tools / Collaboration
+2025,confluence,Pune,4,Tools / Collaboration
+2025,css,Bangalore,289,Web Development
+2025,css,Chennai,53,Web Development
+2025,css,Delhi,4,Web Development
+2025,css,Gurgaon,50,Web Development
+2025,css,Hyderabad,156,Web Development
+2025,css,Mumbai,68,Web Development
+2025,css,Noida,45,Web Development
+2025,css,Pune,99,Web Development
+2025,cyber security,Bangalore,13,Networking / Security
+2025,cyber security,Chennai,10,Networking / Security
+2025,cyber security,Delhi,1,Networking / Security
+2025,cyber security,Gurgaon,7,Networking / Security
+2025,cyber security,Hyderabad,12,Networking / Security
+2025,cyber security,Mumbai,14,Networking / Security
+2025,cyber security,Noida,7,Networking / Security
+2025,cyber security,Pune,10,Networking / Security
+2025,cypress,Hyderabad,3,Testing / QA
+2025,cypress,Mumbai,3,Testing / QA
+2025,cypress,Pune,1,Testing / QA
+2025,data analysis,Bangalore,85,Data Science / Analytics
+2025,data analysis,Chennai,30,Data Science / Analytics
+2025,data analysis,Delhi,3,Data Science / Analytics
+2025,data analysis,Gurgaon,20,Data Science / Analytics
+2025,data analysis,Hyderabad,43,Data Science / Analytics
+2025,data analysis,Mumbai,62,Data Science / Analytics
+2025,data analysis,Noida,25,Data Science / Analytics
+2025,data analysis,Pune,57,Data Science / Analytics
+2025,data science,Bangalore,15,Data Science / Analytics
+2025,data science,Chennai,7,Data Science / Analytics
+2025,data science,Delhi,2,Data Science / Analytics
+2025,data science,Gurgaon,1,Data Science / Analytics
+2025,data science,Hyderabad,10,Data Science / Analytics
+2025,data science,Mumbai,11,Data Science / Analytics
+2025,data science,Noida,6,Data Science / Analytics
+2025,data science,Pune,10,Data Science / Analytics
+2025,data structures,Bangalore,15,Programming / Backend
+2025,data structures,Chennai,4,Programming / Backend
+2025,data structures,Delhi,1,Programming / Backend
+2025,data structures,Gurgaon,10,Programming / Backend
+2025,data structures,Hyderabad,10,Programming / Backend
+2025,data structures,Mumbai,6,Programming / Backend
+2025,data structures,Noida,5,Programming / Backend
+2025,data structures,Pune,11,Programming / Backend
+2025,data warehousing,Bangalore,47,Data Engineering / Big Data
+2025,data warehousing,Chennai,6,Data Engineering / Big Data
+2025,data warehousing,Gurgaon,8,Data Engineering / Big Data
+2025,data warehousing,Hyderabad,15,Data Engineering / Big Data
+2025,data warehousing,Mumbai,16,Data Engineering / Big Data
+2025,data warehousing,Noida,11,Data Engineering / Big Data
+2025,data warehousing,Pune,17,Data Engineering / Big Data
+2025,databricks,Bangalore,11,Data Engineering / Big Data
+2025,databricks,Chennai,4,Data Engineering / Big Data
+2025,databricks,Gurgaon,5,Data Engineering / Big Data
+2025,databricks,Hyderabad,4,Data Engineering / Big Data
+2025,databricks,Mumbai,3,Data Engineering / Big Data
+2025,databricks,Noida,1,Data Engineering / Big Data
+2025,databricks,Pune,3,Data Engineering / Big Data
+2025,deep learning,Bangalore,10,Data Science / Analytics
+2025,deep learning,Chennai,7,Data Science / Analytics
+2025,deep learning,Gurgaon,5,Data Science / Analytics
+2025,deep learning,Hyderabad,8,Data Science / Analytics
+2025,deep learning,Mumbai,3,Data Science / Analytics
+2025,deep learning,Noida,1,Data Science / Analytics
+2025,deep learning,Pune,12,Data Science / Analytics
+2025,django,Bangalore,10,Programming / Backend
+2025,django,Chennai,3,Programming / Backend
+2025,django,Gurgaon,5,Programming / Backend
+2025,django,Hyderabad,14,Programming / Backend
+2025,django,Mumbai,8,Programming / Backend
+2025,django,Noida,6,Programming / Backend
+2025,django,Pune,4,Programming / Backend
+2025,docker,Bangalore,39,Cloud / DevOps
+2025,docker,Chennai,14,Cloud / DevOps
+2025,docker,Delhi,2,Cloud / DevOps
+2025,docker,Gurgaon,8,Cloud / DevOps
+2025,docker,Hyderabad,16,Cloud / DevOps
+2025,docker,Mumbai,15,Cloud / DevOps
+2025,docker,Noida,9,Cloud / DevOps
+2025,docker,Pune,17,Cloud / DevOps
+2025,dynamodb,Gurgaon,1,Database
+2025,dynamodb,Hyderabad,1,Database
+2025,dynamodb,Noida,1,Database
+2025,ethical hacking,Mumbai,1,Networking / Security
+2025,etl,Bangalore,51,Data Engineering / Big Data
+2025,etl,Chennai,15,Data Engineering / Big Data
+2025,etl,Delhi,2,Data Engineering / Big Data
+2025,etl,Gurgaon,18,Data Engineering / Big Data
+2025,etl,Hyderabad,40,Data Engineering / Big Data
+2025,etl,Mumbai,22,Data Engineering / Big Data
+2025,etl,Noida,16,Data Engineering / Big Data
+2025,etl,Pune,20,Data Engineering / Big Data
+2025,excel,Bangalore,117,Data Science / Analytics
+2025,excel,Chennai,50,Data Science / Analytics
+2025,excel,Delhi,3,Data Science / Analytics
+2025,excel,Gurgaon,32,Data Science / Analytics
+2025,excel,Hyderabad,66,Data Science / Analytics
+2025,excel,Mumbai,70,Data Science / Analytics
+2025,excel,Noida,50,Data Science / Analytics
+2025,excel,Pune,82,Data Science / Analytics
+2025,fastapi,Bangalore,1,Programming / Backend
+2025,fastapi,Hyderabad,1,Programming / Backend
+2025,fastapi,Mumbai,3,Programming / Backend
+2025,fastapi,Noida,1,Programming / Backend
+2025,fastapi,Pune,1,Programming / Backend
+2025,firebase,Bangalore,1,Database
+2025,firebase,Hyderabad,1,Database
+2025,firebase,Mumbai,1,Database
+2025,firebase,Pune,2,Database
+2025,firewall,Bangalore,10,Networking / Security
+2025,firewall,Chennai,3,Networking / Security
+2025,firewall,Gurgaon,4,Networking / Security
+2025,firewall,Hyderabad,7,Networking / Security
+2025,firewall,Mumbai,3,Networking / Security
+2025,firewall,Noida,4,Networking / Security
+2025,firewall,Pune,3,Networking / Security
+2025,flask,Bangalore,2,Programming / Backend
+2025,flask,Chennai,2,Programming / Backend
+2025,flask,Gurgaon,2,Programming / Backend
+2025,flask,Hyderabad,12,Programming / Backend
+2025,flask,Mumbai,6,Programming / Backend
+2025,flask,Noida,3,Programming / Backend
+2025,flask,Pune,3,Programming / Backend
+2025,flutter,Chennai,1,Mobile Development
+2025,flutter,Gurgaon,3,Mobile Development
+2025,flutter,Hyderabad,4,Mobile Development
+2025,flutter,Mumbai,2,Mobile Development
+2025,flutter,Noida,1,Mobile Development
+2025,flutter,Pune,2,Mobile Development
+2025,gcp,Bangalore,41,Cloud / DevOps
+2025,gcp,Chennai,15,Cloud / DevOps
+2025,gcp,Delhi,1,Cloud / DevOps
+2025,gcp,Gurgaon,16,Cloud / DevOps
+2025,gcp,Hyderabad,21,Cloud / DevOps
+2025,gcp,Mumbai,25,Cloud / DevOps
+2025,gcp,Noida,25,Cloud / DevOps
+2025,gcp,Pune,19,Cloud / DevOps
+2025,git,Bangalore,129,Tools / Collaboration
+2025,git,Chennai,55,Tools / Collaboration
+2025,git,Delhi,3,Tools / Collaboration
+2025,git,Gurgaon,51,Tools / Collaboration
+2025,git,Hyderabad,103,Tools / Collaboration
+2025,git,Mumbai,69,Tools / Collaboration
+2025,git,Noida,46,Tools / Collaboration
+2025,git,Pune,120,Tools / Collaboration
+2025,github,Bangalore,19,Tools / Collaboration
+2025,github,Chennai,6,Tools / Collaboration
+2025,github,Delhi,1,Tools / Collaboration
+2025,github,Gurgaon,4,Tools / Collaboration
+2025,github,Hyderabad,14,Tools / Collaboration
+2025,github,Mumbai,14,Tools / Collaboration
+2025,github,Noida,13,Tools / Collaboration
+2025,github,Pune,12,Tools / Collaboration
+2025,gitlab ci,Chennai,1,Cloud / DevOps
+2025,gitlab ci,Hyderabad,2,Cloud / DevOps
+2025,gitlab ci,Noida,1,Cloud / DevOps
+2025,golang,Bangalore,14,Programming / Backend
+2025,golang,Chennai,4,Programming / Backend
+2025,golang,Gurgaon,2,Programming / Backend
+2025,golang,Hyderabad,6,Programming / Backend
+2025,golang,Mumbai,5,Programming / Backend
+2025,golang,Noida,2,Programming / Backend
+2025,golang,Pune,3,Programming / Backend
+2025,google cloud,Chennai,2,Cloud / DevOps
+2025,google cloud,Gurgaon,2,Cloud / DevOps
+2025,google cloud,Mumbai,4,Cloud / DevOps
+2025,google cloud,Pune,1,Cloud / DevOps
+2025,graphql,Bangalore,4,Programming / Backend
+2025,graphql,Hyderabad,2,Programming / Backend
+2025,graphql,Mumbai,2,Programming / Backend
+2025,graphql,Noida,1,Programming / Backend
+2025,graphql,Pune,1,Programming / Backend
+2025,hadoop,Bangalore,20,Data Engineering / Big Data
+2025,hadoop,Chennai,2,Data Engineering / Big Data
+2025,hadoop,Delhi,2,Data Engineering / Big Data
+2025,hadoop,Gurgaon,7,Data Engineering / Big Data
+2025,hadoop,Hyderabad,10,Data Engineering / Big Data
+2025,hadoop,Mumbai,4,Data Engineering / Big Data
+2025,hadoop,Noida,5,Data Engineering / Big Data
+2025,hadoop,Pune,3,Data Engineering / Big Data
+2025,hibernate,Bangalore,72,Programming / Backend
+2025,hibernate,Chennai,23,Programming / Backend
+2025,hibernate,Gurgaon,14,Programming / Backend
+2025,hibernate,Hyderabad,28,Programming / Backend
+2025,hibernate,Mumbai,24,Programming / Backend
+2025,hibernate,Noida,12,Programming / Backend
+2025,hibernate,Pune,27,Programming / Backend
+2025,html,Bangalore,80,Web Development
+2025,html,Chennai,34,Web Development
+2025,html,Delhi,1,Web Development
+2025,html,Gurgaon,26,Web Development
+2025,html,Hyderabad,55,Web Development
+2025,html,Mumbai,38,Web Development
+2025,html,Noida,25,Web Development
+2025,html,Pune,39,Web Development
+2025,ids,Bangalore,1,Networking / Security
+2025,ids,Chennai,1,Networking / Security
+2025,ids,Hyderabad,1,Networking / Security
+2025,ids,Mumbai,2,Networking / Security
+2025,ids,Noida,1,Networking / Security
+2025,ios,Bangalore,25,Mobile Development
+2025,ios,Chennai,5,Mobile Development
+2025,ios,Delhi,1,Mobile Development
+2025,ios,Gurgaon,4,Mobile Development
+2025,ios,Hyderabad,13,Mobile Development
+2025,ios,Mumbai,11,Mobile Development
+2025,ios,Noida,7,Mobile Development
+2025,ios,Pune,12,Mobile Development
+2025,iot,Bangalore,18,Emerging Tech
+2025,iot,Chennai,9,Emerging Tech
+2025,iot,Delhi,1,Emerging Tech
+2025,iot,Gurgaon,7,Emerging Tech
+2025,iot,Hyderabad,15,Emerging Tech
+2025,iot,Mumbai,5,Emerging Tech
+2025,iot,Noida,8,Emerging Tech
+2025,iot,Pune,8,Emerging Tech
+2025,ips,Bangalore,8,Networking / Security
+2025,ips,Chennai,1,Networking / Security
+2025,ips,Gurgaon,4,Networking / Security
+2025,ips,Hyderabad,5,Networking / Security
+2025,ips,Mumbai,2,Networking / Security
+2025,ips,Noida,3,Networking / Security
+2025,ips,Pune,4,Networking / Security
+2025,java,Bangalore,319,Programming / Backend
+2025,java,Chennai,112,Programming / Backend
+2025,java,Delhi,5,Programming / Backend
+2025,java,Gurgaon,111,Programming / Backend
+2025,java,Hyderabad,210,Programming / Backend
+2025,java,Mumbai,177,Programming / Backend
+2025,java,Noida,97,Programming / Backend
+2025,java,Pune,155,Programming / Backend
+2025,javascript,Bangalore,129,Web Development
+2025,javascript,Chennai,56,Web Development
+2025,javascript,Gurgaon,41,Web Development
+2025,javascript,Hyderabad,103,Web Development
+2025,javascript,Mumbai,89,Web Development
+2025,javascript,Noida,37,Web Development
+2025,javascript,Pune,68,Web Development
+2025,jenkins,Bangalore,14,Cloud / DevOps
+2025,jenkins,Chennai,4,Cloud / DevOps
+2025,jenkins,Gurgaon,10,Cloud / DevOps
+2025,jenkins,Hyderabad,3,Cloud / DevOps
+2025,jenkins,Mumbai,3,Cloud / DevOps
+2025,jenkins,Noida,10,Cloud / DevOps
+2025,jenkins,Pune,6,Cloud / DevOps
+2025,jira,Bangalore,21,Tools / Collaboration
+2025,jira,Chennai,13,Tools / Collaboration
+2025,jira,Delhi,2,Tools / Collaboration
+2025,jira,Gurgaon,15,Tools / Collaboration
+2025,jira,Hyderabad,11,Tools / Collaboration
+2025,jira,Mumbai,14,Tools / Collaboration
+2025,jira,Noida,10,Tools / Collaboration
+2025,jira,Pune,10,Tools / Collaboration
+2025,jquery,Bangalore,17,Web Development
+2025,jquery,Chennai,10,Web Development
+2025,jquery,Delhi,1,Web Development
+2025,jquery,Gurgaon,9,Web Development
+2025,jquery,Hyderabad,12,Web Development
+2025,jquery,Mumbai,6,Web Development
+2025,jquery,Noida,6,Web Development
+2025,jquery,Pune,22,Web Development
+2025,junit,Bangalore,4,Testing / QA
+2025,junit,Chennai,2,Testing / QA
+2025,junit,Hyderabad,8,Testing / QA
+2025,junit,Mumbai,6,Testing / QA
+2025,junit,Noida,1,Testing / QA
+2025,junit,Pune,3,Testing / QA
+2025,kafka,Bangalore,18,Data Engineering / Big Data
+2025,kafka,Chennai,9,Data Engineering / Big Data
+2025,kafka,Delhi,1,Data Engineering / Big Data
+2025,kafka,Gurgaon,7,Data Engineering / Big Data
+2025,kafka,Hyderabad,5,Data Engineering / Big Data
+2025,kafka,Mumbai,13,Data Engineering / Big Data
+2025,kafka,Noida,8,Data Engineering / Big Data
+2025,kafka,Pune,6,Data Engineering / Big Data
+2025,kotlin,Bangalore,9,Programming / Backend
+2025,kotlin,Chennai,1,Programming / Backend
+2025,kotlin,Gurgaon,2,Programming / Backend
+2025,kotlin,Hyderabad,1,Programming / Backend
+2025,kotlin,Mumbai,3,Programming / Backend
+2025,kotlin,Noida,2,Programming / Backend
+2025,kotlin,Pune,7,Programming / Backend
+2025,kubernetes,Bangalore,100,Cloud / DevOps
+2025,kubernetes,Chennai,20,Cloud / DevOps
+2025,kubernetes,Gurgaon,21,Cloud / DevOps
+2025,kubernetes,Hyderabad,38,Cloud / DevOps
+2025,kubernetes,Mumbai,33,Cloud / DevOps
+2025,kubernetes,Noida,22,Cloud / DevOps
+2025,kubernetes,Pune,32,Cloud / DevOps
+2025,laravel,Bangalore,2,Programming / Backend
+2025,laravel,Chennai,1,Programming / Backend
+2025,laravel,Gurgaon,3,Programming / Backend
+2025,laravel,Hyderabad,5,Programming / Backend
+2025,laravel,Mumbai,3,Programming / Backend
+2025,laravel,Noida,3,Programming / Backend
+2025,linux,Bangalore,68,Cloud / DevOps
+2025,linux,Chennai,25,Cloud / DevOps
+2025,linux,Delhi,3,Cloud / DevOps
+2025,linux,Gurgaon,22,Cloud / DevOps
+2025,linux,Hyderabad,42,Cloud / DevOps
+2025,linux,Mumbai,24,Cloud / DevOps
+2025,linux,Noida,18,Cloud / DevOps
+2025,linux,Pune,34,Cloud / DevOps
+2025,load testing,Bangalore,1,Testing / QA
+2025,load testing,Delhi,1,Testing / QA
+2025,load testing,Gurgaon,1,Testing / QA
+2025,load testing,Hyderabad,1,Testing / QA
+2025,load testing,Mumbai,2,Testing / QA
+2025,load testing,Noida,2,Testing / QA
+2025,looker,Bangalore,1,Data Science / Analytics
+2025,machine learning,Bangalore,52,Data Science / Analytics
+2025,machine learning,Chennai,16,Data Science / Analytics
+2025,machine learning,Delhi,2,Data Science / Analytics
+2025,machine learning,Gurgaon,14,Data Science / Analytics
+2025,machine learning,Hyderabad,54,Data Science / Analytics
+2025,machine learning,Mumbai,26,Data Science / Analytics
+2025,machine learning,Noida,22,Data Science / Analytics
+2025,machine learning,Pune,36,Data Science / Analytics
+2025,manual testing,Bangalore,35,Testing / QA
+2025,manual testing,Chennai,8,Testing / QA
+2025,manual testing,Delhi,2,Testing / QA
+2025,manual testing,Gurgaon,6,Testing / QA
+2025,manual testing,Hyderabad,19,Testing / QA
+2025,manual testing,Mumbai,12,Testing / QA
+2025,manual testing,Noida,5,Testing / QA
+2025,manual testing,Pune,16,Testing / QA
+2025,mariadb,Chennai,1,Database
+2025,matlab,Bangalore,10,Other
+2025,matlab,Chennai,1,Other
+2025,matlab,Gurgaon,3,Other
+2025,matlab,Hyderabad,8,Other
+2025,matlab,Mumbai,5,Other
+2025,matlab,Noida,3,Other
+2025,matlab,Pune,4,Other
+2025,matplotlib,Bangalore,1,Data Science / Analytics
+2025,matplotlib,Hyderabad,1,Data Science / Analytics
+2025,microservices,Bangalore,63,Programming / Backend
+2025,microservices,Chennai,31,Programming / Backend
+2025,microservices,Gurgaon,11,Programming / Backend
+2025,microservices,Hyderabad,36,Programming / Backend
+2025,microservices,Mumbai,38,Programming / Backend
+2025,microservices,Noida,20,Programming / Backend
+2025,microservices,Pune,32,Programming / Backend
+2025,mongodb,Bangalore,6,Database
+2025,mongodb,Chennai,6,Database
+2025,mongodb,Gurgaon,5,Database
+2025,mongodb,Hyderabad,13,Database
+2025,mongodb,Mumbai,8,Database
+2025,mongodb,Noida,3,Database
+2025,mongodb,Pune,8,Database
+2025,mysql,Bangalore,26,Database
+2025,mysql,Chennai,15,Database
+2025,mysql,Delhi,2,Database
+2025,mysql,Gurgaon,8,Database
+2025,mysql,Hyderabad,19,Database
+2025,mysql,Mumbai,18,Database
+2025,mysql,Noida,10,Database
+2025,mysql,Pune,8,Database
+2025,nagios,Bangalore,4,Cloud / DevOps
+2025,nagios,Hyderabad,4,Cloud / DevOps
+2025,nagios,Mumbai,1,Cloud / DevOps
+2025,networking,Bangalore,107,Networking / Security
+2025,networking,Chennai,40,Networking / Security
+2025,networking,Delhi,5,Networking / Security
+2025,networking,Gurgaon,29,Networking / Security
+2025,networking,Hyderabad,75,Networking / Security
+2025,networking,Mumbai,72,Networking / Security
+2025,networking,Noida,32,Networking / Security
+2025,networking,Pune,57,Networking / Security
+2025,nlp,Bangalore,2,Data Science / Analytics
+2025,nlp,Chennai,1,Data Science / Analytics
+2025,nlp,Noida,1,Data Science / Analytics
+2025,nlp,Pune,2,Data Science / Analytics
+2025,node js,Gurgaon,1,Web Development
+2025,node js,Hyderabad,1,Web Development
+2025,numpy,Bangalore,4,Data Science / Analytics
+2025,numpy,Chennai,3,Data Science / Analytics
+2025,numpy,Hyderabad,1,Data Science / Analytics
+2025,numpy,Mumbai,2,Data Science / Analytics
+2025,numpy,Pune,3,Data Science / Analytics
+2025,oop,Bangalore,38,Programming / Backend
+2025,oop,Chennai,11,Programming / Backend
+2025,oop,Delhi,3,Programming / Backend
+2025,oop,Gurgaon,12,Programming / Backend
+2025,oop,Hyderabad,18,Programming / Backend
+2025,oop,Mumbai,7,Programming / Backend
+2025,oop,Noida,12,Programming / Backend
+2025,oop,Pune,11,Programming / Backend
+2025,oracle,Bangalore,133,Database
+2025,oracle,Chennai,46,Database
+2025,oracle,Delhi,3,Database
+2025,oracle,Gurgaon,38,Database
+2025,oracle,Hyderabad,87,Database
+2025,oracle,Mumbai,44,Database
+2025,oracle,Noida,41,Database
+2025,oracle,Pune,67,Database
+2025,oracle erp,Bangalore,4,Enterprise / CRM
+2025,oracle erp,Mumbai,2,Enterprise / CRM
+2025,oracle erp,Noida,3,Enterprise / CRM
+2025,oracle erp,Pune,1,Enterprise / CRM
+2025,pandas,Bangalore,6,Data Science / Analytics
+2025,pandas,Chennai,2,Data Science / Analytics
+2025,pandas,Delhi,1,Data Science / Analytics
+2025,pandas,Gurgaon,1,Data Science / Analytics
+2025,pandas,Hyderabad,6,Data Science / Analytics
+2025,pandas,Mumbai,1,Data Science / Analytics
+2025,pandas,Pune,4,Data Science / Analytics
+2025,penetration testing,Bangalore,1,Networking / Security
+2025,penetration testing,Chennai,2,Networking / Security
+2025,penetration testing,Gurgaon,1,Networking / Security
+2025,penetration testing,Mumbai,1,Networking / Security
+2025,penetration testing,Noida,2,Networking / Security
+2025,penetration testing,Pune,6,Networking / Security
+2025,performance testing,Bangalore,16,Testing / QA
+2025,performance testing,Chennai,5,Testing / QA
+2025,performance testing,Delhi,1,Testing / QA
+2025,performance testing,Gurgaon,4,Testing / QA
+2025,performance testing,Hyderabad,12,Testing / QA
+2025,performance testing,Mumbai,9,Testing / QA
+2025,performance testing,Noida,3,Testing / QA
+2025,performance testing,Pune,9,Testing / QA
+2025,perl,Bangalore,7,Other
+2025,perl,Chennai,2,Other
+2025,perl,Gurgaon,4,Other
+2025,perl,Hyderabad,6,Other
+2025,perl,Mumbai,1,Other
+2025,perl,Noida,1,Other
+2025,perl,Pune,5,Other
+2025,php,Bangalore,11,Programming / Backend
+2025,php,Chennai,7,Programming / Backend
+2025,php,Gurgaon,7,Programming / Backend
+2025,php,Hyderabad,7,Programming / Backend
+2025,php,Mumbai,5,Programming / Backend
+2025,php,Noida,7,Programming / Backend
+2025,php,Pune,5,Programming / Backend
+2025,postgresql,Bangalore,23,Database
+2025,postgresql,Chennai,12,Database
+2025,postgresql,Gurgaon,9,Database
+2025,postgresql,Hyderabad,17,Database
+2025,postgresql,Mumbai,15,Database
+2025,postgresql,Noida,9,Database
+2025,postgresql,Pune,8,Database
+2025,power bi,Bangalore,40,Data Science / Analytics
+2025,power bi,Chennai,17,Data Science / Analytics
+2025,power bi,Gurgaon,16,Data Science / Analytics
+2025,power bi,Hyderabad,26,Data Science / Analytics
+2025,power bi,Mumbai,32,Data Science / Analytics
+2025,power bi,Noida,13,Data Science / Analytics
+2025,power bi,Pune,21,Data Science / Analytics
+2025,prometheus,Bangalore,4,Cloud / DevOps
+2025,prometheus,Chennai,1,Cloud / DevOps
+2025,prometheus,Mumbai,1,Cloud / DevOps
+2025,pyspark,Bangalore,30,Data Engineering / Big Data
+2025,pyspark,Chennai,8,Data Engineering / Big Data
+2025,pyspark,Gurgaon,12,Data Engineering / Big Data
+2025,pyspark,Hyderabad,16,Data Engineering / Big Data
+2025,pyspark,Mumbai,15,Data Engineering / Big Data
+2025,pyspark,Noida,9,Data Engineering / Big Data
+2025,pyspark,Pune,7,Data Engineering / Big Data
+2025,python,Bangalore,328,Data Science / Analytics
+2025,python,Chennai,83,Data Science / Analytics
+2025,python,Delhi,2,Data Science / Analytics
+2025,python,Gurgaon,90,Data Science / Analytics
+2025,python,Hyderabad,209,Data Science / Analytics
+2025,python,Mumbai,154,Data Science / Analytics
+2025,python,Noida,64,Data Science / Analytics
+2025,python,Pune,123,Data Science / Analytics
+2025,pytorch,Bangalore,13,Data Science / Analytics
+2025,pytorch,Chennai,5,Data Science / Analytics
+2025,pytorch,Delhi,2,Data Science / Analytics
+2025,pytorch,Gurgaon,3,Data Science / Analytics
+2025,pytorch,Hyderabad,7,Data Science / Analytics
+2025,pytorch,Mumbai,7,Data Science / Analytics
+2025,pytorch,Noida,2,Data Science / Analytics
+2025,pytorch,Pune,4,Data Science / Analytics
+2025,qlikview,Bangalore,4,Data Science / Analytics
+2025,qlikview,Hyderabad,2,Data Science / Analytics
+2025,qlikview,Mumbai,2,Data Science / Analytics
+2025,react,Bangalore,58,Web Development
+2025,react,Chennai,26,Web Development
+2025,react,Delhi,1,Web Development
+2025,react,Gurgaon,30,Web Development
+2025,react,Hyderabad,37,Web Development
+2025,react,Mumbai,49,Web Development
+2025,react,Noida,21,Web Development
+2025,react,Pune,25,Web Development
+2025,react native,Bangalore,6,Mobile Development
+2025,react native,Chennai,3,Mobile Development
+2025,react native,Delhi,1,Mobile Development
+2025,react native,Gurgaon,1,Mobile Development
+2025,react native,Hyderabad,1,Mobile Development
+2025,react native,Mumbai,4,Mobile Development
+2025,react native,Pune,4,Mobile Development
+2025,redis,Bangalore,2,Database
+2025,redis,Gurgaon,1,Database
+2025,redis,Hyderabad,2,Database
+2025,redis,Mumbai,2,Database
+2025,redis,Pune,1,Database
+2025,redshift,Bangalore,8,Data Engineering / Big Data
+2025,redshift,Chennai,2,Data Engineering / Big Data
+2025,redshift,Gurgaon,4,Data Engineering / Big Data
+2025,redshift,Hyderabad,2,Data Engineering / Big Data
+2025,redshift,Mumbai,6,Data Engineering / Big Data
+2025,redshift,Pune,2,Data Engineering / Big Data
+2025,redux,Bangalore,11,Web Development
+2025,redux,Chennai,4,Web Development
+2025,redux,Gurgaon,4,Web Development
+2025,redux,Hyderabad,14,Web Development
+2025,redux,Mumbai,10,Web Development
+2025,redux,Noida,3,Web Development
+2025,redux,Pune,10,Web Development
+2025,rest api,Bangalore,16,Programming / Backend
+2025,rest api,Chennai,5,Programming / Backend
+2025,rest api,Gurgaon,6,Programming / Backend
+2025,rest api,Hyderabad,6,Programming / Backend
+2025,rest api,Mumbai,8,Programming / Backend
+2025,rest api,Noida,6,Programming / Backend
+2025,rest api,Pune,8,Programming / Backend
+2025,robotics,Bangalore,4,Emerging Tech
+2025,robotics,Chennai,1,Emerging Tech
+2025,robotics,Gurgaon,1,Emerging Tech
+2025,robotics,Hyderabad,3,Emerging Tech
+2025,robotics,Mumbai,5,Emerging Tech
+2025,robotics,Pune,3,Emerging Tech
+2025,ruby,Bangalore,5,Programming / Backend
+2025,ruby,Chennai,1,Programming / Backend
+2025,ruby,Gurgaon,4,Programming / Backend
+2025,ruby,Hyderabad,3,Programming / Backend
+2025,ruby,Mumbai,2,Programming / Backend
+2025,ruby,Noida,1,Programming / Backend
+2025,ruby,Pune,3,Programming / Backend
+2025,rust,Bangalore,2,Programming / Backend
+2025,rust,Chennai,1,Programming / Backend
+2025,rust,Hyderabad,3,Programming / Backend
+2025,rust,Mumbai,1,Programming / Backend
+2025,rust,Pune,1,Programming / Backend
+2025,salesforce,Bangalore,42,Enterprise / CRM
+2025,salesforce,Chennai,10,Enterprise / CRM
+2025,salesforce,Gurgaon,9,Enterprise / CRM
+2025,salesforce,Hyderabad,35,Enterprise / CRM
+2025,salesforce,Mumbai,21,Enterprise / CRM
+2025,salesforce,Noida,7,Enterprise / CRM
+2025,salesforce,Pune,16,Enterprise / CRM
+2025,sap,Bangalore,373,Enterprise / CRM
+2025,sap,Chennai,103,Enterprise / CRM
+2025,sap,Gurgaon,83,Enterprise / CRM
+2025,sap,Hyderabad,229,Enterprise / CRM
+2025,sap,Mumbai,130,Enterprise / CRM
+2025,sap,Noida,78,Enterprise / CRM
+2025,sap,Pune,167,Enterprise / CRM
+2025,sap bi,Bangalore,16,Other
+2025,sap bi,Chennai,4,Other
+2025,sap bi,Gurgaon,4,Other
+2025,sap bi,Hyderabad,10,Other
+2025,sap bi,Mumbai,3,Other
+2025,sap bi,Noida,3,Other
+2025,sap bi,Pune,1,Other
+2025,sass,Bangalore,2,Web Development
+2025,sass,Chennai,5,Web Development
+2025,sass,Gurgaon,1,Web Development
+2025,scala,Bangalore,40,Programming / Backend
+2025,scala,Chennai,20,Programming / Backend
+2025,scala,Gurgaon,15,Programming / Backend
+2025,scala,Hyderabad,29,Programming / Backend
+2025,scala,Mumbai,9,Programming / Backend
+2025,scala,Noida,16,Programming / Backend
+2025,scala,Pune,18,Programming / Backend
+2025,selenium,Bangalore,34,Testing / QA
+2025,selenium,Chennai,10,Testing / QA
+2025,selenium,Delhi,1,Testing / QA
+2025,selenium,Gurgaon,6,Testing / QA
+2025,selenium,Hyderabad,27,Testing / QA
+2025,selenium,Mumbai,19,Testing / QA
+2025,selenium,Noida,15,Testing / QA
+2025,selenium,Pune,21,Testing / QA
+2025,servicenow,Bangalore,32,Enterprise / CRM
+2025,servicenow,Chennai,11,Enterprise / CRM
+2025,servicenow,Delhi,1,Enterprise / CRM
+2025,servicenow,Gurgaon,12,Enterprise / CRM
+2025,servicenow,Hyderabad,16,Enterprise / CRM
+2025,servicenow,Mumbai,15,Enterprise / CRM
+2025,servicenow,Noida,5,Enterprise / CRM
+2025,servicenow,Pune,17,Enterprise / CRM
+2025,shell scripting,Bangalore,14,Cloud / DevOps
+2025,shell scripting,Chennai,9,Cloud / DevOps
+2025,shell scripting,Delhi,1,Cloud / DevOps
+2025,shell scripting,Gurgaon,8,Cloud / DevOps
+2025,shell scripting,Hyderabad,11,Cloud / DevOps
+2025,shell scripting,Mumbai,4,Cloud / DevOps
+2025,shell scripting,Noida,7,Cloud / DevOps
+2025,shell scripting,Pune,6,Cloud / DevOps
+2025,siem,Bangalore,26,Networking / Security
+2025,siem,Chennai,3,Networking / Security
+2025,siem,Gurgaon,5,Networking / Security
+2025,siem,Hyderabad,5,Networking / Security
+2025,siem,Mumbai,3,Networking / Security
+2025,siem,Noida,2,Networking / Security
+2025,siem,Pune,6,Networking / Security
+2025,snowflake,Bangalore,24,Data Engineering / Big Data
+2025,snowflake,Chennai,6,Data Engineering / Big Data
+2025,snowflake,Delhi,1,Data Engineering / Big Data
+2025,snowflake,Gurgaon,14,Data Engineering / Big Data
+2025,snowflake,Hyderabad,9,Data Engineering / Big Data
+2025,snowflake,Mumbai,9,Data Engineering / Big Data
+2025,snowflake,Noida,9,Data Engineering / Big Data
+2025,snowflake,Pune,12,Data Engineering / Big Data
+2025,soc,Bangalore,78,Networking / Security
+2025,soc,Chennai,24,Networking / Security
+2025,soc,Delhi,3,Networking / Security
+2025,soc,Gurgaon,22,Networking / Security
+2025,soc,Hyderabad,62,Networking / Security
+2025,soc,Mumbai,52,Networking / Security
+2025,soc,Noida,30,Networking / Security
+2025,soc,Pune,52,Networking / Security
+2025,spark,Bangalore,34,Data Engineering / Big Data
+2025,spark,Chennai,25,Data Engineering / Big Data
+2025,spark,Gurgaon,15,Data Engineering / Big Data
+2025,spark,Hyderabad,31,Data Engineering / Big Data
+2025,spark,Mumbai,18,Data Engineering / Big Data
+2025,spark,Noida,21,Data Engineering / Big Data
+2025,spark,Pune,16,Data Engineering / Big Data
+2025,spring,Bangalore,92,Programming / Backend
+2025,spring,Chennai,34,Programming / Backend
+2025,spring,Delhi,3,Programming / Backend
+2025,spring,Gurgaon,28,Programming / Backend
+2025,spring,Hyderabad,51,Programming / Backend
+2025,spring,Mumbai,48,Programming / Backend
+2025,spring,Noida,17,Programming / Backend
+2025,spring,Pune,43,Programming / Backend
+2025,spring boot,Bangalore,64,Programming / Backend
+2025,spring boot,Chennai,19,Programming / Backend
+2025,spring boot,Gurgaon,30,Programming / Backend
+2025,spring boot,Hyderabad,40,Programming / Backend
+2025,spring boot,Mumbai,41,Programming / Backend
+2025,spring boot,Noida,15,Programming / Backend
+2025,spring boot,Pune,37,Programming / Backend
+2025,sql,Bangalore,304,Data Science / Analytics
+2025,sql,Chennai,112,Data Science / Analytics
+2025,sql,Delhi,5,Data Science / Analytics
+2025,sql,Gurgaon,82,Data Science / Analytics
+2025,sql,Hyderabad,177,Data Science / Analytics
+2025,sql,Mumbai,144,Data Science / Analytics
+2025,sql,Noida,75,Data Science / Analytics
+2025,sql,Pune,139,Data Science / Analytics
+2025,sqlite,Bangalore,1,Database
+2025,sqlite,Chennai,2,Database
+2025,sqlite,Gurgaon,1,Database
+2025,sqlite,Hyderabad,1,Database
+2025,sqlite,Noida,2,Database
+2025,sqlite,Pune,3,Database
+2025,struts,Bangalore,2,Programming / Backend
+2025,struts,Chennai,1,Programming / Backend
+2025,struts,Hyderabad,2,Programming / Backend
+2025,struts,Mumbai,1,Programming / Backend
+2025,struts,Pune,1,Programming / Backend
+2025,swift,Bangalore,4,Programming / Backend
+2025,swift,Chennai,2,Programming / Backend
+2025,swift,Gurgaon,3,Programming / Backend
+2025,swift,Hyderabad,4,Programming / Backend
+2025,swift,Mumbai,2,Programming / Backend
+2025,swift,Noida,1,Programming / Backend
+2025,swift,Pune,4,Programming / Backend
+2025,system design,Bangalore,16,Programming / Backend
+2025,system design,Chennai,7,Programming / Backend
+2025,system design,Gurgaon,6,Programming / Backend
+2025,system design,Hyderabad,12,Programming / Backend
+2025,system design,Mumbai,6,Programming / Backend
+2025,system design,Noida,3,Programming / Backend
+2025,system design,Pune,9,Programming / Backend
+2025,tableau,Bangalore,14,Data Science / Analytics
+2025,tableau,Chennai,13,Data Science / Analytics
+2025,tableau,Gurgaon,5,Data Science / Analytics
+2025,tableau,Hyderabad,15,Data Science / Analytics
+2025,tableau,Mumbai,11,Data Science / Analytics
+2025,tableau,Pune,11,Data Science / Analytics
+2025,tailwind,Bangalore,1,Web Development
+2025,tailwind,Gurgaon,1,Web Development
+2025,tailwind,Hyderabad,1,Web Development
+2025,tensorflow,Bangalore,20,Data Science / Analytics
+2025,tensorflow,Chennai,3,Data Science / Analytics
+2025,tensorflow,Delhi,1,Data Science / Analytics
+2025,tensorflow,Gurgaon,3,Data Science / Analytics
+2025,tensorflow,Hyderabad,11,Data Science / Analytics
+2025,tensorflow,Mumbai,13,Data Science / Analytics
+2025,tensorflow,Noida,2,Data Science / Analytics
+2025,tensorflow,Pune,3,Data Science / Analytics
+2025,terraform,Bangalore,10,Cloud / DevOps
+2025,terraform,Chennai,7,Cloud / DevOps
+2025,terraform,Delhi,1,Cloud / DevOps
+2025,terraform,Gurgaon,2,Cloud / DevOps
+2025,terraform,Hyderabad,3,Cloud / DevOps
+2025,terraform,Mumbai,11,Cloud / DevOps
+2025,terraform,Noida,6,Cloud / DevOps
+2025,terraform,Pune,7,Cloud / DevOps
+2025,testng,Bangalore,1,Testing / QA
+2025,testng,Chennai,1,Testing / QA
+2025,testng,Gurgaon,2,Testing / QA
+2025,typescript,Bangalore,17,Web Development
+2025,typescript,Chennai,3,Web Development
+2025,typescript,Delhi,2,Web Development
+2025,typescript,Gurgaon,5,Web Development
+2025,typescript,Hyderabad,9,Web Development
+2025,typescript,Mumbai,15,Web Development
+2025,typescript,Noida,6,Web Development
+2025,typescript,Pune,9,Web Development
+2025,vpn,Bangalore,11,Networking / Security
+2025,vpn,Chennai,3,Networking / Security
+2025,vpn,Gurgaon,2,Networking / Security
+2025,vpn,Hyderabad,5,Networking / Security
+2025,vpn,Mumbai,3,Networking / Security
+2025,vpn,Noida,3,Networking / Security
+2025,vpn,Pune,8,Networking / Security
+2025,vue,Bangalore,2,Web Development
+2025,vue,Chennai,3,Web Development
+2025,vue,Gurgaon,1,Web Development
+2025,vue,Hyderabad,2,Web Development
+2025,vue,Mumbai,3,Web Development
+2025,vue,Pune,2,Web Development

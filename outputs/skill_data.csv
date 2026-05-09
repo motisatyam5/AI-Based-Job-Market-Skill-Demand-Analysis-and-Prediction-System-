@@ -1,0 +1,532 @@
+year,skills_list,count
+2022,airflow,60
+2022,algorithms,168
+2022,android,119
+2022,angular,259
+2022,ansible,64
+2022,asp.net,111
+2022,automation testing,285
+2022,aws,634
+2022,azure,598
+2022,bigquery,30
+2022,bitbucket,17
+2022,blockchain,5
+2022,bootstrap,109
+2022,c++,524
+2022,cassandra,12
+2022,cloud architecture,25
+2022,cloud computing,85
+2022,computer vision,24
+2022,confluence,50
+2022,css,1122
+2022,cyber security,107
+2022,cypress,9
+2022,data analysis,464
+2022,data science,84
+2022,data structures,112
+2022,data warehousing,163
+2022,databricks,59
+2022,deep learning,61
+2022,django,78
+2022,docker,201
+2022,dynamodb,3
+2022,ethical hacking,3
+2022,etl,254
+2022,excel,739
+2022,fastapi,7
+2022,firebase,10
+2022,firewall,36
+2022,flask,43
+2022,flutter,22
+2022,gcp,268
+2022,git,922
+2022,github,147
+2022,gitlab ci,3
+2022,golang,63
+2022,google cloud,17
+2022,graphql,21
+2022,hadoop,77
+2022,hibernate,281
+2022,html,435
+2022,ids,8
+2022,ios,112
+2022,iot,105
+2022,ips,54
+2022,java,1777
+2022,javascript,761
+2022,jenkins,128
+2022,jira,138
+2022,jquery,154
+2022,junit,37
+2022,kafka,94
+2022,kotlin,30
+2022,kubernetes,394
+2022,laravel,22
+2022,linux,369
+2022,load testing,10
+2022,looker,4
+2022,machine learning,302
+2022,manual testing,138
+2022,mariadb,3
+2022,matlab,41
+2022,matplotlib,2
+2022,microservices,399
+2022,mongodb,69
+2022,mysql,179
+2022,nagios,13
+2022,neo4j,4
+2022,networking,574
+2022,nlp,14
+2022,node js,13
+2022,numpy,22
+2022,oop,151
+2022,oracle,665
+2022,oracle erp,7
+2022,pandas,27
+2022,penetration testing,26
+2022,performance testing,90
+2022,perl,38
+2022,php,64
+2022,postgresql,188
+2022,power bi,230
+2022,prometheus,13
+2022,pyspark,139
+2022,python,1492
+2022,pytorch,55
+2022,qlikview,16
+2022,react,380
+2022,react native,36
+2022,redis,15
+2022,redshift,32
+2022,redux,68
+2022,rest api,85
+2022,robotics,20
+2022,ruby,29
+2022,rust,11
+2022,salesforce,192
+2022,sap,1820
+2022,sap bi,52
+2022,sass,12
+2022,scala,202
+2022,selenium,223
+2022,servicenow,132
+2022,shell scripting,88
+2022,siem,74
+2022,snowflake,105
+2022,soc,507
+2022,spark,217
+2022,spring,498
+2022,spring boot,379
+2022,sql,1571
+2022,sqlite,23
+2022,struts,10
+2022,swift,38
+2022,system design,94
+2022,tableau,99
+2022,tailwind,5
+2022,tensorflow,71
+2022,terraform,78
+2022,testng,10
+2022,typescript,115
+2022,vpn,35
+2022,vue,31
+2022,xamarin,4
+2023,airflow,78
+2023,algorithms,199
+2023,android,116
+2023,angular,282
+2023,ansible,67
+2023,asp.net,127
+2023,automation testing,291
+2023,aws,627
+2023,azure,568
+2023,bigquery,45
+2023,bitbucket,21
+2023,blockchain,1
+2023,bootstrap,133
+2023,c++,519
+2023,cassandra,12
+2023,cloud architecture,15
+2023,cloud computing,49
+2023,computer vision,14
+2023,confluence,66
+2023,css,1073
+2023,cyber security,117
+2023,cypress,17
+2023,data analysis,475
+2023,data science,83
+2023,data structures,89
+2023,data warehousing,159
+2023,databricks,68
+2023,deep learning,71
+2023,django,71
+2023,docker,203
+2023,dynamodb,8
+2023,ethical hacking,2
+2023,etl,227
+2023,excel,708
+2023,fastapi,8
+2023,firebase,8
+2023,firewall,62
+2023,flask,50
+2023,flutter,27
+2023,gcp,236
+2023,git,853
+2023,github,150
+2023,gitlab ci,8
+2023,golang,59
+2023,google cloud,16
+2023,graphql,18
+2023,hadoop,105
+2023,hibernate,257
+2023,html,433
+2023,ids,12
+2023,ios,78
+2023,iot,93
+2023,ips,64
+2023,java,1752
+2023,javascript,745
+2023,jenkins,118
+2023,jira,167
+2023,jquery,143
+2023,junit,31
+2023,kafka,114
+2023,kotlin,45
+2023,kubernetes,390
+2023,laravel,26
+2023,linux,353
+2023,load testing,8
+2023,looker,6
+2023,machine learning,297
+2023,manual testing,145
+2023,mariadb,1
+2023,matlab,45
+2023,matplotlib,5
+2023,microservices,370
+2023,mongodb,87
+2023,mysql,166
+2023,nagios,9
+2023,neo4j,1
+2023,networking,598
+2023,nlp,7
+2023,node js,8
+2023,numpy,18
+2023,oop,170
+2023,oracle,666
+2023,oracle erp,18
+2023,pandas,23
+2023,penetration testing,28
+2023,performance testing,98
+2023,perl,31
+2023,php,65
+2023,postgresql,155
+2023,power bi,218
+2023,prometheus,12
+2023,pyspark,168
+2023,python,1499
+2023,pytorch,56
+2023,qlikview,11
+2023,react,413
+2023,react native,29
+2023,redis,19
+2023,redshift,31
+2023,redux,71
+2023,rest api,94
+2023,robotics,24
+2023,ruby,26
+2023,rust,12
+2023,salesforce,217
+2023,sap,1744
+2023,sap bi,44
+2023,sass,11
+2023,scala,213
+2023,selenium,225
+2023,servicenow,147
+2023,shell scripting,78
+2023,siem,56
+2023,snowflake,113
+2023,soc,452
+2023,spark,261
+2023,spring,473
+2023,spring boot,371
+2023,sql,1581
+2023,sqlite,17
+2023,struts,9
+2023,swift,27
+2023,system design,86
+2023,tableau,113
+2023,tailwind,5
+2023,tensorflow,65
+2023,terraform,101
+2023,testng,11
+2023,typescript,113
+2023,vpn,51
+2023,vue,22
+2024,airflow,79
+2024,algorithms,164
+2024,android,136
+2024,angular,291
+2024,ansible,61
+2024,asp.net,124
+2024,automation testing,258
+2024,aws,626
+2024,azure,572
+2024,bigquery,53
+2024,bitbucket,11
+2024,blockchain,3
+2024,bootstrap,118
+2024,c++,544
+2024,cassandra,15
+2024,cloud architecture,22
+2024,cloud computing,66
+2024,computer vision,25
+2024,confluence,58
+2024,css,1073
+2024,cyber security,95
+2024,cypress,13
+2024,data analysis,486
+2024,data science,93
+2024,data structures,117
+2024,data warehousing,165
+2024,databricks,51
+2024,deep learning,54
+2024,django,82
+2024,docker,188
+2024,dynamodb,2
+2024,ethical hacking,1
+2024,etl,244
+2024,excel,769
+2024,express js,1
+2024,fastapi,7
+2024,firebase,13
+2024,firewall,48
+2024,flask,40
+2024,flutter,28
+2024,gcp,274
+2024,git,924
+2024,github,153
+2024,gitlab ci,5
+2024,golang,63
+2024,google cloud,21
+2024,graphql,21
+2024,hadoop,86
+2024,hibernate,264
+2024,html,445
+2024,ids,8
+2024,ios,102
+2024,iot,84
+2024,ips,53
+2024,java,1739
+2024,javascript,786
+2024,jenkins,100
+2024,jira,165
+2024,jquery,143
+2024,junit,32
+2024,kafka,96
+2024,kotlin,44
+2024,kubernetes,363
+2024,laravel,21
+2024,linux,400
+2024,load testing,2
+2024,looker,2
+2024,machine learning,316
+2024,manual testing,136
+2024,mariadb,5
+2024,matlab,53
+2024,matplotlib,1
+2024,microservices,396
+2024,mongodb,86
+2024,mysql,173
+2024,nagios,13
+2024,neo4j,3
+2024,networking,601
+2024,next js,1
+2024,nlp,12
+2024,node js,8
+2024,numpy,19
+2024,oop,144
+2024,oracle,677
+2024,oracle erp,15
+2024,pandas,28
+2024,penetration testing,28
+2024,performance testing,95
+2024,perl,46
+2024,php,71
+2024,postgresql,173
+2024,power bi,216
+2024,prometheus,18
+2024,pyspark,155
+2024,python,1468
+2024,pytorch,51
+2024,qlikview,22
+2024,react,432
+2024,react native,47
+2024,redis,19
+2024,redshift,34
+2024,redux,94
+2024,rest api,73
+2024,robotics,25
+2024,ruby,25
+2024,rust,12
+2024,salesforce,217
+2024,sap,1768
+2024,sap bi,53
+2024,sass,9
+2024,scala,215
+2024,selenium,187
+2024,servicenow,140
+2024,shell scripting,114
+2024,siem,57
+2024,snowflake,110
+2024,soc,511
+2024,spark,233
+2024,spring,498
+2024,spring boot,396
+2024,sql,1579
+2024,sqlite,24
+2024,struts,7
+2024,swift,33
+2024,system design,93
+2024,tableau,91
+2024,tailwind,5
+2024,tensorflow,77
+2024,terraform,97
+2024,testng,12
+2024,typescript,111
+2024,vpn,27
+2024,vue,35
+2024,xamarin,1
+2024,xgboost,1
+2025,airflow,66
+2025,algorithms,172
+2025,android,103
+2025,angular,290
+2025,ansible,51
+2025,asp.net,126
+2025,automation testing,280
+2025,aws,628
+2025,azure,570
+2025,bigquery,36
+2025,bitbucket,13
+2025,blockchain,7
+2025,bootstrap,106
+2025,c++,475
+2025,cassandra,11
+2025,cloud architecture,23
+2025,cloud computing,61
+2025,computer vision,29
+2025,confluence,60
+2025,css,1043
+2025,cyber security,102
+2025,cypress,19
+2025,data analysis,465
+2025,data science,88
+2025,data structures,92
+2025,data warehousing,180
+2025,databricks,57
+2025,deep learning,68
+2025,django,63
+2025,docker,175
+2025,dynamodb,1
+2025,ethical hacking,4
+2025,etl,246
+2025,excel,773
+2025,fastapi,6
+2025,firebase,7
+2025,firewall,57
+2025,flask,39
+2025,flutter,13
+2025,gcp,230
+2025,git,876
+2025,github,116
+2025,gitlab ci,7
+2025,golang,60
+2025,google cloud,20
+2025,graphql,36
+2025,hadoop,97
+2025,hibernate,257
+2025,html,437
+2025,ids,14
+2025,ios,87
+2025,iot,99
+2025,ips,56
+2025,java,1740
+2025,javascript,755
+2025,jenkins,99
+2025,jira,135
+2025,jquery,142
+2025,junit,34
+2025,kafka,102
+2025,kotlin,37
+2025,kubernetes,381
+2025,laravel,20
+2025,linux,319
+2025,load testing,21
+2025,looker,4
+2025,machine learning,297
+2025,manual testing,137
+2025,mariadb,2
+2025,matlab,41
+2025,matplotlib,2
+2025,microservices,420
+2025,mongodb,81
+2025,mysql,149
+2025,nagios,14
+2025,neo4j,2
+2025,networking,610
+2025,nlp,19
+2025,node js,13
+2025,numpy,10
+2025,oop,168
+2025,oracle,656
+2025,oracle erp,15
+2025,pandas,18
+2025,penetration testing,23
+2025,performance testing,108
+2025,perl,36
+2025,php,72
+2025,postgresql,139
+2025,power bi,230
+2025,prometheus,17
+2025,pyspark,145
+2025,python,1477
+2025,pytorch,41
+2025,qlikview,12
+2025,react,414
+2025,react native,31
+2025,redis,16
+2025,redshift,35
+2025,redux,75
+2025,rest api,81
+2025,robotics,30
+2025,ruby,24
+2025,rust,14
+2025,salesforce,180
+2025,sap,1743
+2025,sap bi,38
+2025,sass,9
+2025,scala,203
+2025,selenium,200
+2025,servicenow,149
+2025,shell scripting,92
+2025,siem,76
+2025,snowflake,124
+2025,soc,511
+2025,spark,215
+2025,spring,506
+2025,spring boot,386
+2025,sql,1523
+2025,sqlite,17
+2025,struts,4
+2025,swift,27
+2025,system design,72
+2025,tableau,102
+2025,tailwind,4
+2025,tensorflow,68
+2025,terraform,78
+2025,testng,9
+2025,typescript,113
+2025,vpn,46
+2025,vue,28
+2025,xamarin,3
+2025,xgboost,1

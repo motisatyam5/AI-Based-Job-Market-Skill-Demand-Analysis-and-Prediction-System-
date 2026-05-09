@@ -1,0 +1,136 @@
+skills_list,cluster
+sap,Enterprise / CRM
+azure,Cloud / DevOps
+mysql,Database
+linux,Cloud / DevOps
+mariadb,Database
+sql,Data Science / Analytics
+data analysis,Data Science / Analytics
+networking,Networking / Security
+soc,Networking / Security
+excel,Data Science / Analytics
+javascript,Web Development
+cloud computing,Cloud / DevOps
+java,Programming / Backend
+gcp,Cloud / DevOps
+css,Web Development
+laravel,Programming / Backend
+oop,Programming / Backend
+c++,Programming / Backend
+matlab,Other
+python,Data Science / Analytics
+machine learning,Data Science / Analytics
+kubernetes,Cloud / DevOps
+docker,Cloud / DevOps
+terraform,Cloud / DevOps
+jenkins,Cloud / DevOps
+ios,Mobile Development
+html,Web Development
+react,Web Development
+redux,Web Development
+spring,Programming / Backend
+mongodb,Database
+spring boot,Programming / Backend
+microservices,Programming / Backend
+scala,Programming / Backend
+ips,Networking / Security
+kafka,Data Engineering / Big Data
+oracle,Database
+cyber security,Networking / Security
+tableau,Data Science / Analytics
+git,Tools / Collaboration
+snowflake,Data Engineering / Big Data
+angular,Web Development
+computer vision,Data Science / Analytics
+deep learning,Data Science / Analytics
+data science,Data Science / Analytics
+nlp,Data Science / Analytics
+algorithms,Programming / Backend
+power bi,Data Science / Analytics
+github,Tools / Collaboration
+django,Programming / Backend
+postgresql,Database
+hadoop,Data Engineering / Big Data
+perl,Other
+iot,Emerging Tech
+aws,Cloud / DevOps
+android,Mobile Development
+confluence,Tools / Collaboration
+jira,Tools / Collaboration
+siem,Networking / Security
+typescript,Web Development
+shell scripting,Cloud / DevOps
+selenium,Testing / QA
+automation testing,Testing / QA
+databricks,Data Engineering / Big Data
+react native,Mobile Development
+php,Programming / Backend
+google cloud,Cloud / DevOps
+asp.net,Programming / Backend
+firewall,Networking / Security
+vpn,Networking / Security
+ids,Networking / Security
+struts,Programming / Backend
+servicenow,Enterprise / CRM
+etl,Data Engineering / Big Data
+spark,Data Engineering / Big Data
+robotics,Emerging Tech
+flutter,Mobile Development
+kotlin,Programming / Backend
+manual testing,Testing / QA
+data structures,Programming / Backend
+qlikview,Data Science / Analytics
+tensorflow,Data Science / Analytics
+pytorch,Data Science / Analytics
+bigquery,Data Engineering / Big Data
+salesforce,Enterprise / CRM
+redis,Database
+rest api,Programming / Backend
+sass,Web Development
+system design,Programming / Backend
+rust,Programming / Backend
+oracle erp,Enterprise / CRM
+pyspark,Data Engineering / Big Data
+bitbucket,Tools / Collaboration
+data warehousing,Data Engineering / Big Data
+cloud architecture,Cloud / DevOps
+vue,Web Development
+redshift,Data Engineering / Big Data
+hibernate,Programming / Backend
+ansible,Cloud / DevOps
+ruby,Programming / Backend
+performance testing,Testing / QA
+golang,Programming / Backend
+nagios,Cloud / DevOps
+looker,Data Science / Analytics
+sap bi,Other
+graphql,Programming / Backend
+swift,Programming / Backend
+flask,Programming / Backend
+bootstrap,Web Development
+sqlite,Database
+jquery,Web Development
+cypress,Testing / QA
+numpy,Data Science / Analytics
+testng,Testing / QA
+pandas,Data Science / Analytics
+ethical hacking,Networking / Security
+penetration testing,Networking / Security
+airflow,Data Engineering / Big Data
+fastapi,Programming / Backend
+cassandra,Database
+neo4j,Database
+junit,Testing / QA
+tailwind,Web Development
+prometheus,Cloud / DevOps
+load testing,Testing / QA
+dynamodb,Database
+firebase,Database
+node js,Web Development
+gitlab ci,Cloud / DevOps
+blockchain,Emerging Tech
+xamarin,Mobile Development
+matplotlib,Data Science / Analytics
+xgboost,Data Science / Analytics
+next js,Web Development
+express js,Web Development
